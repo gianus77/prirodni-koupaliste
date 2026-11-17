@@ -1,0 +1,466 @@
+{
+  "30015": {
+    "overeno": false,
+    "description": "Největší česká vodní nádrž s dlouhými plážemi, kempy a půjčovnami lodí i paddleboardů. Pozor na vítr, který tu láká hlavně windsurfaře.",
+    "fee": null,
+    "dog": true,
+    "amenities": [
+      "wc",
+      "sprchy",
+      "obcerstveni",
+      "parkovani",
+      "pujcovna",
+      "detske",
+      "kemp",
+      "molo"
+    ],
+    "bottom": "písek",
+    "entry": "pozvolný",
+    "depth": "až 5 m",
+    "season": "červen–září",
+    "mhd": "Autobus z Českého Krumlova",
+    "parking": "Parkoviště u pláže (v sezóně placené)"
+  },
+  "30025": {
+    "overeno": false,
+    "description": "Rozlehlá nádrž pod Pálavou. V létě zde hygienici pravidelně hlásí přemnožení sinic – v době zhoršené kvality se koupání nedoporučuje.",
+    "fee": null,
+    "dog": true,
+    "amenities": [
+      "wc",
+      "obcerstveni",
+      "parkovani",
+      "kemp"
+    ],
+    "bottom": "bahno",
+    "entry": "pozvolný",
+    "depth": "až 4 m",
+    "season": "červen–září",
+    "mhd": "Autobus z Brna do Pasohlávek",
+    "parking": "Parkoviště v Pasohlávkách"
+  },
+  "30069": {
+    "overeno": false,
+    "description": "Oblíbená rekreační přehrada mezi Havířovem a Těšínem s několika plážemi, kempy a půjčovnami.",
+    "fee": null,
+    "dog": true,
+    "amenities": [
+      "wc",
+      "obcerstveni",
+      "parkovani",
+      "pujcovna",
+      "kemp",
+      "molo"
+    ],
+    "bottom": "písek",
+    "entry": "pozvolný",
+    "depth": "až 7 m",
+    "season": "červen–září",
+    "mhd": "Autobus z Havířova",
+    "parking": "Parkoviště u pláží"
+  },
+  "30082": {
+    "overeno": false,
+    "description": "Přehrada pod plumlovským zámkem s kempy a rekreačními chatami. V horkém létě častěji zhoršená kvalita vody.",
+    "fee": null,
+    "dog": true,
+    "amenities": [
+      "wc",
+      "obcerstveni",
+      "parkovani",
+      "pujcovna",
+      "kemp"
+    ],
+    "bottom": "bahno",
+    "entry": "pozvolný",
+    "depth": "až 5 m",
+    "season": "červen–srpen",
+    "mhd": "Autobus z Prostějova",
+    "parking": "Parkoviště u hráze"
+  },
+  "30091": {
+    "overeno": false,
+    "description": "Horská přehrada v Orlických horách s chladnější, ale velmi čistou vodou. Výborné místo pro kombinaci koupání a turistiky.",
+    "fee": null,
+    "dog": true,
+    "amenities": [
+      "wc",
+      "obcerstveni",
+      "parkovani",
+      "pujcovna",
+      "kemp"
+    ],
+    "bottom": "štěrk",
+    "entry": "prudký",
+    "depth": "přes 10 m",
+    "season": "červenec–srpen",
+    "mhd": "Autobus ze Žamberka",
+    "parking": "Parkoviště u hráze a v kempu"
+  },
+  "30103": {
+    "overeno": false,
+    "description": "Plzeňské „moře“ obklopené lesy. Volně přístupné pláže, upravené vstupy do vody a jedna z nejčistších vod v kraji díky pravidelné péči o rybník.",
+    "fee": null,
+    "dog": true,
+    "amenities": [
+      "wc",
+      "obcerstveni",
+      "parkovani",
+      "detske",
+      "nudi"
+    ],
+    "bottom": "písek",
+    "entry": "pozvolný",
+    "depth": "až 4 m",
+    "season": "červen–srpen",
+    "mhd": "Trolejbus 10, 12 – zastávka Bolevecká náves",
+    "parking": "Parkoviště Ke Špitálku"
+  },
+  "30109": {
+    "overeno": false,
+    "description": "Členité břehy Slapské přehrady s kempy, chatovými osadami a čistou, chladnější vodou. Vhodné pro zdatnější plavce a vodní sporty.",
+    "fee": null,
+    "dog": true,
+    "amenities": [
+      "wc",
+      "obcerstveni",
+      "parkovani",
+      "pujcovna",
+      "kemp",
+      "molo"
+    ],
+    "bottom": "kamenité",
+    "entry": "prudký",
+    "depth": "přes 10 m",
+    "season": "červen–září",
+    "mhd": "Autobus z Prahy-Smíchova do Křečovic",
+    "parking": "Parkoviště u rekreačního areálu"
+  },
+  "30140": {
+    "overeno": false,
+    "description": "Největší rybník Vysočiny v CHKO Žďárské vrchy. Písčité pláže, rašelinné okolí a typická tmavší voda.",
+    "fee": null,
+    "dog": true,
+    "amenities": [
+      "wc",
+      "obcerstveni",
+      "parkovani",
+      "pujcovna",
+      "kemp",
+      "molo"
+    ],
+    "bottom": "písek",
+    "entry": "pozvolný",
+    "depth": "až 3 m",
+    "season": "červenec–srpen",
+    "mhd": "Autobus ze Žďáru nad Sázavou",
+    "parking": "Parkoviště u rekreačních středisek"
+  },
+  "30145": {
+    "overeno": false,
+    "description": "Rekreační areál u zatopeného štěrkoviště s plavčíkem, vodními atrakcemi a zázemím pro celé rodiny.",
+    "fee": "50 Kč",
+    "dog": false,
+    "amenities": [
+      "wc",
+      "sprchy",
+      "obcerstveni",
+      "parkovani",
+      "pujcovna",
+      "detske",
+      "plavcik"
+    ],
+    "bottom": "štěrk",
+    "entry": "pozvolný",
+    "depth": "až 8 m",
+    "season": "červen–srpen",
+    "mhd": "Trolejbus z centra Otrokovic",
+    "parking": "Parkoviště u areálu"
+  },
+  "30154": {
+    "overeno": false,
+    "description": "„Moravský Jadran“ s upravenou písčitou pláží pod Vranovským zámkem. Lodní doprava, půjčovny a výborné zázemí pro rodiny.",
+    "fee": "60 Kč",
+    "dog": false,
+    "amenities": [
+      "wc",
+      "sprchy",
+      "obcerstveni",
+      "parkovani",
+      "pujcovna",
+      "detske",
+      "plavcik",
+      "molo"
+    ],
+    "bottom": "písek",
+    "entry": "pozvolný",
+    "depth": "až 10 m",
+    "season": "červen–srpen",
+    "mhd": "Autobus ze Znojma",
+    "parking": "Placené parkoviště u pláže"
+  },
+  "30171": {
+    "overeno": false,
+    "description": "Legendární letovisko s písčitými plážemi a lodní dopravou. V horkých týdnech se zde objevují sinice – před koupáním vždy zkontrolujte aktuální stav vody.",
+    "fee": "70 Kč",
+    "dog": false,
+    "amenities": [
+      "wc",
+      "sprchy",
+      "obcerstveni",
+      "parkovani",
+      "pujcovna",
+      "detske",
+      "plavcik",
+      "kemp",
+      "molo"
+    ],
+    "bottom": "písek",
+    "entry": "pozvolný",
+    "depth": "až 3 m",
+    "season": "červen–srpen",
+    "mhd": "Vlak do zastávky Staré Splavy",
+    "parking": "Placená parkoviště v obci"
+  },
+  "30172": {
+    "overeno": false,
+    "description": "Klidnější alternativa k Máchovu jezeru pod pískovcovými skalami. Písčitá pláž, kemp a výhled na Ralsko.",
+    "fee": "50 Kč",
+    "dog": true,
+    "amenities": [
+      "wc",
+      "obcerstveni",
+      "parkovani",
+      "pujcovna",
+      "kemp",
+      "molo"
+    ],
+    "bottom": "písek",
+    "entry": "pozvolný",
+    "depth": "až 3 m",
+    "season": "červen–srpen",
+    "mhd": "Vlak do stanice Hamr na Jezeře",
+    "parking": "Parkoviště u kempu"
+  },
+  "30174": {
+    "overeno": false,
+    "description": "Velký rekreační areál u zatopené štěrkovny s kempem, wakeparkem a písčitými plážemi. Jedno z nejoblíbenějších koupališť na Ostravsku.",
+    "fee": "60 Kč",
+    "dog": false,
+    "amenities": [
+      "wc",
+      "sprchy",
+      "obcerstveni",
+      "parkovani",
+      "pujcovna",
+      "detske",
+      "kemp"
+    ],
+    "bottom": "štěrk",
+    "entry": "pozvolný",
+    "depth": "až 10 m",
+    "season": "červen–srpen",
+    "mhd": "Autobus z Ostravy do Hlučína",
+    "parking": "Placené parkoviště u areálu"
+  },
+  "30238": {
+    "overeno": false,
+    "description": "Přehrada v Hostivařském lesoparku s volně přístupnými písčitými plážemi, půjčovnou šlapadel a in-line stezkou kolem dokola.",
+    "fee": null,
+    "dog": true,
+    "amenities": [
+      "wc",
+      "obcerstveni",
+      "parkovani",
+      "pujcovna",
+      "detske"
+    ],
+    "bottom": "písek",
+    "entry": "pozvolný",
+    "depth": "až 4 m",
+    "season": "červen–září",
+    "mhd": "Autobus 213 – zastávka Hostivařská přehrada",
+    "parking": "Parkoviště u lesoparku Hostivař"
+  },
+  "35059": {
+    "overeno": false,
+    "description": "Zatopená pískovna s průzračnou vodou a dlouhými písčitými plážemi, jen 25 km od Prahy. V létě jeden z nejnavštěvovanějších areálů ve středních Čechách.",
+    "fee": "130 Kč",
+    "dog": false,
+    "amenities": [
+      "wc",
+      "sprchy",
+      "obcerstveni",
+      "parkovani",
+      "pujcovna",
+      "detske",
+      "kemp",
+      "molo"
+    ],
+    "bottom": "písek",
+    "entry": "pozvolný",
+    "depth": "až 9 m",
+    "season": "květen–září",
+    "mhd": "Vlak do Brandýsa nad Labem, dále autobus 401",
+    "parking": "Velké placené parkoviště u vstupu"
+  },
+  "84096": {
+    "overeno": false,
+    "description": "Soustava zatopených štěrkoven v CHKO Litovelské Pomoraví. Přírodní pláže, lužní les a pohoda na kraji Olomouce.",
+    "fee": null,
+    "dog": true,
+    "amenities": [
+      "wc",
+      "obcerstveni",
+      "parkovani",
+      "nudi"
+    ],
+    "bottom": "písek",
+    "entry": "pozvolný",
+    "depth": "až 6 m",
+    "season": "červen–srpen",
+    "mhd": "Autobus 15 – zastávka Chomoutov",
+    "parking": "Parkoviště u jezera"
+  },
+  "166669": {
+    "overeno": false,
+    "description": "Pláž na levém břehu Brněnské přehrady, dostupná městskou lodní dopravou. Díky dlouhodobé sanaci je voda v posledních letech výrazně čistší.",
+    "fee": null,
+    "dog": true,
+    "amenities": [
+      "wc",
+      "obcerstveni",
+      "parkovani",
+      "pujcovna",
+      "molo"
+    ],
+    "bottom": "kamenité",
+    "entry": "pozvolný",
+    "depth": "až 8 m",
+    "season": "červen–září",
+    "mhd": "Tramvaj 1 – Přístaviště, dále lodní doprava",
+    "parking": "Parkoviště Rokle (v sezóně placené)",
+    "name": "Brněnská přehrada – Rokle a Osada"
+  },
+  "334317": {
+    "overeno": false,
+    "description": "Městský přírodní biotop s vodou čištěnou rostlinnou zónou. Bez chloru, s pozvolným vstupem a samostatným dětským brouzdalištěm.",
+    "fee": "100 Kč",
+    "dog": false,
+    "amenities": [
+      "wc",
+      "sprchy",
+      "obcerstveni",
+      "detske",
+      "plavcik",
+      "bezbarier"
+    ],
+    "bottom": "štěrk",
+    "entry": "pozvolný",
+    "depth": "až 2 m",
+    "season": "červen–srpen",
+    "mhd": "Tramvaj 12 – Komárovské nábřeží",
+    "parking": "Parkoviště u areálu"
+  },
+  "1003618": {
+    "overeno": false,
+    "description": "Přírodní koupací biotop, kde vodu čistí rostliny místo chemie. Oddělená zóna pro plavce i děti, travnatá pláž a klidné prostředí.",
+    "fee": "80 Kč",
+    "dog": false,
+    "amenities": [
+      "wc",
+      "sprchy",
+      "obcerstveni",
+      "parkovani",
+      "detske",
+      "plavcik",
+      "bezbarier"
+    ],
+    "bottom": "štěrk",
+    "entry": "pozvolný",
+    "depth": "až 2,5 m",
+    "season": "červen–srpen",
+    "mhd": "Vlak do Třeště, 10 min pěšky",
+    "parking": "Parkoviště u areálu"
+  },
+  "1027103": {
+    "overeno": false,
+    "description": "„Východočeské moře“ – rozlehlá nádrž ideální na jachting a windsurfing, s kempy a písčitými plážemi.",
+    "fee": null,
+    "dog": true,
+    "amenities": [
+      "wc",
+      "obcerstveni",
+      "parkovani",
+      "pujcovna",
+      "kemp",
+      "molo"
+    ],
+    "bottom": "písek",
+    "entry": "pozvolný",
+    "depth": "až 6 m",
+    "season": "červen–září",
+    "mhd": "Vlak do České Skalice, 15 min pěšky",
+    "parking": "Parkoviště u kempu Rozkoš"
+  },
+  "1109057": {
+    "overeno": false,
+    "description": "Rekultivované jezero na místě zaniklého starého Mostu. Moderní pláže, velmi čistá voda a bezbariérový přístup – ukázka nového života krajiny po těžbě.",
+    "fee": null,
+    "dog": false,
+    "amenities": [
+      "wc",
+      "sprchy",
+      "obcerstveni",
+      "parkovani",
+      "detske",
+      "bezbarier"
+    ],
+    "bottom": "písek",
+    "entry": "pozvolný",
+    "depth": "až 75 m",
+    "season": "červen–září",
+    "mhd": "Tramvaj 4 – zastávka Jezero Most",
+    "parking": "Parkoviště u hlavní pláže"
+  },
+  "1109090": {
+    "overeno": false,
+    "description": "Zatopený vápencový lom na okraji Mikulova s tyrkysovou vodou a výhledem na Svatý kopeček.",
+    "fee": "70 Kč",
+    "dog": false,
+    "amenities": [
+      "wc",
+      "obcerstveni",
+      "parkovani",
+      "detske"
+    ],
+    "bottom": "kamenité",
+    "entry": "prudký",
+    "depth": "až 12 m",
+    "season": "červen–srpen",
+    "mhd": "Vlak do Mikulova, 20 min pěšky",
+    "parking": "Parkoviště u areálu"
+  },
+  "1136722": {
+    "overeno": false,
+    "description": "Oblíbená vodní nádrž na okraji Divoké Šárky s travnatými plážemi, plavčíkem a samostatnou nudistickou částí. Ideální tip na koupání přímo v Praze.",
+    "fee": "90 Kč",
+    "dog": false,
+    "amenities": [
+      "wc",
+      "sprchy",
+      "obcerstveni",
+      "parkovani",
+      "plavcik",
+      "detske",
+      "nudi"
+    ],
+    "bottom": "písek",
+    "entry": "pozvolný",
+    "depth": "až 6 m",
+    "season": "červen–srpen",
+    "mhd": "Tramvaj 20, 26 – zastávka Nádraží Veleslavín, 15 min pěšky přes Divokou Šárku",
+    "parking": "Placené parkoviště u areálu (omezená kapacita)"
+  },
+  "_navod": "Redakční doplňky k oficiálním datům. Klíč = oficiální ID odběrového bodu MZ ČR. Pole: name (přepíše název), type (rybnik|lom|prehrada|biotop|piskovna|jezero|reka|koupaliste), description, fee (text, null = zdarma), dog (true/false), amenities [wc, sprchy, obcerstveni, parkovani, pujcovna, plavcik, detske, nudi, bezbarier, kemp, molo], bottom, entry, depth, season, mhd, parking, overeno (true až po ověření)."
+}

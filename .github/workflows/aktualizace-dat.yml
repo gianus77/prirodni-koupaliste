@@ -1,0 +1,50 @@
+# Stáhne aktuální data o kvalitě vody z MZ ČR a uloží je do repozitáře.
+# Každý commit do větve main automaticky spustí nové sestavení webu na Cloudflare Pages.
+name: Aktualizace dat
+
+on:
+  schedule:
+    - cron: '0 5 * 5-9 *'            # květen–září: každý den v 5:00 UTC (7:00 v létě)
+    - cron: '0 5 * 1-4,10-12 1'      # mimo sezónu: každé pondělí
+  workflow_dispatch: {}              # ruční spuštění z karty Actions na GitHubu
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aktualizace-dat
+  cancel-in-progress: false
+
+jobs:
+  aktualizace:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+
+      - name: Stažení dat MZ ČR
+        run: npm run data
+
+      - name: Fotky pro nová místa (Wikimedia Commons)
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 5 * 1-4,10-12 1'
+        continue-on-error: true
+        run: npm run fotky
+
+      - name: Kontrolní sestavení webu
+        run: npm run build
+
+      - name: Uložení změn
+        run: |
+          git config user.name "aktualizace-dat[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Data se nezměnila – nic k uložení."
+          else
+            git commit -m "Aktualizace dat o kvalitě vody ($(date -u +%Y-%m-%d))"
+            git push
+          fi

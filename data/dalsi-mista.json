@@ -1,0 +1,23 @@
+{
+  "_navod": "Místa mimo oficiální data MZ ČR (ArcGIS). monitoring: 'provozovatel' = kvalitu měří provozovatel / uvádí KHS na svém webu; 'nesledovano' = hygienici vodu nesledují; 'vyrazeno' = dříve v seznamu MZ. GPS dohledány v OpenStreetMap (Nominatim/Overpass) – ověřit. Typ: rybnik|lom|prehrada|biotop|piskovna|jezero|reka|koupaliste.",
+  "mista": [
+    { "id": "X-JM-ATLANTIS", "name": "Jezírko Atlantis Rozdrojovice", "kraj": "jihomoravsky", "okres": "Brno-venkov", "type": "koupaliste", "lat": 49.24763, "lng": 16.51808,
+      "monitoring": "provozovatel", "zdroj": { "nazev": "KHS Jihomoravského kraje", "url": "https://khsbrno.cz/index.php?stav_menu=koupaliste" } },
+    { "id": "X-JM-INFINIT", "name": "Jezírko Wellness Infinit Maximus", "kraj": "jihomoravsky", "okres": "Brno-město", "type": "koupaliste", "lat": 49.24309, "lng": 16.51616,
+      "monitoring": "provozovatel", "zdroj": { "nazev": "KHS Jihomoravského kraje", "url": "https://khsbrno.cz/index.php?stav_menu=koupaliste" } },
+    { "id": "X-PA-HORNIBRADLO", "name": "Koupaliště Horní Bradlo", "kraj": "pardubicky", "okres": "Chrudim", "type": "koupaliste", "lat": 49.80860, "lng": 15.71524,
+      "monitoring": "provozovatel", "lastNote": "Voda vhodná ke koupání (komentář KHS, sezóna 2026).", "zdroj": { "nazev": "KHS Pardubického kraje", "url": "https://khspce.cz/stav-koupacich-vod/" } },
+    { "id": "X-PA-JABLONNE", "name": "Koupaliště Jablonné nad Orlicí", "kraj": "pardubicky", "okres": "Ústí nad Orlicí", "type": "koupaliste", "lat": 50.02696, "lng": 16.60925,
+      "monitoring": "provozovatel", "lastNote": "Voda vhodná ke koupání, odběr provozovatele (komentář KHS, sezóna 2026).", "zdroj": { "nazev": "KHS Pardubického kraje", "url": "https://khspce.cz/stav-koupacich-vod/" } },
+    { "id": "X-OL-VYKLEKY", "name": "Lom Výkleky", "kraj": "olomoucky", "okres": "Přerov", "type": "lom", "lat": 49.55676, "lng": 17.48243,
+      "monitoring": "nesledovano", "zdroj": { "nazev": "Mapy.com – sdílená mapa Přírodní koupaliště ČR", "url": "https://mapy.com/" } },
+    { "id": "X-ST-KUJALUV", "name": "Kujalův lom", "kraj": "stredocesky", "okres": "Příbram", "type": "lom", "lat": 49.69010, "lng": 14.28068,
+      "monitoring": "nesledovano", "zdroj": { "nazev": "Mapy.com – sdílená mapa Přírodní koupaliště ČR", "url": "https://mapy.com/" } },
+    { "id": "X-US-ZERNOSEKY", "name": "Žernosecké jezero", "kraj": "ustecky", "okres": "Litoměřice", "type": "jezero", "lat": 50.52562, "lng": 14.06521,
+      "monitoring": "nesledovano", "zdroj": { "nazev": "Mapy.com – sdílená mapa Přírodní koupaliště ČR", "url": "https://mapy.com/" } },
+    { "id": "X-ST-MLEKOJEDY", "name": "Pískovna Mlékojedy", "kraj": "stredocesky", "okres": "Mělník", "type": "piskovna", "lat": 50.26672, "lng": 14.54440,
+      "monitoring": "nesledovano", "zdroj": { "nazev": "Mapy.com – sdílená mapa Přírodní koupaliště ČR", "url": "https://mapy.com/" } },
+    { "id": "X-US-CHABAROVICE", "name": "Velký Luční rybník – Chabařovice", "kraj": "ustecky", "okres": "Ústí nad Labem", "type": "rybnik", "lat": 50.68320, "lng": 13.93515,
+      "monitoring": "vyrazeno", "zdroj": { "nazev": "Seznam přírodních koupališť MZ ČR 2023", "url": "https://heis.vuv.cz/data/webmap/datovesady/isvs/koupacioblast/Archiv/Seznam-prirodnich-koupalist-2023.pdf" } }
+  ]
+}

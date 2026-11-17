@@ -1,0 +1,16 @@
+[
+  { "slug": "praha", "name": "Hlavní město Praha", "short": "Praha", "loc": "v Praze", "lat": 50.075, "lng": 14.44 },
+  { "slug": "stredocesky", "name": "Středočeský kraj", "short": "Středočeský", "loc": "ve Středočeském kraji", "lat": 49.95, "lng": 14.6 },
+  { "slug": "jihocesky", "name": "Jihočeský kraj", "short": "Jihočeský", "loc": "v Jihočeském kraji", "lat": 49.05, "lng": 14.4 },
+  { "slug": "plzensky", "name": "Plzeňský kraj", "short": "Plzeňský", "loc": "v Plzeňském kraji", "lat": 49.6, "lng": 13.3 },
+  { "slug": "karlovarsky", "name": "Karlovarský kraj", "short": "Karlovarský", "loc": "v Karlovarském kraji", "lat": 50.17, "lng": 12.7 },
+  { "slug": "ustecky", "name": "Ústecký kraj", "short": "Ústecký", "loc": "v Ústeckém kraji", "lat": 50.5, "lng": 13.9 },
+  { "slug": "liberecky", "name": "Liberecký kraj", "short": "Liberecký", "loc": "v Libereckém kraji", "lat": 50.7, "lng": 14.9 },
+  { "slug": "kralovehradecky", "name": "Královéhradecký kraj", "short": "Královéhradecký", "loc": "v Královéhradeckém kraji", "lat": 50.4, "lng": 15.8 },
+  { "slug": "pardubicky", "name": "Pardubický kraj", "short": "Pardubický", "loc": "v Pardubickém kraji", "lat": 49.9, "lng": 16.1 },
+  { "slug": "vysocina", "name": "Kraj Vysočina", "short": "Vysočina", "loc": "na Vysočině", "lat": 49.45, "lng": 15.6 },
+  { "slug": "jihomoravsky", "name": "Jihomoravský kraj", "short": "Jihomoravský", "loc": "v Jihomoravském kraji", "lat": 49.05, "lng": 16.6 },
+  { "slug": "olomoucky", "name": "Olomoucký kraj", "short": "Olomoucký", "loc": "v Olomouckém kraji", "lat": 49.75, "lng": 17.15 },
+  { "slug": "zlinsky", "name": "Zlínský kraj", "short": "Zlínský", "loc": "ve Zlínském kraji", "lat": 49.2, "lng": 17.8 },
+  { "slug": "moravskoslezsky", "name": "Moravskoslezský kraj", "short": "Moravskoslezský", "loc": "v Moravskoslezském kraji", "lat": 49.8, "lng": 18.1 }
+]

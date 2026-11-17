@@ -1,0 +1,14 @@
+{
+  "name": "koupacka",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Katalog přírodních koupališť v ČR – prototyp",
+  "scripts": {
+    "data": "node src/fetch-data.mjs",
+    "fotky": "node src/fetch-photos.mjs",
+    "build": "node src/build.mjs",
+    "serve": "node src/serve.mjs",
+    "dev": "node src/build.mjs && node src/serve.mjs"
+  }
+}
