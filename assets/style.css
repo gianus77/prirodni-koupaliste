@@ -51,9 +51,15 @@ p { margin: 0 0 1em; }
 .logo-mark { width: 36px; height: 36px; border-radius: 11px; background: var(--teal); color: var(--aqua); display: grid; place-items: center; }
 .logo-mark .ic { width: 22px; height: 22px; stroke-width: 2.4; }
 .logo-light { color: #fff; }
-.logo-text { display: flex; flex-direction: column; line-height: 1.02; font-size: 1.15rem; }
-.logo-text small { font: 600 .66rem var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--teal-2); margin-top: 3px; }
-.logo-light .logo-text small { color: var(--aqua); }
+.logo-text { white-space: nowrap; font-size: 1.3rem; line-height: 1.1; }
+@media (max-width: 420px) {
+  .hdr { gap: 6px; }
+  .logo { gap: 8px; min-width: 0; }
+  .logo-text { font-size: 1rem; }
+  .logo-mark { width: 32px; height: 32px; flex: none; }
+  .nav a { padding: 8px; }
+  .hdr-near { padding: 8px 10px; }
+}
 .foot-bottom a { color: #b9cfca; }
 .nav { display: flex; gap: 4px; margin-left: auto; }
 .nav a { color: var(--ink-2); text-decoration: none; font-weight: 500; padding: 8px 12px; border-radius: 10px; display: inline-flex; gap: 6px; align-items: center; }

@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 import { SITE, TYPES, QUALITY, AMENITIES, icon, esc, plural, fmtDate, fmtKm, haversine, art, artSprite, artUse } from './lib.mjs';
 import { loadSites, slugify } from './data.mjs';
 
@@ -14,6 +15,8 @@ const krajBySlug = Object.fromEntries(kraje.map((k) => [k.slug, k]));
 sites.forEach((s) => { s.k = krajBySlug[s.kraj]; s.okresSlug = slugify(s.okres); });
 const SEASON_OVER = new Date() > new Date(`${season}-09-15`);
 const updated = fmtDate(fetchedAt.slice(0, 10));
+// krátký otisk obsahu souborů – po změně CSS/JS prohlížeče stáhnou novou verzi
+const ASSET_V = Object.fromEntries(['css', 'js'].map((k) => [k, createHash('sha1').update(fs.readFileSync(path.join(ROOT, 'assets', k === 'css' ? 'style.css' : 'app.js'))).digest('hex').slice(0, 8)]));
 
 const LEAFLET = `<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">`;
@@ -69,7 +72,7 @@ function layout({ title, desc: d, url, body, schema = [], map = false }) {
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 ${map ? LEAFLET : ''}
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v=${ASSET_V.css}">
 ${ld}
 </head>
 <body>
@@ -77,7 +80,7 @@ ${artSprite()}
 <a class="skip" href="#obsah">Přeskočit na obsah</a>
 <header class="site-header">
   <div class="wrap hdr">
-    <a class="logo" href="/" aria-label="${SITE.name} – domů"><span class="logo-mark">${icon('wave')}</span><span class="logo-text">Přírodní koupání<small>v Česku</small></span></a>
+    <a class="logo" href="/" aria-label="${SITE.name} – domů"><span class="logo-mark">${icon('wave')}</span><span class="logo-text">${SITE.name}</span></a>
     <nav class="nav" aria-label="Hlavní navigace">
       <a href="/#mapa">Mapa</a>
       <a href="/kraje/">Kraje</a>
@@ -95,7 +98,7 @@ ${body}
 <footer class="site-footer">
   <div class="wrap foot">
     <div>
-      <a class="logo logo-light" href="/"><span class="logo-mark">${icon('wave')}</span><span class="logo-text">Přírodní koupání<small>v Česku</small></span></a>
+      <a class="logo logo-light" href="/"><span class="logo-mark">${icon('wave')}</span><span class="logo-text">${SITE.name}</span></a>
       <p>Katalog ${sites.length} přírodních koupališť, přehrad, rybníků a biotopů v ČR, kde hygienici sledují kvalitu vody. Data přebíráme z otevřené služby MZ ČR (portál koupaci-vody.cz).</p>
     </div>
     <div><h4>Kraje</h4><ul>${kraje.map((k) => `<li><a href="/kraj/${k.slug}/">${esc(k.short)}</a></li>`).join('')}</ul></div>
@@ -105,7 +108,7 @@ ${body}
   <div class="wrap foot-bottom">© ${new Date().getFullYear()} ${SITE.name} · Data o kvalitě vody © MZ ČR / KHS · Mapové podklady © Seznam.cz a.s. a další (Mapy.com) · Počasí Open-Meteo · <a href="/o-webu/">O webu a kontakt</a></div>
 </footer>
 ${map ? `${LEAFLET_JS}\n<script>window.MAPY_KEY = ${JSON.stringify(SITE.mapyKey)};</script>` : ''}
-<script src="/assets/app.js" defer></script>
+<script src="/assets/app.js?v=${ASSET_V.js}" defer></script>
 </body>
 </html>`;
 }
