@@ -50,7 +50,7 @@
   // ---------- mapa ----------
   const CZ = [[48.55, 12.09], [51.06, 18.86]];
   function baseMap(el) {
-    const map = L.map(el, { scrollWheelZoom: false, zoomSnap: 0.5 });
+    const map = L.map(el, { scrollWheelZoom: false, zoomSnap: 0.5 }).setView([49.8, 15.5], 7);
     if (window.MAPY_KEY) {
       // Produkce: dlaždice Mapy.com (podmínky vyžadují atribuci a logo s odkazem)
       L.tileLayer(`https://api.mapy.com/v1/maptiles/basic/256/{z}/{x}/{y}?apikey=${encodeURIComponent(window.MAPY_KEY)}`, {
@@ -75,11 +75,13 @@
       }).addTo(map);
     }
     let fitT;
-    map.fit = (b, o = {}) => { map._fit = [b, o]; map.fitBounds(b, o); };
+    // ve skrytém kontejneru (mobilní seznam) mapa nemá rozměry → výřez si jen zapamatujeme a nastavíme po zobrazení
+    map.fit = (b, o = {}) => { map._fit = [b, o]; if (el.clientWidth && el.clientHeight) map.fitBounds(b, o); };
+    map.refit = () => { map.invalidateSize(); if (map._fit && !map._touched) map.fitBounds(...map._fit); };
     map.on('dragstart', () => { map._touched = true; });
     new ResizeObserver(() => {
       clearTimeout(fitT);
-      fitT = setTimeout(() => { map.invalidateSize(); if (map._fit && !map._touched) map.fitBounds(...map._fit); }, 80);
+      fitT = setTimeout(map.refit, 80);
     }).observe(el);
     map.on('focus click', () => map.scrollWheelZoom.enable());
     map.on('mouseout', () => map.scrollWheelZoom.disable());
@@ -88,26 +90,61 @@
   const pin = (q, size = 26) => L.divIcon({ className: '', html: `<div class="mk" style="--qc:${QC[q]};width:${size}px;height:${size}px"></div>`, iconSize: [size, size], iconAnchor: [size / 2, size + 4], popupAnchor: [0, -size] });
 
   // ---------- explorer (mapa + seznam + filtry) ----------
-  function initExplorer(ex) {
-    const listEl = $('.ex-list', ex), empty = $('.ex-empty', ex), countEl = $('.ex-count', ex);
-    const cards = $$('.card', listEl);
-    const D = ex.dataset;
-    const isHome = !D.presetKraj && !D.presetType;
-    const f = { q: '', kraj: D.presetKraj || '', okres: D.presetOkres || '', type: D.presetType || '', quality: '', sort: 'rec', flags: new Set(), here: null };
+  // Data všech míst se načtou z /data/mista.json, karty se vykreslují po dávkách (PAGE),
+  // aby stránka s 200+ místy nebyla v prohlížeči těžká. Prvních pár karet je v HTML už ze serveru.
+  const PAGE = 24;
+  const escH = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const norm = (s) => s.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '');
+  let dataP;
+  const loadData = (url) => (dataP ||= fetch(url).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }));
+
+  function cardHTML(it, D) {
+    const [qs, qc] = D.qual[it.q];
+    const media = it.ph
+      ? `<img class="art" src="${it.ph.t}" srcset="${it.ph.t} 500w, ${it.ph.s} 1280w" sizes="(max-width: 700px) 92vw, 380px" alt="${escH(it.n + ' – foto: ' + it.ph.a)}" loading="lazy" decoding="async">`
+      : `<svg class="art" aria-hidden="true"><use href="#art-${it.t}"/></svg>`;
+    return `<article class="card" data-slug="${it.s}">
+  <a href="/koupaliste/${it.s}/" class="card-link">
+    <div class="card-art">${media}<span class="q-badge q${it.q}" style="--qc:${qc}"><i></i>${qs}</span></div>
+    <div class="card-body">
+      <div class="card-meta">${escH(it.tl)} · ${escH(it.o)}<span class="card-dist">${it._d != null ? fmtKm(it._d) : ''}</span></div>
+      <h3 class="card-title">${escH(it.n)}</h3>
+      <p class="card-desc">${escH(it.ds)}</p>
+      <ul class="card-facts">
+        <li title="Poslední odběr">${D.icons.calendar}${escH(it.dl)}</li>
+        <li title="Podíl vyhovujících rozborů za 5 sezón">${D.icons.drop}5 let: ${escH(it.rl)}</li>
+        ${it.dog ? `<li>${D.icons.paw}Se psem</li>` : ''}
+      </ul>
+    </div>
+  </a>
+  <button class="fav-btn" type="button" data-fav="${it.s}" aria-label="Uložit do oblíbených">${D.icons.heart}</button>
+</article>`;
+  }
+
+  async function initExplorer(ex) {
+    const D0 = ex.dataset;
+    const listEl = $('.ex-cards', ex), empty = $('.ex-empty', ex), countEl = $('.ex-count', ex), moreBtn = $('.ex-more', ex);
+    const isHome = !D0.presetKraj && !D0.presetType;
+    const f = { q: '', kraj: D0.presetKraj || '', okres: D0.presetOkres || '', type: D0.presetType || '', quality: '', sort: 'rec', flags: new Set(), here: null };
     const inp = $('input[name=q]', ex), selKraj = $('select[name=kraj]', ex), selType = $('select[name=type]', ex), selQ = $('select[name=quality]', ex), selSort = $('select[name=sort]', ex);
+
+    let DATA;
+    try { DATA = await loadData(D0.src); } catch { toast('Nepodařilo se načíst data míst'); return; }
+    const base = DATA.items.filter((it) => (!D0.presetKraj || it.k === D0.presetKraj) && (!D0.presetOkres || it.os === D0.presetOkres) && (!D0.presetType || it.t === D0.presetType));
+    const bySlug = new Map(base.map((it) => [it.s, it]));
 
     // URL parametry → filtry (sdílitelné odkazy)
     const P = new URLSearchParams(location.search);
     if (P.get('q')) { f.q = P.get('q'); inp.value = f.q; }
     if (P.get('kvalita')) { f.quality = P.get('kvalita'); selQ.value = f.quality; }
-    if (P.get('typ') && !D.presetType) { f.type = P.get('typ'); selType.value = f.type; }
+    if (P.get('typ') && !D0.presetType) { f.type = P.get('typ'); selType.value = f.type; }
     if (P.get('kraj') && selKraj) { f.kraj = P.get('kraj'); selKraj.value = f.kraj; }
     if (P.get('razeni')) { f.sort = P.get('razeni'); selSort.value = f.sort; }
     (P.get('filtr') || '').split(',').filter(Boolean).forEach((a) => f.flags.add(a));
     $$('.chip', ex).forEach((c) => c.setAttribute('aria-pressed', f.flags.has(c.dataset.flag)));
     if ([...P.keys()].length && !location.hash) ex.scrollIntoView();
 
-    // mapa
+    // mapa – značky pro všechna místa (i ta, jejichž karta zatím není vykreslená)
     const mapEl = $('.ex-map', ex);
     let map, cluster, here;
     const markers = new Map();
@@ -115,69 +152,80 @@
       map = baseMap(mapEl);
       map.fit(CZ);
       cluster = L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 42, spiderfyOnMaxZoom: true });
-      cards.forEach((c) => {
-        const q = +c.dataset.q;
-        const m = L.marker([+c.dataset.lat, +c.dataset.lng], { icon: pin(q), title: $('.card-title', c).textContent, riseOnHover: true });
-        const href = $('.card-link', c).getAttribute('href');
-        m.bindPopup(() => `<a class="pop" href="${href}"><div class="pop-art">${$('.art', c).outerHTML}</div><div class="pop-b"><b>${$('.card-title', c).innerHTML}</b><span>${$('.card-meta', c).firstChild.textContent}</span><br>${$('.q-badge', c).outerHTML}</div></a>`);
-        m.on('click', () => { highlight(c.dataset.slug, true); });
-        markers.set(c.dataset.slug, m);
-        c.addEventListener('mouseenter', () => highlight(c.dataset.slug));
-        c.addEventListener('mouseleave', () => highlight(null));
-      });
+      for (const it of base) {
+        const m = L.marker([it.la, it.lo], { icon: pin(it.q), title: it.n, riseOnHover: true });
+        m.bindPopup(() => {
+          const [qs, qc] = DATA.qual[it.q];
+          const img = it.ph ? `<img class="art" src="${it.ph.t}" alt="" loading="lazy">` : `<svg class="art" aria-hidden="true"><use href="#art-${it.t}"/></svg>`;
+          return `<a class="pop" href="/koupaliste/${it.s}/"><div class="pop-art">${img}</div><div class="pop-b"><b>${escH(it.n)}</b><span>${escH(it.tl)} · ${escH(it.o)}</span><br><span class="q-badge" style="--qc:${qc}"><i></i>${qs}</span></div></a>`;
+        });
+        m.on('click', () => reveal(it.s));
+        markers.set(it.s, m);
+      }
       map.addLayer(cluster);
     }
-    function highlight(slug, scroll) {
-      cards.forEach((c) => c.classList.toggle('hl', c.dataset.slug === slug));
-      markers.forEach((m, s) => { const el = m.getElement(); if (el) el.firstChild.classList.toggle('hl', s === slug); });
-      if (scroll && slug && matchMedia('(min-width: 901px)').matches) {
-        const c = cards.find((x) => x.dataset.slug === slug);
-        if (c) c.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-      }
-    }
 
-    function match(c) {
+    let vis = [], shown = PAGE;
+    function render() {
+      listEl.innerHTML = vis.slice(0, shown).map((it) => cardHTML(it, DATA)).join('');
+      const rest = vis.length - shown;
+      moreBtn.hidden = rest <= 0;
+      if (rest > 0) moreBtn.textContent = `Zobrazit další (${rest})`;
+      empty.hidden = vis.length > 0;
+      syncFav();
+    }
+    function highlight(slug) {
+      $$('.card', listEl).forEach((c) => c.classList.toggle('hl', c.dataset.slug === slug));
+      markers.forEach((m, s) => { const el = m.getElement(); if (el) el.firstChild.classList.toggle('hl', s === slug); });
+    }
+    function reveal(slug) {
+      const i = vis.findIndex((it) => it.s === slug);
+      if (i >= shown) { shown = Math.ceil((i + 1) / PAGE) * PAGE; render(); }
+      highlight(slug);
+      if (matchMedia('(min-width: 901px)').matches) $(`.card[data-slug="${slug}"]`, listEl)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
+    listEl.addEventListener('mouseover', (e) => { const c = e.target.closest('.card'); if (c) highlight(c.dataset.slug); });
+    listEl.addEventListener('mouseleave', () => highlight(null));
+    moreBtn.addEventListener('click', () => { shown += PAGE; render(); });
+    // automatické dočtení, když se tlačítko „Zobrazit další“ dostane na obrazovku
+    new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting) && !moreBtn.hidden) { shown += PAGE; render(); } }, { rootMargin: '300px' }).observe(moreBtn);
+
+    function match(it) {
       if (f.q) {
-        const words = f.q.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '').split(/\s+/).filter(Boolean);
-        const hay = c.dataset.name.normalize('NFD').replace(/\p{Diacritic}/gu, '') + ' ' + c.dataset.type;
-        if (!words.every((w) => hay.includes(w))) return false;
+        const words = norm(f.q).split(/\s+/).filter(Boolean);
+        if (!words.every((w) => it.x.includes(w))) return false;
       }
-      if (f.type && c.dataset.type !== f.type) return false;
-      if (f.kraj && c.dataset.kraj !== f.kraj) return false;
-      if (f.okres && c.dataset.okres !== f.okres) return false;
-      const q = +c.dataset.q;
-      if (f.quality === 'ok' && !(q === 1 || q === 2)) return false;
-      if (f.quality === 'best' && q !== 1) return false;
-      const fl = c.dataset.flags.split(' ');
-      for (const a of f.flags) if (!fl.includes(a)) return false;
+      if (f.type && it.t !== f.type) return false;
+      if (f.kraj && it.k !== f.kraj) return false;
+      if (f.okres && it.os !== f.okres) return false;
+      if (f.quality === 'ok' && !(it.q === 1 || it.q === 2)) return false;
+      if (f.quality === 'best' && it.q !== 1) return false;
+      for (const a of f.flags) if (!it.f.includes(a)) return false;
       return true;
     }
 
     let first = true;
     function apply() {
-      const vis = cards.filter(match);
-      cards.forEach((c) => {
-        c.hidden = !vis.includes(c);
-        const d = $('.card-dist', c);
-        if (f.here) { c._d = hav(f.here, { lat: +c.dataset.lat, lng: +c.dataset.lng }); d.textContent = fmtKm(c._d); } else d.textContent = '';
-      });
-      const rank = (c) => (+c.dataset.q || 6);
-      const rel = (c) => (c.dataset.rel === '' ? -1 : +c.dataset.rel);
+      vis = base.filter(match);
+      base.forEach((it) => { it._d = f.here ? hav(f.here, { lat: it.la, lng: it.lo }) : null; });
+      const rank = (it) => it.q || 6;
+      const rel = (it) => (it.r == null ? -1 : it.r);
       const sorters = {
         rec: (a, b) => rank(a) - rank(b) || rel(b) - rel(a),
         near: (a, b) => (f.here ? a._d - b._d : 0),
         rel: (a, b) => rel(b) - rel(a) || rank(a) - rank(b),
-        recent: (a, b) => b.dataset.date.localeCompare(a.dataset.date),
-        az: (a, b) => $('.card-title', a).textContent.localeCompare($('.card-title', b).textContent, 'cs'),
+        recent: (a, b) => (b.d || '').localeCompare(a.d || ''),
+        az: (a, b) => a.n.localeCompare(b.n, 'cs'),
       };
-      [...cards].sort(sorters[f.sort] || sorters.rec).forEach((c) => listEl.insertBefore(c, empty));
-      empty.hidden = vis.length > 0;
+      vis.sort(sorters[f.sort] || sorters.rec);
+      shown = PAGE;
+      render();
       countEl.innerHTML = `<b>${vis.length}</b> ${plural(vis.length, 'místo', 'místa', 'míst')}`;
       if (cluster) {
         cluster.clearLayers();
-        cluster.addLayers(vis.map((c) => markers.get(c.dataset.slug)));
+        cluster.addLayers(vis.map((it) => markers.get(it.s)));
         if (vis.length && !(first && isHome && !f.q && !f.flags.size && !f.quality && !f.kraj && !f.type)) {
-          const pts = vis.map((c) => [+c.dataset.lat, +c.dataset.lng]);
+          const pts = vis.map((it) => [it.la, it.lo]);
           if (f.here && f.sort === 'near') pts.splice(3); // ukaž nejbližší okolí
           if (f.here) pts.push([f.here.lat, f.here.lng]);
           map._touched = false;
@@ -221,7 +269,7 @@
     }));
     $('[data-reset]', ex)?.addEventListener('click', () => {
       f.q = ''; inp.value = ''; f.quality = ''; selQ.value = ''; f.flags.clear();
-      if (!D.presetType) { f.type = ''; selType.value = ''; }
+      if (!D0.presetType) { f.type = ''; selType.value = ''; }
       if (selKraj) { f.kraj = ''; selKraj.value = ''; }
       $$('.chip', ex).forEach((c) => c.setAttribute('aria-pressed', 'false')); apply();
     });
@@ -229,7 +277,7 @@
     tg.addEventListener('click', () => {
       const on = ex.classList.toggle('show-map');
       tg.querySelector('span').textContent = on ? 'Zobrazit seznam' : 'Zobrazit mapu';
-      if (map) setTimeout(() => map.invalidateSize(), 50);
+      if (map) setTimeout(map.refit, 50);
     });
     $$('a[href*="blizko=1"]').forEach((a) => a.addEventListener('click', (e) => {
       if (location.pathname === '/') { e.preventDefault(); ex.scrollIntoView({ behavior: 'smooth' }); locate(); }

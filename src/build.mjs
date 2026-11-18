@@ -18,22 +18,43 @@ const updated = fmtDate(fetchedAt.slice(0, 10));
 // krátký otisk obsahu souborů – po změně CSS/JS prohlížeče stáhnou novou verzi
 const ASSET_V = Object.fromEntries(['css', 'js'].map((k) => [k, createHash('sha1').update(fs.readFileSync(path.join(ROOT, 'assets', k === 'css' ? 'style.css' : 'app.js'))).digest('hex').slice(0, 8)]));
 
-const LEAFLET = `<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">`;
-const LEAFLET_JS = `<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>`;
+// Leaflet 1.9.4 + MarkerCluster 1.5.3 hostované na vlastním webu (assets/vendor)
+const LEAFLET = `<link rel="stylesheet" href="/assets/vendor/leaflet.css?v=1.9.4">
+<link rel="stylesheet" href="/assets/vendor/MarkerCluster.css?v=1.5.3">`;
+const LEAFLET_JS = `<script src="/assets/vendor/leaflet.js?v=1.9.4"></script>
+<script src="/assets/vendor/leaflet.markercluster.js?v=1.5.3"></script>`;
+const FONT_PRELOAD = ['fraunces-latin-opsz-normal', 'fraunces-latin-ext-opsz-normal', 'inter-latin-wght-normal', 'inter-latin-ext-wght-normal']
+  .map((f) => `<link rel="preload" href="/assets/fonts/${f}.woff2" as="font" type="font/woff2" crossorigin>`).join('\n');
 
 const sitemap = [];
 function write(urlPath, html) {
   const file = path.join(DIST, urlPath, 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html);
-  sitemap.push(urlPath);
+  if (!html.includes('content="noindex')) sitemap.push(urlPath);
 }
 
 // ---------- texty ----------
 const okresUrl = (s) => `/kraj/${s.kraj}/${s.okresSlug}/`;
 const relLabel = (r) => (r == null ? 'málo dat' : `${r} % čistá`);
+const FIRST_CARDS = 24; // tolik karet je v HTML hned, další dočte prohlížeč z /data/mista.json
+const recSort = (a, b) => (a.q || 6) - (b.q || 6) || (b.reliability ?? -1) - (a.reliability ?? -1);
+const normText = (x) => x.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+// kompaktní data míst pro mapu, filtry a dočítání karet
+function clientData() {
+  return {
+    icons: { calendar: icon('calendar'), drop: icon('drop'), paw: icon('paw'), heart: icon('heart') },
+    qual: Object.fromEntries(Object.entries(QUALITY).map(([q, v]) => [q, [v.short, v.color]])),
+    items: sites.map((s) => ({
+      s: s.slug, n: s.name, t: s.type, tl: TYPES[s.type].label, o: s.okres, os: s.okresSlug, k: s.kraj,
+      q: s.q, r: s.reliability, d: s.lastDate, dl: s.lastDate ? fmtDate(s.lastDate) : 'neměřeno', rl: relLabel(s.reliability),
+      f: [s.reliability >= 90 ? 'spolehlive' : '', !s.stale ? 'aktualni' : ''].filter(Boolean),
+      la: +s.lat.toFixed(5), lo: +s.lng.toFixed(5), ds: desc(s), dog: !!s.extra?.dog,
+      ph: s.photo ? { t: s.photo.thumb, s: s.photo.src, a: s.photo.author } : null,
+      x: normText([s.name, s.okres, s.k.name, TYPES[s.type].label, ...s.points.map((p) => p.title)].join(' ')),
+    })),
+  };
+}
 const MON_TEXT = {
   provozovatel: 'Kvalitu vody zde sleduje provozovatel koupaliště, výsledky nejsou součástí národní databáze MZ ČR.',
   nesledovano: 'Toto místo hygienici oficiálně nesledují, o kvalitě vody proto nemáme data. Před koupáním posuďte vodu sami (průhlednost, zbarvení).',
@@ -47,7 +68,7 @@ const desc = (s) => s.extra?.description || autoDesc(s);
 const lastLine = (s) => (s.lastDate ? `${QUALITY[s.q].short} · ${fmtDate(s.lastDate)}` : 'Bez měření');
 
 // ---------- layout ----------
-function layout({ title, desc: d, url, body, schema = [], map = false }) {
+function layout({ title, desc: d, url, body, schema = [], map = false, noindex = false }) {
   const ld = schema.map((s) => `<script type="application/ld+json">${JSON.stringify(s)}</script>`).join('\n');
   return `<!doctype html>
 <html lang="cs">
@@ -55,7 +76,7 @@ function layout({ title, desc: d, url, body, schema = [], map = false }) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
-<meta name="description" content="${esc(d)}">
+${noindex ? '<meta name="robots" content="noindex, follow">\n' : ''}<meta name="description" content="${esc(d)}">
 <link rel="canonical" href="${SITE.domain}${url}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(d)}">
@@ -69,8 +90,7 @@ function layout({ title, desc: d, url, body, schema = [], map = false }) {
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0f4f4c">
 <link rel="icon" href="data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#0f4f4c"/><path d="M6 19c3 2.5 6 2.5 10 0s7-2.5 10 0" stroke="#7fe0d2" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="16" cy="11" r="4" fill="#ffc861"/></svg>')}">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+${FONT_PRELOAD}
 ${map ? LEAFLET : ''}
 <link rel="stylesheet" href="/assets/style.css?v=${ASSET_V.css}">
 ${ld}
@@ -152,7 +172,7 @@ function card(s) {
 function explorer({ list, preset = {}, title = 'Mapa koupališť', id = 'mapa' }) {
   const typeOpts = Object.entries(TYPES).filter(([k]) => list.some((s) => s.type === k)).map(([k, t]) => `<option value="${k}"${preset.type === k ? ' selected' : ''}>${t.plural}</option>`).join('');
   const krajSel = preset.kraj ? '' : `<select name="kraj" aria-label="Kraj"><option value="">Celá ČR</option>${kraje.map((k) => `<option value="${k.slug}">${esc(k.short)}</option>`).join('')}</select>`;
-  return `<section class="explorer" id="${id}" data-preset-kraj="${preset.kraj || ''}" data-preset-okres="${preset.okres || ''}" data-preset-type="${preset.type || ''}">
+  return `<section class="explorer" id="${id}" data-src="/data/mista.json?v=${DATA_V}" data-preset-kraj="${preset.kraj || ''}" data-preset-okres="${preset.okres || ''}" data-preset-type="${preset.type || ''}">
   <div class="ex-head wrap">
     <h2>${esc(title)}</h2>
     <p class="ex-count" aria-live="polite"><b>${list.length}</b> ${plural(list.length, 'místo', 'místa', 'míst')}</p>
@@ -169,7 +189,7 @@ function explorer({ list, preset = {}, title = 'Mapa koupališť', id = 'mapa' }
     </div>
   </div>
   <div class="ex-body wrap">
-    <div class="ex-list">${list.map(card).join('')}<p class="ex-empty" hidden>Žádné místo neodpovídá filtrům. <button type="button" class="link-btn" data-reset>Zrušit filtry</button></p></div>
+    <div class="ex-list"><div class="ex-cards">${[...list].sort(recSort).slice(0, FIRST_CARDS).map(card).join('')}</div><p class="ex-empty" hidden>Žádné místo neodpovídá filtrům. <button type="button" class="link-btn" data-reset>Zrušit filtry</button></p>${list.length > FIRST_CARDS ? `<noscript><p class="muted small">Celý seznam míst najdete na stránkách <a href="/kraje/">jednotlivých krajů</a>.</p></noscript>` : ''}<button type="button" class="btn btn-ghost ex-more" hidden>Zobrazit další</button></div>
     <div class="ex-mapwrap"><div class="ex-map" role="region" aria-label="Mapa koupališť"></div>
       <div class="map-legend">${[1, 2, 3, 4, 5, 0].map((q) => `<span><i style="background:${QUALITY[q].color}"></i>${q || '–'}</span>`).join('')}<a href="/kvalita-vody/">Co znamenají barvy?</a></div>
     </div>
@@ -375,6 +395,7 @@ ${explorer({ list, preset: { kraj: k.slug, okres: list[0].okresSlug }, title: `M
     title: `Koupání ${where} – přírodní koupaliště a kvalita vody | ${SITE.short}`,
     desc: `Kde se koupat ${where} (${k.name}): ${list.slice(0, 3).map((s) => s.name).join(', ')}${list.length > 3 ? ' a další' : ''}. Aktuální rozbory vody a mapa.`,
     url, body, map: true, schema: [crumbSchema(items), faqSchema(faq)],
+    noindex: list.length < 2, // okres s jediným místem jen opakuje detail koupaliště
   }));
 }
 
@@ -621,9 +642,14 @@ function buildAbout() {
 }
 
 // ---------- run ----------
+// data pro klienta až zde – používají desc() a další funkce definované výše
+const CLIENT_JSON = JSON.stringify(clientData());
+const DATA_V = createHash('sha1').update(CLIENT_JSON).digest('hex').slice(0, 8);
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(path.join(DIST, 'assets'), { recursive: true });
-for (const f of fs.readdirSync(path.join(ROOT, 'assets'))) fs.copyFileSync(path.join(ROOT, 'assets', f), path.join(DIST, 'assets', f));
+fs.cpSync(path.join(ROOT, 'assets'), path.join(DIST, 'assets'), { recursive: true });
+fs.mkdirSync(path.join(DIST, 'data'), { recursive: true });
+fs.writeFileSync(path.join(DIST, 'data/mista.json'), CLIENT_JSON);
 
 buildHome();
 kraje.forEach(buildKraj);
@@ -642,5 +668,8 @@ fs.writeFileSync(path.join(DIST, '404.html'), layout({
 }).replace('<meta name="description"', '<meta name="robots" content="noindex">\n<meta name="description"'));
 
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap.filter((u) => u !== '/oblibene/').map((u) => `  <url><loc>${SITE.domain}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+// Cloudflare Pages: soubory s otiskem verze v adrese (?v=…) nebo s neměnným obsahem si prohlížeč smí držet rok
+fs.writeFileSync(path.join(DIST, '_headers'), ['/assets/fonts/*', '/assets/vendor/*', '/assets/style.css', '/assets/app.js', '/data/mista.json']
+  .map((p) => `${p}\n  Cache-Control: public, max-age=31536000, immutable`).join('\n') + '\n');
 fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nDisallow: /oblibene/\nSitemap: ${SITE.domain}/sitemap.xml\n`);
 console.log(`Hotovo: ${sitemap.length} stránek, ${sites.length} míst (sezóna ${season}) v /dist`);

@@ -64,6 +64,13 @@ Ručně ho lze spustit na GitHubu v záložce Actions → Aktualizace dat → Ru
 Mapa: s klíčem `MAPY_API_KEY` používá dlaždice Mapy.com (s povinným logem a atribucí), bez klíče
 (lokální vývoj) veřejné dlaždice OSM.
 
+## Výkon
+- Stránky s mapou mají v HTML jen prvních 24 karet; data všech míst jsou v `/data/mista.json` (generuje build)
+  a karty se dočítají v prohlížeči (tlačítko „Zobrazit další“ + automaticky při scrollování).
+- Písma (Fraunces, Inter) a Leaflet jsou v `assets/fonts` a `assets/vendor` – žádné externí CDN ani Google Fonts.
+- `dist/_headers` nastaví roční cache pro soubory s otiskem verze (`?v=…`).
+- Okresy s jediným místem mají `noindex, follow` a nejsou v sitemap (tenký obsah).
+
 ## Zbývá doplnit
 - Kontaktní e-mail je v `src/lib.mjs` (`SITE.email`)
 - Ověřit redakční doplňky a GPS míst z `dalsi-mista.json`
