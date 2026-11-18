@@ -1,4 +1,4 @@
-# Koupačka – katalog přírodních koupališť v ČR
+# Přírodní koupání v Česku – katalog přírodních koupališť (prirodni-koupaliste.cz)
 
 Statický web generovaný z oficiálních dat MZ ČR. Bez závislostí, stačí Node.js.
 
@@ -65,5 +65,5 @@ Mapa: s klíčem `MAPY_API_KEY` používá dlaždice Mapy.com (s povinným logem
 (lokální vývoj) veřejné dlaždice OSM.
 
 ## Zbývá doplnit
-- Kontaktní e-mail pro „Nahlásit chybu“ (teď `info@example.com` v `src/build.mjs`)
+- Kontaktní e-mail je v `src/lib.mjs` (`SITE.email`)
 - Ověřit redakční doplňky a GPS míst z `dalsi-mista.json`

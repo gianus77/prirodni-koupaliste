@@ -1,8 +1,10 @@
 // Sdílené konstanty a pomocné funkce pro generátor webu.
 
 export const SITE = {
-  name: 'Koupačka',
+  name: 'Přírodní koupání v Česku',
+  short: 'Přírodní koupání', // do titulků stránek (kratší, s klíčovým slovem)
   tagline: 'Přírodní koupaliště v Česku',
+  email: 'adamgiang.c@gmail.com',
   domain: 'https://prirodni-koupaliste.cz',
   season: 2026,
   // Klíč k Mapy.com API – nastavuje se jako proměnná prostředí MAPY_API_KEY (Cloudflare Pages → Settings → Variables).

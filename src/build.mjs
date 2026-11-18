@@ -58,6 +58,12 @@ function layout({ title, desc: d, url, body, schema = [], map = false }) {
 <meta property="og:description" content="${esc(d)}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="${SITE.name}">
+<meta property="og:url" content="${SITE.domain}${url}">
+<meta property="og:image" content="${SITE.domain}/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0f4f4c">
 <link rel="icon" href="data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#0f4f4c"/><path d="M6 19c3 2.5 6 2.5 10 0s7-2.5 10 0" stroke="#7fe0d2" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="16" cy="11" r="4" fill="#ffc861"/></svg>')}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -71,7 +77,7 @@ ${artSprite()}
 <a class="skip" href="#obsah">Přeskočit na obsah</a>
 <header class="site-header">
   <div class="wrap hdr">
-    <a class="logo" href="/" aria-label="${SITE.name} – domů"><span class="logo-mark">${icon('wave')}</span><span>${SITE.name}</span></a>
+    <a class="logo" href="/" aria-label="${SITE.name} – domů"><span class="logo-mark">${icon('wave')}</span><span class="logo-text">Přírodní koupání<small>v Česku</small></span></a>
     <nav class="nav" aria-label="Hlavní navigace">
       <a href="/#mapa">Mapa</a>
       <a href="/kraje/">Kraje</a>
@@ -89,14 +95,14 @@ ${body}
 <footer class="site-footer">
   <div class="wrap foot">
     <div>
-      <a class="logo logo-light" href="/"><span class="logo-mark">${icon('wave')}</span><span>${SITE.name}</span></a>
+      <a class="logo logo-light" href="/"><span class="logo-mark">${icon('wave')}</span><span class="logo-text">Přírodní koupání<small>v Česku</small></span></a>
       <p>Katalog ${sites.length} přírodních koupališť, přehrad, rybníků a biotopů v ČR, kde hygienici sledují kvalitu vody. Data přebíráme z otevřené služby MZ ČR (portál koupaci-vody.cz).</p>
     </div>
     <div><h4>Kraje</h4><ul>${kraje.map((k) => `<li><a href="/kraj/${k.slug}/">${esc(k.short)}</a></li>`).join('')}</ul></div>
     <div><h4>Typy koupání</h4><ul>${Object.values(TYPES).map((t) => `<li><a href="/typ/${t.slug}/">${t.plural}</a></li>`).join('')}</ul>
       <h4>Průvodce</h4><ul><li><a href="/kvalita-vody/">Jak číst kvalitu vody</a></li><li><a href="/kvalita-vody/#sinice">Sinice a koupání</a></li><li><a href="/autori-fotek/">Autoři fotografií</a></li></ul></div>
   </div>
-  <div class="wrap foot-bottom">© ${new Date().getFullYear()} ${SITE.name} · Data o kvalitě vody © MZ ČR / KHS · Mapové podklady © OpenStreetMap · Počasí Open-Meteo</div>
+  <div class="wrap foot-bottom">© ${new Date().getFullYear()} ${SITE.name} · Data o kvalitě vody © MZ ČR / KHS · Mapové podklady © Seznam.cz a.s. a další (Mapy.com) · Počasí Open-Meteo · <a href="/o-webu/">O webu a kontakt</a></div>
 </footer>
 ${map ? `${LEAFLET_JS}\n<script>window.MAPY_KEY = ${JSON.stringify(SITE.mapyKey)};</script>` : ''}
 <script src="/assets/app.js" defer></script>
@@ -292,7 +298,7 @@ ${explorer({ list: sites })}
 </section>`;
 
   write('/', layout({
-    title: `Přírodní koupaliště v Česku – mapa a kvalita vody ${season} | ${SITE.name}`,
+    title: `${SITE.name} – mapa přírodních koupališť a kvalita vody ${season}`,
     desc: `Mapa ${sites.length} přírodních koupališť, přehrad, rybníků a biotopů v ČR. Oficiální rozbory vody od hygieniků, historie kvality za 5 let, sinice a počasí.`,
     url: '/', body, map: true,
     schema: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.domain + '/', potentialAction: { '@type': 'SearchAction', target: SITE.domain + '/?q={search_term_string}', 'query-input': 'required name=search_term_string' } }, faqSchema(faq)],
@@ -335,7 +341,7 @@ ${explorer({ list, preset: { kraj: k.slug }, title: `Mapa koupališť – ${k.sh
   <aside class="guide-card"><h3>Další kraje</h3><ul class="link-list">${kraje.filter((x) => x.slug !== k.slug).map((x) => `<li><a href="/kraj/${x.slug}/">${esc(x.short)}</a></li>`).join('')}</ul></aside>
 </section>`;
   write(`/kraj/${k.slug}/`, layout({
-    title: `Přírodní koupaliště ${k.loc} (${season}) – mapa a kvalita vody | ${SITE.name}`,
+    title: `Přírodní koupaliště ${k.loc} (${season}) – mapa a kvalita vody | ${SITE.short}`,
     desc: `${list.length} ${plural(list.length, 'místo', 'místa', 'míst')} ke koupání ${k.loc}: přehrady, rybníky, biotopy a jezera. Oficiální rozbory vody, historie kvality, sinice a počasí na mapě.`,
     url: `/kraj/${k.slug}/`, body, map: true, schema: [crumbSchema(items), faqSchema(faq)],
   }));
@@ -363,7 +369,7 @@ ${explorer({ list, preset: { kraj: k.slug, okres: list[0].okresSlug }, title: `M
   <aside class="guide-card"><h3>Další okresy – ${esc(k.short)}</h3><ul class="link-list">${otherOkresy.map((s) => `<li><a href="${okresUrl(s)}">${esc(s.okres)}</a></li>`).join('') || '<li>Žádné další</li>'}</ul></aside>
 </section>`;
   write(url, layout({
-    title: `Koupání ${where} – přírodní koupaliště a kvalita vody | ${SITE.name}`,
+    title: `Koupání ${where} – přírodní koupaliště a kvalita vody | ${SITE.short}`,
     desc: `Kde se koupat ${where} (${k.name}): ${list.slice(0, 3).map((s) => s.name).join(', ')}${list.length > 3 ? ' a další' : ''}. Aktuální rozbory vody a mapa.`,
     url, body, map: true, schema: [crumbSchema(items), faqSchema(faq)],
   }));
@@ -507,7 +513,7 @@ function buildDetail(s) {
         <li>${icon('sun')}<span>Vzduch teď</span><b data-air>…</b></li>
       </ul>
       <a class="btn btn-accent btn-block" href="${gmaps}" target="_blank" rel="noopener">${icon('nav')}Navigovat sem</a>
-      <p class="muted small">Data MZ ČR aktualizována ${updated}. <a href="mailto:info@example.com?subject=${encodeURIComponent('Oprava: ' + s.name)}">Nahlásit chybu</a></p>
+      <p class="muted small">Data MZ ČR aktualizována ${updated}. <a href="mailto:${SITE.email}?subject=${encodeURIComponent('Oprava: ' + s.name)}">Nahlásit chybu</a></p>
     </div>
   </aside>
 </div>
@@ -520,7 +526,7 @@ function buildDetail(s) {
 <script type="application/json" id="nearby-data">${JSON.stringify([...s.points.map((p) => ({ lat: p.lat, lng: p.lng, q: p.last && +p.last.date.slice(0, 4) === season ? p.last.q : 0, name: p.title, main: true })), ...nearby.map(({ o }) => ({ slug: o.slug, name: o.name, lat: o.lat, lng: o.lng, q: o.q }))])}</script>`;
 
   write(`/koupaliste/${s.slug}/`, layout({
-    title: `${s.name} – kvalita vody ${season}, koupání | ${SITE.name}`,
+    title: `${s.name} – kvalita vody ${season}, koupání | ${SITE.short}`,
     desc: `${s.name} (okres ${s.okres}): ${Q.long.toLowerCase()}${s.lastDate ? ` (odběr ${fmtDate(s.lastDate)})` : ''}.${s.reliability != null ? ` Za 5 let vyhovělo ${s.reliability} % rozborů.` : ''} Historie kvality, počasí a cesta.`,
     url: `/koupaliste/${s.slug}/`, body, map: true, schema,
   }));
@@ -543,7 +549,7 @@ ${explorer({ list, preset: { type: key }, title: `${t.plural} na mapě` })}
 <section class="wrap section"><div class="sec-head"><h2>${t.plural} podle krajů</h2></div>
 <div class="okresy">${byKraj.map(([k, l]) => `<div class="okres"><h3><a href="/kraj/${k.slug}/">${esc(k.name)}</a></h3><ul>${l.map((s) => listRow(s, `${esc(s.okres)} · ${lastLine(s)}`)).join('')}</ul></div>`).join('')}</div></section>`;
   write(`/typ/${t.slug}/`, layout({
-    title: `${t.h1} v Česku – mapa a kvalita vody | ${SITE.name}`,
+    title: `${t.h1} v Česku – mapa a kvalita vody | ${SITE.short}`,
     desc: `${t.intro} Mapa ${list.length} míst s oficiálními rozbory vody.`,
     url: `/typ/${t.slug}/`, body, map: true, schema: [crumbSchema(items)],
   }));
@@ -554,13 +560,13 @@ function buildKrajeIndex() {
   const items = [['Domů', '/'], ['Kraje', '/kraje/']];
   const body = `${crumbs(items)}<header class="page-head wrap"><h1>Koupání podle krajů</h1><p class="lead">Vyberte kraj a zobrazte všechna přírodní koupaliště, jejich kvalitu vody a historii měření.</p></header>
 <section class="wrap section"><div class="kraje-grid">${kraje.map((k) => { const l = sites.filter((s) => s.kraj === k.slug); return `<a class="kraj-card" href="/kraj/${k.slug}/"><span class="kc-name">${esc(k.name)}</span><span class="kc-meta">${l.length} ${plural(l.length, 'místo', 'místa', 'míst')}</span><span class="kc-bar">${l.map((s) => `<i style="background:${QUALITY[s.q].color}"></i>`).join('')}</span></a>`; }).join('')}</div></section>`;
-  write('/kraje/', layout({ title: `Přírodní koupaliště podle krajů | ${SITE.name}`, desc: 'Přehled přírodních koupališť ve všech 14 krajích ČR s oficiální kvalitou vody.', url: '/kraje/', body, schema: [crumbSchema(items)] }));
+  write('/kraje/', layout({ title: `Přírodní koupaliště podle krajů | ${SITE.short}`, desc: 'Přehled přírodních koupališť ve všech 14 krajích ČR s oficiální kvalitou vody.', url: '/kraje/', body, schema: [crumbSchema(items)] }));
 }
 
 function buildFav() {
   const body = `${crumbs([['Domů', '/'], ['Oblíbené', '/oblibene/']])}<header class="page-head wrap"><h1>Moje oblíbená koupaliště</h1><p class="lead">Místa, která jste si uložili srdíčkem. Ukládají se jen ve vašem prohlížeči.</p></header>
 <section class="wrap section"><div class="grid-cards" data-favlist>${sites.map(card).join('')}</div><p class="ex-empty" data-favempty hidden>Zatím nemáte nic uloženo. <a href="/#mapa">Projděte mapu →</a></p></section>`;
-  write('/oblibene/', layout({ title: `Oblíbená koupaliště | ${SITE.name}`, desc: 'Vaše uložená koupaliště.', url: '/oblibene/', body }));
+  write('/oblibene/', layout({ title: `Oblíbená koupaliště | ${SITE.short}`, desc: 'Vaše uložená koupaliště.', url: '/oblibene/', body }));
 }
 
 function buildGuide() {
@@ -576,7 +582,7 @@ function buildGuide() {
   <h2>Co je „dlouhodobě čistá voda“</h2>
   <p>U každého místa počítáme, kolik procent rozborů za posledních 5 sezón dopadlo stupněm 1 nebo 2. Jedno špatné měření může být náhoda – dlouhodobý podíl ukazuje, kde se dá na vodu spolehnout.</p>
 </section>`;
-  write('/kvalita-vody/', layout({ title: `Kvalita vody ke koupání – stupně 1–5 a sinice | ${SITE.name}`, desc: 'Co znamená hodnocení kvality vody 1 až 5, jak poznat sinice a odkud pocházejí data hygieniků.', url: '/kvalita-vody/', body, schema: [crumbSchema(items)] }));
+  write('/kvalita-vody/', layout({ title: `Kvalita vody ke koupání – stupně 1–5 a sinice | ${SITE.short}`, desc: 'Co znamená hodnocení kvality vody 1 až 5, jak poznat sinice a odkud pocházejí data hygieniků.', url: '/kvalita-vody/', body, schema: [crumbSchema(items)] }));
 }
 
 function buildCredits() {
@@ -584,7 +590,31 @@ function buildCredits() {
   const list = sites.filter((s) => s.photo);
   const body = `${crumbs(items)}<header class="page-head wrap"><h1>Autoři fotografií</h1><p class="lead">Fotografie míst pocházejí z Wikimedia Commons a jsou použity pod svobodnými licencemi. Děkujeme všem autorům. U míst bez vhodné fotky zobrazujeme ilustraci.</p></header>
 <section class="wrap section"><div class="credits"><table><thead><tr><th>Místo</th><th>Autor</th><th>Licence</th><th>Soubor</th></tr></thead><tbody>${list.map((s) => `<tr><td><a href="/koupaliste/${s.slug}/">${esc(s.name)}</a></td><td>${esc(s.photo.author)}</td><td>${s.photo.licenseUrl ? `<a href="${s.photo.licenseUrl}" target="_blank" rel="noopener">${esc(s.photo.license)}</a>` : esc(s.photo.license)}</td><td><a href="${s.photo.page}" target="_blank" rel="noopener">${esc(s.photo.file.replace(/^File:/, ''))}</a></td></tr>`).join('')}</tbody></table></div></section>`;
-  write('/autori-fotek/', layout({ title: `Autoři fotografií | ${SITE.name}`, desc: 'Seznam autorů a licencí fotografií použitých na webu.', url: '/autori-fotek/', body, schema: [crumbSchema(items)] }));
+  write('/autori-fotek/', layout({ title: `Autoři fotografií | ${SITE.short}`, desc: 'Seznam autorů a licencí fotografií použitých na webu.', url: '/autori-fotek/', body, schema: [crumbSchema(items)] }));
+}
+
+function buildAbout() {
+  const items = [['Domů', '/'], ['O webu a kontakt', '/o-webu/']];
+  const official = sites.filter((s) => s.monitoring === 'mz').length;
+  const mail = `<a href="mailto:${SITE.email}">${SITE.email}</a>`;
+  const body = `${crumbs(items)}<header class="page-head wrap"><p class="eyebrow">O webu</p><h1>${SITE.name}</h1><p class="lead">Přehledný katalog přírodních koupališť, přehrad, rybníků, lomů a biotopů v celé České republice – s oficiálními údaji o kvalitě vody na jednom místě.</p></header>
+<section class="wrap section prose">
+  <h2>Co tu najdete</h2>
+  <p>Katalog obsahuje ${sites.length} míst ke koupání v přírodě. U ${official} z nich pravidelně sledují kvalitu vody krajské hygienické stanice – zobrazujeme poslední rozbor, historii měření za 5 let a podíl vyhovujících rozborů. U ostatních míst uvádíme, kdo kvalitu vody sleduje, případně že ji nesleduje nikdo.</p>
+  <h2>Odkud bereme data</h2>
+  <ul class="tips">
+    <li>${icon('drop')}<span><strong>Kvalita vody:</strong> Ministerstvo zdravotnictví ČR a krajské hygienické stanice (otevřená služba, ze které čerpá i portál koupaci-vody.cz). V koupací sezóně data aktualizujeme denně.</span></li>
+    <li>${icon('list')}<span><strong>Další místa:</strong> weby krajských hygienických stanic a seznamy koupacích vod MZ ČR.</span></li>
+    <li>${icon('map')}<span><strong>Mapy:</strong> © Seznam.cz a.s. a další (Mapy.com), polohy částečně z OpenStreetMap.</span></li>
+    <li>${icon('sun')}<span><strong>Počasí:</strong> Open-Meteo.</span></li>
+    <li>${icon('heart')}<span><strong>Fotografie:</strong> Wikimedia Commons pod svobodnými licencemi – <a href="/autori-fotek/">seznam autorů</a>.</span></li>
+  </ul>
+  <h2>Upozornění</h2>
+  <p>Informace na webu mají pouze informativní charakter. Kvalita vody se mezi jednotlivými odběry může rychle změnit, zejména v horkém počasí. Za aktuální stav odpovídají hygienici a provozovatelé koupališť – před koupáním vždy posuďte stav vody a dbejte bezpečnostních pokynů na místě. Koupání v přírodě je na vlastní nebezpečí.</p>
+  <h2>Kontakt</h2>
+  <p>Našli jste chybu, chybí vám tu oblíbené místo, nebo máte fotku koupaliště, kterou byste rádi poskytli? Napište nám na ${mail}.</p>
+</section>`;
+  write('/o-webu/', layout({ title: `O webu a kontakt | ${SITE.short}`, desc: `${SITE.name}: odkud bereme data o kvalitě vody, upozornění a kontakt.`, url: '/o-webu/', body, schema: [crumbSchema(items)] }));
 }
 
 // ---------- run ----------
@@ -600,10 +630,11 @@ buildKrajeIndex();
 buildFav();
 buildGuide();
 buildCredits();
+buildAbout();
 
 // 404 – Cloudflare Pages ji servíruje automaticky pro neexistující adresy
 fs.writeFileSync(path.join(DIST, '404.html'), layout({
-  title: `Stránka nenalezena | ${SITE.name}`, desc: 'Stránka nenalezena.', url: '/404',
+  title: `Stránka nenalezena | ${SITE.short}`, desc: 'Stránka nenalezena.', url: '/404',
   body: `<header class="page-head wrap" style="padding-top:48px"><p class="eyebrow">Chyba 404</p><h1>Tady se koupat nedá</h1><p class="lead">Stránku jsme nenašli – možná se přesunula nebo jste se překlepli v adrese.</p><p><a class="btn btn-accent" href="/">Zpět na mapu koupališť</a> <a class="btn btn-ghost" href="/kraje/">Koupání podle krajů</a></p></header>`,
 }).replace('<meta name="description"', '<meta name="robots" content="noindex">\n<meta name="description"'));
 
