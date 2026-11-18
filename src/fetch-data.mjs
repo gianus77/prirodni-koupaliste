@@ -45,7 +45,19 @@ console.log('Stahuji historii hodnocení…');
 const evals = (await all(1)).map((f) => f.attributes).map(({ bathingPlaceId, date, result }) => ({ id: bathingPlaceId, date, result }));
 
 fs.mkdirSync(OUT, { recursive: true });
-const meta = { source: BASE, fetchedAt: new Date().toISOString() };
-fs.writeFileSync(path.join(OUT, 'mzcr-mista.json'), JSON.stringify({ ...meta, places }, null, 1));
-fs.writeFileSync(path.join(OUT, 'mzcr-hodnoceni.json'), JSON.stringify({ ...meta, evaluations: evals }));
-console.log(`Hotovo: ${places.length} míst, ${evals.length} hodnocení → data/raw/`);
+const F_MISTA = path.join(OUT, 'mzcr-mista.json');
+const F_HODN = path.join(OUT, 'mzcr-hodnoceni.json');
+
+// Soubory přepíšeme jen při skutečné změně dat. Samotné datum stažení (fetchedAt) změnu netvoří –
+// jinak by každý běh vytvořil commit a zbytečně spustil nové sestavení webu.
+const old = (file, key) => { try { return JSON.stringify(JSON.parse(fs.readFileSync(file, 'utf8'))[key]); } catch { return null; } };
+const changed = old(F_MISTA, 'places') !== JSON.stringify(places) || old(F_HODN, 'evaluations') !== JSON.stringify(evals);
+
+if (!changed) {
+  console.log(`Beze změny: ${places.length} míst, ${evals.length} hodnocení – soubory ponechány.`);
+} else {
+  const meta = { source: BASE, fetchedAt: new Date().toISOString() };
+  fs.writeFileSync(F_MISTA, JSON.stringify({ ...meta, places }, null, 1));
+  fs.writeFileSync(F_HODN, JSON.stringify({ ...meta, evaluations: evals }));
+  console.log(`Aktualizováno: ${places.length} míst, ${evals.length} hodnocení → data/raw/`);
+}
