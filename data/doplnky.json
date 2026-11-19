@@ -264,23 +264,47 @@
     "parking": "Placené parkoviště u areálu"
   },
   "30238": {
-    "overeno": false,
-    "description": "Přehrada v Hostivařském lesoparku s volně přístupnými písčitými plážemi, půjčovnou šlapadel a in-line stezkou kolem dokola.",
-    "fee": null,
-    "dog": true,
+    "displayName": "Hostivařská přehrada",
+    "overeno": true,
+    "overenoDatum": "2026-11-19",
+    "photo": "File:Hostivařská přehrada.jpg",
+    "photoAlt": "Hostivařská přehrada s písečnou pláží na protějším břehu, koupaliště Hostivař v Praze",
+    "seoTitle": "Hostivař koupaliště: vstupné, pláže a kvalita vody",
+    "seoDescription": "Koupaliště Hostivař na Hostivařské přehradě: písčitá pláž s pozvolným vstupem, nudistická pláž, vstupné 170 Kč a autobusy k pláži. Psi mají zákaz.",
+    "description": "Hostivařská přehrada na jihovýchodě Prahy má dlouhou písčitou pláž s pozvolným vstupem do vody a oddělenou nudistickou pláž. Areál provozuje firma Hostik, k dispozici jsou sprchy, občerstvení, dětské hřiště a půjčovna šlapadel i paddleboardů.",
+    "fee": "170 Kč celý den, od 15 hodin 130 Kč, od 18 hodin 70 Kč",
+    "feeDetail": "Studenti 140 Kč, děti 100 až 140 cm, senioři a ZTP 110 Kč, rodinné 2+2 400 Kč. Děti do 100 cm zdarma. Vstupné jen v hotovosti, Multisport bez doplatku.",
+    "dog": false,
+    "hours": "Květen až září denně od 10 do 20 hodin, vstup do areálu do 19 hodin",
+    "mhd": "K hlavní pláži autobusy 177, 181, 506 a 609 (Selská nebo Košík). K nudistické pláži autobusy na Jižní Město (asi 450 m)",
+    "parking": "Veřejné parkoviště u hlavní pláže zdarma, nudistická pláž vlastní parkoviště nemá",
+    "entry": "pozvolný",
+    "bottom": "písčitá pláž",
     "amenities": [
       "wc",
+      "sprchy",
       "obcerstveni",
-      "parkovani",
       "pujcovna",
-      "detske"
+      "detske",
+      "nudi",
+      "parkovani"
     ],
-    "bottom": "písek",
-    "entry": "pozvolný",
-    "depth": "až 4 m",
-    "season": "červen–září",
-    "mhd": "Autobus 213 – zastávka Hostivařská přehrada",
-    "parking": "Parkoviště u lesoparku Hostivař"
+    "web": "https://www.hostivarskaprehrada.cz/",
+    "sources": [
+      {
+        "nazev": "Hostivařská přehrada: ceník",
+        "url": "https://www.hostivarskaprehrada.cz/ceniky/"
+      },
+      {
+        "nazev": "Hostivařská přehrada: kontakty a doprava",
+        "url": "https://www.hostivarskaprehrada.cz/kontakty/"
+      },
+      {
+        "nazev": "Prague City Tourism (prague.eu)",
+        "url": "https://prague.eu/cs/objevujte/hostivarska-prehrada/"
+      }
+    ],
+    "nameLoc": "na Hostivařské přehradě"
   },
   "35059": {
     "overeno": false,
@@ -303,6 +327,40 @@
     "season": "květen–září",
     "mhd": "Vlak do Brandýsa nad Labem, dále autobus 401",
     "parking": "Velké placené parkoviště u vstupu"
+  },
+  "84084": {
+    "displayName": "Přírodní koupaliště Motol",
+    "overeno": true,
+    "overenoDatum": "2026-11-19",
+    "photo": "File:Rybník Motol, koupaliště.jpg",
+    "photoAlt": "Travnatá pláž svažující se k rybníku na přírodním koupališti Motol v Praze 5",
+    "seoTitle": "Motol koupaliště: vstup zdarma, plavčík a kvalita vody",
+    "seoDescription": "Přírodní koupaliště Motol v Praze 5: v sezóně 2026 vstup zdarma, písečné dno, plavčík a dětský koutek. Podívejte se na rozbory vody za 5 let.",
+    "description": "Přírodní koupaliště Motol leží v údolí pod Motolskou nemocnicí v Praze 5. Rybník má plochu 4 100 m², písečné dno a u hráze hloubku asi 3 m. Na bezpečnost dohlíží plavčík a pravá část travnaté pláže slouží nudistům.",
+    "fee": "V sezóně 2026 zdarma, dříve 140 Kč",
+    "feeDetail": "Vstup byl zdarma kvůli stavbě nového zázemí se saunami. V předchozích letech stálo vstupné 140 Kč, děti 80 Kč, od 17 hodin 70 Kč.",
+    "hours": "Květen až září denně od 9.30 do 20 hodin",
+    "depth": "u hráze asi 3 m",
+    "bottom": "písečné dno, plocha 4 100 m²",
+    "amenities": [
+      "wc",
+      "sprchy",
+      "obcerstveni",
+      "plavcik",
+      "detske",
+      "nudi"
+    ],
+    "sources": [
+      {
+        "nazev": "Prague City Tourism (prague.eu)",
+        "url": "https://prague.eu/cs/objevujte/prirodni-koupaliste-motol/"
+      },
+      {
+        "nazev": "Kudy z nudy",
+        "url": "https://www.kudyznudy.cz/aktivity/prirodni-koupaliste-motol-v-praze"
+      }
+    ],
+    "nameLoc": "na koupališti Motol"
   },
   "84096": {
     "overeno": false,
@@ -341,6 +399,45 @@
     "mhd": "Tramvaj 1 – Přístaviště, dále lodní doprava",
     "parking": "Parkoviště Rokle (v sezóně placené)",
     "name": "Brněnská přehrada – Rokle a Osada"
+  },
+  "312893": {
+    "displayName": "Biotop Radotín",
+    "overeno": true,
+    "overenoDatum": "2026-11-19",
+    "seoTitle": "Biotop Radotín: vstupné, otevírací doba a kvalita vody",
+    "seoDescription": "Biotop Radotín v Praze 5: koupání bez chloru, celodenní vstupné 200 Kč, parkování u areálu a voda, která v sezóně 2026 vždy vyhověla hygienikům.",
+    "description": "Biotop Radotín je koupací jezero v Praze 5, kde vodu čistí rostliny a filtry bez chloru. Plavecká část má hloubku až 3,25 m, neplavecká 0,4 až 1,2 m. V sezóně 2026 vyhověly hygienikům všechny rozbory vody.",
+    "fee": "200 Kč celý den (2026)",
+    "feeDetail": "Zlevněné vstupné 160 Kč (děti 6 až 12 let, senioři, ZTP), rodinné 2+2 500 Kč, hodina 60 Kč, 4 hodiny 150 Kč. Děti do 6 let zdarma.",
+    "hours": "V létě denně od 9 do 20 hodin, v září od 10 do 18 hodin. Ranní plavání pro držitele permanentek. Sezóna 2026 skončila 18. 9.",
+    "parking": "U biotopu 55 míst (1,5 hodiny zdarma, pak 20 Kč za hodinu, nejvýš 80 Kč za den). Zdarma u sportovní haly (350 m) a v ulici Ke Zděři (150 m)",
+    "depth": "až 3,25 m, neplavecká část 0,4 až 1,2 m",
+    "bottom": "koupací jezero zhruba 62 × 75 m",
+    "amenities": [
+      "wc",
+      "sprchy",
+      "obcerstveni",
+      "pujcovna",
+      "detske",
+      "bezbarier",
+      "parkovani"
+    ],
+    "web": "https://www.biotopradotin.cz/",
+    "sources": [
+      {
+        "nazev": "Biotop Radotín: ceník 2026",
+        "url": "https://biotopradotin.cz/cenik/"
+      },
+      {
+        "nazev": "Biotop Radotín: parkování",
+        "url": "https://biotopradotin.cz/parkovani/"
+      },
+      {
+        "nazev": "Prague City Tourism (prague.eu)",
+        "url": "https://prague.eu/cs/objevujte/biotop-radotin/"
+      }
+    ],
+    "nameLoc": "v Biotopu Radotín"
   },
   "334317": {
     "overeno": false,
@@ -403,6 +500,76 @@
     "mhd": "Vlak do České Skalice, 15 min pěšky",
     "parking": "Parkoviště u kempu Rozkoš"
   },
+  "1029097": {
+    "displayName": "Koupaliště Lhotka",
+    "overeno": true,
+    "overenoDatum": "2026-11-19",
+    "photo": "File:Praha Lhotka Biotop Lhotka.jpg",
+    "photoAlt": "Koupací jezero biotopu Lhotka obklopené trávníkem a stromy, přírodní koupaliště v Praze 4",
+    "seoTitle": "Koupaliště Lhotka: vstupné, otevírací doba a kvalita vody",
+    "seoDescription": "Koupaliště Lhotka v Praze 4: přírodní koupací jezero s brouzdalištěm, vstupné 180 Kč, autobusy na Lhotku a výsledky rozborů vody za 5 let.",
+    "description": "Koupaliště Lhotka v Praze 4 je koupací biotop o rozloze 5 570 m² s vodou čištěnou bez chemie. Plavecká část je hluboká až 3,25 m, neplavecká do 1 m a pro malé děti je tu brouzdaliště.",
+    "fee": "180 Kč celý den, od 15 hodin 130 Kč",
+    "feeDetail": "Děti do 15 let, senioři nad 65 let a ZTP 120 Kč (odpoledne 100 Kč), rodinné 2+2 480 Kč. Děti do 1 roku zdarma. Ceník platný od 1. 6. 2025, platba kartou možná.",
+    "hours": "Červenec a srpen denně od 9 do 20 hodin, v červnu a září kratší provoz. Sezóna 2026 skončila 16. 9.",
+    "mhd": "Autobusy 121, 139, 150, 157 a 197 na zastávku Lhotka nebo na zastávku Novodvorská",
+    "parking": "Parkovacích míst je u areálu málo, provozovatel doporučuje přijet MHD",
+    "depth": "až 3,25 m, neplavecká část do 1 m",
+    "bottom": "koupací jezero 5 570 m²",
+    "amenities": [
+      "wc",
+      "sprchy",
+      "obcerstveni",
+      "detske"
+    ],
+    "web": "https://www.koupaliste-lhotka.cz/",
+    "sources": [
+      {
+        "nazev": "Koupaliště Lhotka: ceník",
+        "url": "http://www.koupaliste-lhotka.cz/cenik/"
+      },
+      {
+        "nazev": "Prague City Tourism (prague.eu)",
+        "url": "https://prague.eu/cs/objevujte/koupaliste-lhotka/"
+      },
+      {
+        "nazev": "Kudy z nudy",
+        "url": "https://www.kudyznudy.cz/aktivity/koupaci-biotop-lhotka"
+      }
+    ],
+    "nameLoc": "na koupališti Lhotka"
+  },
+  "1047853": {
+    "displayName": "Koupaliště Šeberák",
+    "overeno": true,
+    "overenoDatum": "2026-11-19",
+    "photoAlt": "Rybník Šeberák s písčitou pláží a dětským hřištěm na břehu, přírodní koupaliště v Praze Kunraticích",
+    "seoTitle": "Šeberák: koupání, kvalita vody a sinice (Kunratice)",
+    "seoDescription": "Rybník Šeberák v Kunraticích: pláž 200 m, půjčovna loděk a hřiště. V létě 2026 platil kvůli sinicím zákaz koupání. Podívejte se na rozbory vody.",
+    "description": "Šeberák je rybník o rozloze 7,5 ha v Kunraticích na okraji Kunratického lesa. Má 200 metrů dlouhou písčitou a travnatou pláž, u hráze hloubku až 6 m. Voda je bohatá na živiny, proto se v ní v létě pravidelně množí sinice.",
+    "depth": "u hráze až 6 m",
+    "bottom": "písčitá a travnatá pláž, délka 200 m",
+    "amenities": [
+      "wc",
+      "sprchy",
+      "obcerstveni",
+      "pujcovna",
+      "detske"
+    ],
+    "web": "https://www.seberak.cz/",
+    "note": "Šatny nejsou, je tu jen převlékárna a venkovní sprcha. Vstupné provozovatel na webu neuvádí.",
+    "sources": [
+      {
+        "nazev": "Profil vod ke koupání Šeberák (MZe)",
+        "url": "https://mze.gov.cz/public/portal/mze/-q356833---Oqbccoop/koupaliste-seberak"
+      },
+      {
+        "nazev": "Prague City Tourism (prague.eu)",
+        "url": "https://prague.eu/cs/objevujte/restaurace-a-sportovni-areal-seberak/"
+      }
+    ],
+    "nameLoc": "na Šeberáku"
+  },
   "1109057": {
     "overeno": false,
     "description": "Rekultivované jezero na místě zaniklého starého Mostu. Moderní pláže, velmi čistá voda a bezbariérový přístup – ukázka nového života krajiny po těžbě.",
@@ -442,25 +609,84 @@
     "parking": "Parkoviště u areálu"
   },
   "1136722": {
-    "overeno": false,
-    "description": "Oblíbená vodní nádrž na okraji Divoké Šárky s travnatými plážemi, plavčíkem a samostatnou nudistickou částí. Ideální tip na koupání přímo v Praze.",
-    "fee": "90 Kč",
-    "dog": false,
-    "amenities": [
-      "wc",
-      "sprchy",
-      "obcerstveni",
-      "parkovani",
-      "plavcik",
-      "detske",
-      "nudi"
+    "displayName": "Vodní nádrž Džbán",
+    "overeno": true,
+    "overenoDatum": "2026-11-19",
+    "photo": "File:Praha, Vodní nádrž Džbán 01.jpg",
+    "photoAlt": "Vodní nádrž Džbán v Praze 6 při pohledu ze skal Divoké Šárky na podzim",
+    "seoTitle": "Džbán: koupání v nádrži, kvalita vody a sinice (Praha 6)",
+    "seoDescription": "Vodní nádrž Džbán u Divoké Šárky: původní koupaliště je zavřené, koupat se dá na volném břehu bez plavčíka. Tramvaj 20 a 26, rozbory vody za 5 let.",
+    "description": "Džbán je 16hektarová vodní nádrž v Praze 6 na okraji Divoké Šárky. Původní placené koupaliště je od roku 2022 zavřené. Hygienici ale nádrž dál sledují jako volně přístupnou koupací oblast bez provozovatele a bez plavčíka.",
+    "fee": "Volný břeh zdarma, odpočinková plocha Wake Parku 20 Kč (2025)",
+    "mhd": "Tramvaje 20 a 26 na zastávku Nad Džbánem (asi 300 m), z metra Nádraží Veleslavín asi 15 minut pěšky",
+    "parking": "Na konci ulice Nad Lávkou",
+    "depth": "u hráze až 8,5 m",
+    "bottom": "písčité a štěrkové dno, travnato písčitá pláž dlouhá 500 m",
+    "amenities": [],
+    "note": "Na jižním břehu funguje Wake Park s vlekem na wakeboard, bistrem a sprchami. Průhlednost vody v sezóně kolísá mezi 0,3 a 1,2 m.",
+    "sources": [
+      {
+        "nazev": "Profil vod ke koupání Džbán (MZe)",
+        "url": "https://mze.gov.cz/public/portal/mze/-q356849---IPHKaBkC/koupaliste-dzban"
+      },
+      {
+        "nazev": "Wake Park Džbán (prague.eu)",
+        "url": "https://prague.eu/cs/objevujte/wake-park-dzban/"
+      },
+      {
+        "nazev": "ČTK: uzavření koupaliště (2022)",
+        "url": "https://www.archiweb.cz/en/n/home/praha-6-chce-jednat-o-koupalisti-dzban-ktere-vlastnik-pozemku-letos-zavrel"
+      }
     ],
-    "bottom": "písek",
-    "entry": "pozvolný",
-    "depth": "až 6 m",
-    "season": "červen–srpen",
-    "mhd": "Tramvaj 20, 26 – zastávka Nádraží Veleslavín, 15 min pěšky přes Divokou Šárku",
-    "parking": "Placené parkoviště u areálu (omezená kapacita)"
+    "nameLoc": "v nádrži Džbán"
+  },
+  "1169462": {
+    "displayName": "Jezero Lipence",
+    "overeno": true,
+    "overenoDatum": "2026-11-19",
+    "seoTitle": "Jezero Lipence: koupání, vstupné a kvalita vody 2026",
+    "seoDescription": "Jezero Lipence u Radotína: zatopená pískovna, vstupné 150 Kč a místní se slevou 50 %. Voda v létě 2026 vyhověla hygienikům, provoz pro rok 2026 skončil.",
+    "description": "Jezero Lipence je zatopená pískovna na jihozápadním okraji Prahy u Radotína a Zbraslavi, kousek od cyklotrasy 8100 z Černošic na Zbraslav. Mezi sledované koupací vody přibylo v roce 2026. Provozovatel na webu oznámil, že koupaliště je pro rok 2026 uzavřené.",
+    "fee": "150 Kč, od 15 hodin 90 Kč",
+    "feeDetail": "Senioři a ZTP 100 Kč, rodinné 2+2 380 Kč, děti do 6 let zdarma. Obyvatelé Lipenců, Černošic, Radotína a Zbraslavi mají slevu 50 %. Platba hotově i kartou. Ceník na webu provozovatele bez uvedení roku.",
+    "dog": false,
+    "hours": "Denně od 9 do 21 hodin (údaj z webu provozovatele). Pro rok 2026 je koupaliště uzavřené",
+    "note": "Děti do 15 let smějí do areálu jen s dospělým.",
+    "amenities": [],
+    "web": "https://www.jezero.ooo/",
+    "sources": [
+      {
+        "nazev": "Jezero Lipence: koupaliště",
+        "url": "https://www.jezero.ooo/koupaliste/"
+      }
+    ],
+    "nameLoc": "v jezeře Lipence"
+  },
+  "1171226": {
+    "displayName": "Branická pláž",
+    "overeno": true,
+    "overenoDatum": "2026-11-19",
+    "seoTitle": "Branická pláž: koupání ve Vltavě v Praze a kvalita vody",
+    "seoDescription": "Branická pláž v Braníku: koupání ve Vltavě zdarma, bez plavčíka a zázemí. Hygienici zde v roce 2026 měřili vodu sedmkrát a většinou vyhověla.",
+    "description": "Branická pláž je travnatý břeh Vltavy v Praze 4 v Braníku, hned u cyklostezky A2. Hygienici ji v sezóně 2026 začali sledovat jako novou koupací oblast. Nemá provozovatele, plavčíka ani zázemí, v létě tu bývá jen občerstvení Cactus Café.",
+    "fee": null,
+    "mhd": "Leží u cyklostezky A2 podél Vltavy, dobře dostupná na kole i pěšky",
+    "bottom": "travnatý břeh, vstup do vody přímo z břehu",
+    "amenities": [
+      "obcerstveni"
+    ],
+    "note": "Koupání není hlídané ani upravované. Pozor na proud a lodní dopravu na Vltavě.",
+    "sources": [
+      {
+        "nazev": "Profil vod ke koupání Branická pláž (MZe)",
+        "url": "https://mze.gov.cz/public/portal/mze/-a97712---Hmbjn36w/branicka-plaz"
+      },
+      {
+        "nazev": "Kudy z nudy",
+        "url": "https://www.kudyznudy.cz/aktivity/branicka-plaz-v-praze"
+      }
+    ],
+    "nameLoc": "na Branické pláži"
   },
   "_navod": "Redakční doplňky k oficiálním datům. Klíč = oficiální ID odběrového bodu MZ ČR. Pole: name (přepíše název), type (rybnik|lom|prehrada|biotop|piskovna|jezero|reka|koupaliste), description, fee (text, null = zdarma), dog (true/false), amenities [wc, sprchy, obcerstveni, parkovani, pujcovna, plavcik, detske, nudi, bezbarier, kemp, molo], bottom, entry, depth, season, mhd, parking, overeno (true až po ověření)."
 }

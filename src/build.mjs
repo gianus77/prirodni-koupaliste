@@ -50,7 +50,7 @@ function clientData() {
       q: s.q, r: s.reliability, d: s.lastDate, dl: s.lastDate ? fmtDate(s.lastDate) : 'neměřeno', rl: relLabel(s.reliability),
       f: [s.reliability >= 90 ? 'spolehlive' : '', !s.stale ? 'aktualni' : ''].filter(Boolean),
       la: +s.lat.toFixed(5), lo: +s.lng.toFixed(5), ds: desc(s), dog: !!s.extra?.dog,
-      ph: s.photo ? { t: s.photo.thumb, s: s.photo.src, a: s.photo.author } : null,
+      ph: s.photo ? { t: s.photo.thumb, s: s.photo.src, alt: s.extra?.photoAlt || `${s.name}, ${TYPES[s.type].label.toLowerCase()} v okrese ${s.okres}` } : null,
       x: normText([s.name, s.okres, s.k.name, TYPES[s.type].label, ...s.points.map((p) => p.title)].join(' ')),
     })),
   };
@@ -65,6 +65,20 @@ const autoDesc = (s) => (s.monitoring !== 'mz'
   ? `${TYPES[s.type].label} v okrese ${s.okres}. ${MON_TEXT[s.monitoring]}`
   : `${TYPES[s.type].label} v okrese ${s.okres}, kde hygienici sledují kvalitu vody${s.firstYear ? ` od roku ${s.firstYear}` : ''}.${s.reliability != null ? ` Za posledních 5 sezón vyhovělo ${s.reliability} % rozborů.` : ''}`);
 const desc = (s) => s.extra?.description || autoDesc(s);
+
+// Česká typografie pro redakční texty: nezlomitelná mezera za jednopísmennými předložkami/spojkami a mezi číslem a jednotkou
+function typo(html) {
+  const fix = (t) => {
+    for (let i = 0; i < 2; i++) t = t.replace(/(^|[\s(„])([vkszouaiVKSZOUAI])\s+(?=\S)/g, '$1$2\u00a0');
+    return t.replace(/(\d)\s+(%|°C|km|m²|m|ha|Kč|cm|hodin|let|míst|minut)(?=[\s,.;:)]|$)/g, '$1\u00a0$2');
+  };
+  return ('>' + html + '<').replace(/>([^<]+)</g, (m, t) => '>' + fix(t) + '<').slice(1, -1);
+}
+// redakční obsah kraje (data/obsah/kraje/{kraj}.json), viz skill seo-kraj-klastr
+const krajContent = (slug) => {
+  const f = path.join(ROOT, 'data/obsah/kraje', slug + '.json');
+  return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null;
+};
 const lastLine = (s) => (s.lastDate ? `${QUALITY[s.q].short} · ${fmtDate(s.lastDate)}` : 'Bez měření');
 
 // ---------- layout ----------
@@ -138,7 +152,7 @@ ${map ? `${LEAFLET_JS}\n<script>window.MAPY_KEY = ${JSON.stringify(SITE.mapyKey)
 const media = (s, size = 'card') => {
   const p = s.photo;
   if (!p) return size === 'hero' ? art(s.type, s.idx, 'hero') : artUse(s.type);
-  const alt = esc(`${s.name} – foto: ${p.author}`);
+  const alt = esc(s.extra?.photoAlt || `${s.name}, ${TYPES[s.type].label.toLowerCase()} v okrese ${s.okres}`);
   return size === 'hero'
     ? `<img class="art" src="${p.src}" width="${p.w}" height="${p.h}" alt="${alt}" fetchpriority="high">`
     : `<img class="art" src="${p.thumb}" srcset="${p.thumb} 500w, ${p.src} 1280w" sizes="(max-width: 700px) 92vw, 380px" alt="${alt}" loading="lazy" decoding="async">`;
@@ -346,26 +360,29 @@ function buildKraj(k) {
   const okresy = [...new Set(list.map((s) => s.okres))].sort((a, b) => a.localeCompare(b, 'cs'));
   const types = [...new Set(list.map((s) => TYPES[s.type].plural.toLowerCase()))];
   const items = [['Domů', '/'], ['Kraje', '/kraje/'], [k.name, `/kraj/${k.slug}/`]];
-  const faq = areaFaq(list, k.loc);
+  const C = krajContent(k.slug);
+  const faq = C?.faq || areaFaq(list, k.loc);
+  const content = C ? `<section class="wrap section prose content">${C.sections.map((x) => `<h2>${esc(x.h2)}</h2>${typo(x.html)}`).join('')}<p class="muted small">Text aktualizován ${fmtDate(C.updated)}. Údaje o vstupném a provozu podle webů provozovatelů, kvalita vody podle krajské hygienické stanice.</p></section>` : '';
   const body = `${crumbs(items)}
 <header class="page-head wrap">
   <p class="eyebrow">${esc(k.name)} · sezóna ${season}</p>
-  <h1>Přírodní koupaliště ${esc(k.loc)}</h1>
-  <p class="lead">Přehled ${list.length} ${plural(list.length, 'místa', 'míst', 'míst')} ke koupání ${esc(k.loc)}, kde kvalitu vody pravidelně kontrolují hygienici – ${types.join(', ')}. U každého najdete poslední rozbor, historii za 5 let a počasí.</p>
+  <h1>${esc(C?.h1 || 'Přírodní koupaliště ' + k.loc)}</h1>
+  ${C ? `<div class="lead">${typo(C.intro)}</div>` : `<p class="lead">Přehled ${list.length} ${plural(list.length, 'místa', 'míst', 'míst')} ke koupání ${esc(k.loc)}, kde kvalitu vody pravidelně kontrolují hygienici – ${types.join(', ')}. U každého najdete poslední rozbor, historii za 5 let a počasí.</p>`}
   ${statCards(list)}
 </header>
-${explorer({ list, preset: { kraj: k.slug }, title: `Mapa koupališť – ${k.short}` })}
+${explorer({ list, preset: { kraj: k.slug }, title: C ? `Mapa přírodních koupališť ${k.loc}` : `Mapa koupališť – ${k.short}` })}
+${content}
 <section class="wrap section">
   <div class="sec-head"><h2>Koupání podle okresů</h2></div>
   <div class="okresy">${okresy.map((o) => { const l = list.filter((s) => s.okres === o); return `<div class="okres"><h3><a href="${okresUrl(l[0])}">Okres ${esc(o)}</a></h3><ul>${l.map((s) => listRow(s, `${TYPES[s.type].label} · ${lastLine(s)}`)).join('')}</ul></div>`; }).join('')}</div>
 </section>
 <section class="wrap section section-split">
-  <div><h2>Časté otázky – ${esc(k.short)}</h2>${faqBlock(faq)}</div>
+  <div><h2>${C ? `Časté otázky o koupání ${esc(k.loc)}` : `Časté otázky – ${esc(k.short)}`}</h2>${C ? typo(faqBlock(faq)) : faqBlock(faq)}</div>
   <aside class="guide-card"><h3>Další kraje</h3><ul class="link-list">${kraje.filter((x) => x.slug !== k.slug).map((x) => `<li><a href="/kraj/${x.slug}/">${esc(x.short)}</a></li>`).join('')}</ul></aside>
 </section>`;
   write(`/kraj/${k.slug}/`, layout({
-    title: `Přírodní koupaliště ${k.loc} (${season}) – mapa a kvalita vody | ${SITE.short}`,
-    desc: `${list.length} ${plural(list.length, 'místo', 'místa', 'míst')} ke koupání ${k.loc}: přehrady, rybníky, biotopy a jezera. Oficiální rozbory vody, historie kvality, sinice a počasí na mapě.`,
+    title: C?.title || `Přírodní koupaliště ${k.loc} (${season}) – mapa a kvalita vody | ${SITE.short}`,
+    desc: C?.description || `${list.length} ${plural(list.length, 'místo', 'místa', 'míst')} ke koupání ${k.loc}: přehrady, rybníky, biotopy a jezera. Oficiální rozbory vody, historie kvality, sinice a počasí na mapě.`,
     url: `/kraj/${k.slug}/`, body, map: true, schema: [crumbSchema(items), faqSchema(faq)],
   }));
 
@@ -408,21 +425,21 @@ function buildDetail(s) {
   const mapy = `https://mapy.com/fnc/v1/route?end=${s.lng.toFixed(5)},${s.lat.toFixed(5)}`;
   const gps = `${s.lat.toFixed(5)}, ${s.lng.toFixed(5)}`;
   const nSeason = s.seasonEvals.length;
-  const unverified = x && !x.overeno ? '<span class="tag tag-warn">Doplněno redakcí · čeká na ověření</span>' : '';
+  const unverified = x && !x.overeno ? '<span class="tag tag-warn">Doplněno redakcí · čeká na ověření</span>' : x?.overenoDatum ? `<span class="tag">Ověřeno ${fmtDate(x.overenoDatum)}</span>` : '';
 
   const safety = [];
   if (s.q >= 3) safety.push(['alert', `${Q.tip} Sinice mohou způsobit vyrážku, záněty spojivek i zažívací potíže.`]);
-  if (s.stale) safety.push(['alert', s.monitoring === 'mz' ? `V sezóně ${season} se zde kvalita vody neměřila – před koupáním posuďte vodu sami (průhlednost, zbarvení).` : 'O kvalitě vody zde nemáme oficiální data – před koupáním posuďte vodu sami (průhlednost, zbarvení).']);
+  if (s.stale) safety.push(['alert', s.monitoring === 'mz' ? `V sezóně ${season} se zde kvalita vody neměřila. Před koupáním posuďte vodu sami (průhlednost, zbarvení).` : 'O kvalitě vody zde nemáme oficiální data. Před koupáním posuďte vodu sami (průhlednost, zbarvení).']);
   if (s.type === 'lom' || s.type === 'jezero') safety.push(['depth', 'Hluboká a pod hladinou studenější voda. Neskákejte do neznámé vody.']);
-  if (s.type === 'reka') safety.push(['wave', 'Tekoucí voda – pozor na proud, jezy a kolísání hladiny po deštích.']);
-  if (x && !x.amenities?.includes('plavcik')) safety.push(['buoy', 'Bez plavčíka – koupání na vlastní nebezpečí.']);
+  if (s.type === 'reka') safety.push(['wave', 'Tekoucí voda: pozor na proud, jezy a kolísání hladiny po deštích.']);
+  if (x && !x.amenities?.includes('plavcik')) safety.push(['buoy', 'Bez plavčíka, koupání je na vlastní nebezpečí.']);
   safety.push(['drop', 'Kvalita vody se mezi odběry může rychle změnit, hlavně po vlnách veder. Zelená, zakalená voda = do vody nelezte.']);
 
   const faq = s.monitoring !== 'mz' ? [
-    [`Je voda v lokalitě ${s.name} vhodná ke koupání?`, esc(monText(s))],
+    [x?.nameLoc ? `Je voda ${x.nameLoc} vhodná ke koupání?` : `Je voda v lokalitě ${s.name} vhodná ke koupání?`, esc(monText(s))],
     ['Kde zjistím aktuální stav vody?', s.zdroj ? `Informace o místě uvádí <a href="${s.zdroj.url}" target="_blank" rel="noopener">${esc(s.zdroj.nazev)}</a>. U koupališť s provozovatelem se ptejte přímo na místě – provozovatel musí výsledky rozborů zveřejňovat.` : 'U provozovatele nebo na webu krajské hygienické stanice.'],
   ] : [
-    [`Je voda v lokalitě ${s.name} vhodná ke koupání?`, s.lastDate ?`Při posledním odběru ${fmtDate(s.lastDate)} hygienici vodu hodnotili stupněm ${s.q || 'X'}: ${Q.long.toLowerCase()}. ${s.stale ? '' : Q.tip}` : 'Pro toto místo nemáme žádné měření.'],
+    [x?.nameLoc ? `Je voda ${x.nameLoc} vhodná ke koupání?` : `Je voda v lokalitě ${s.name} vhodná ke koupání?`, s.lastDate ?`Při posledním odběru ${fmtDate(s.lastDate)} hygienici vodu hodnotili stupněm ${s.q || 'X'}: ${Q.long.toLowerCase()}. ${s.stale ? '' : Q.tip}` : 'Pro toto místo nemáme žádné měření.'],
     ['Jak často se tu kvalita vody měří?', `V sezóně ${season} proběhlo ${nSeason} ${plural(nSeason, 'měření', 'měření', 'měření')}${s.points.length > 1 ? ` na ${s.points.length} odběrových místech` : ''}. Celkem od roku ${s.firstYear || '–'} evidujeme ${s.totalEvals} rozborů.`],
     ['Jaká tu byla voda v minulých letech?', s.reliability != null ? `Za posledních 5 sezón vyhovělo ${s.reliability} % rozborů (stupeň 1 nebo 2).${s.reliability >= 90 ? ' Jde o místo s dlouhodobě spolehlivou vodou.' : s.reliability < 60 ? ' Kvalita zde v létě často kolísá.' : ''}` : 'Pro dlouhodobé hodnocení zatím nemáme dostatek měření.'],
   ];
@@ -434,7 +451,11 @@ function buildDetail(s) {
     ['Typ vody', t.label], [s.monitoring === 'mz' ? 'Kategorie (MZ ČR)' : 'Sledování kvality', s.officialType], ['Okres', s.okres], ['Kraj', k.name],
     ['Provozovatel', s.operator?.name || 'neuveden'], ['Sledováno od', s.firstYear || '–'], ['Rozborů celkem', s.totalEvals], ['GPS', gps],
   ];
-  const xFacts = x ? [['Vstupné', x.fee || 'Zdarma'], ['Pes', x.dog ? 'Povolen' : 'Zakázán'], ['Hloubka', x.depth], ['Dno', x.bottom], ['Vstup do vody', x.entry], ['Sezóna', x.season]].filter(([, v]) => v) : [];
+  const xFacts = x ? [
+    ...('fee' in x ? [['Vstupné', x.fee || 'Zdarma']] : []),
+    ...('dog' in x ? [['Pes', x.dog ? 'Povolen' : 'Zakázán']] : []),
+    ['Otevírací doba', x.hours], ['Hloubka', x.depth], ['Dno a pláž', x.bottom], ['Vstup do vody', x.entry], ['Sezóna', x.season],
+  ].filter(([, v]) => v) : [];
 
   const schema = [
     { '@context': 'https://schema.org', '@type': ['TouristAttraction', 'Place'], name: s.name, description: desc(s), url: `${SITE.domain}/koupaliste/${s.slug}/`,
@@ -477,7 +498,7 @@ function buildDetail(s) {
         <div class="wc-main"><span class="wc-num">${s.q || '–'}</span><div><b>${Q.long}</b><p>${Q.tip}</p></div></div>
         <dl class="wc-facts">
           <div><dt>Poslední odběr</dt><dd>${fmtDate(s.lastDate)}</dd></div>
-          <div><dt>Nejhorší v sezóně ${season}</dt><dd>${s.worstSeason ? `${s.worstSeason} – ${QUALITY[s.worstSeason].short}` : '–'}</dd></div>
+          <div><dt>Nejhorší v sezóně ${season}</dt><dd>${s.worstSeason ? `${s.worstSeason} (${QUALITY[s.worstSeason].short.toLowerCase()})` : '–'}</dd></div>
           <div><dt>Odběrů v sezóně</dt><dd>${nSeason}×</dd></div>
         </dl>
       </div>
@@ -506,12 +527,16 @@ function buildDetail(s) {
     ${x ? `<section class="d-sec" id="vybaveni"><h2>${icon('tent')}Vybavení a praktické informace</h2>
       ${unverified}
       ${xFacts.length ? `<dl class="facts">${xFacts.map(([a, b]) => `<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>` : ''}
-      ${x.amenities ? `<ul class="amen">${Object.entries(AMENITIES).map(([key, a]) => `<li class="${x.amenities.includes(key) ? 'yes' : 'no'}">${icon(a.icon)}<span>${a.label}</span></li>`).join('')}</ul>` : ''}
+      ${x.feeDetail ? `<p class="note-plain">${esc(x.feeDetail)}</p>` : ''}
+      ${x.amenities?.length ? `<ul class="amen">${Object.entries(AMENITIES).filter(([key]) => !x.overeno || x.amenities.includes(key)).map(([key, a]) => `<li class="${x.amenities.includes(key) ? 'yes' : 'no'}">${icon(a.icon)}<span>${a.label}</span></li>`).join('')}</ul>` : ''}
+      ${x.note ? `<p>${esc(x.note)}</p>` : ''}
+      ${x.web ? `<p>Web provozovatele: <a href="${x.web}" target="_blank" rel="noopener">${esc(x.web.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</a></p>` : ''}
+      ${x.sources?.length ? `<p class="muted small">Zdroje: ${x.sources.map((z) => `<a href="${z.url}" target="_blank" rel="noopener">${esc(z.nazev)}</a>`).join(', ')}. Ceny a otevírací doba platí pro sezónu 2026, před návštěvou je ověřte u provozovatele.</p>` : ''}
     </section>` : ''}
 
     <section class="d-sec" id="doprava"><h2>${icon('nav')}Jak se tam dostat</h2>
       <div class="route">
-        <div>${icon('car')}<div><b>Autem</b><p>${x?.parking ? esc(x.parking) + '. ' : ''}Navigace na GPS <span class="mono">${gps}</span> – <a href="${gmaps}" target="_blank" rel="noopener">Google Maps</a> · <a href="${mapy}" target="_blank" rel="noopener">Mapy.com</a>.</p></div></div>
+        <div>${icon('car')}<div><b>Autem</b><p>${x?.parking ? esc(x.parking) + '. ' : ''}Navigace na GPS <span class="mono">${gps}</span>: <a href="${gmaps}" target="_blank" rel="noopener">Google Maps</a> · <a href="${mapy}" target="_blank" rel="noopener">Mapy.com</a>.</p></div></div>
         ${x?.mhd ? `<div>${icon('bus')}<div><b>Veřejnou dopravou</b><p>${esc(x.mhd)}.</p></div></div>` : ''}
       </div>
       <div class="d-map" role="region" aria-label="Mapa polohy"></div>
@@ -550,8 +575,8 @@ function buildDetail(s) {
 <script type="application/json" id="nearby-data">${JSON.stringify([...s.points.map((p) => ({ lat: p.lat, lng: p.lng, q: p.last && +p.last.date.slice(0, 4) === season ? p.last.q : 0, name: p.title, main: true })), ...nearby.map(({ o }) => ({ slug: o.slug, name: o.name, lat: o.lat, lng: o.lng, q: o.q }))])}</script>`;
 
   write(`/koupaliste/${s.slug}/`, layout({
-    title: `${s.name} – kvalita vody ${season}, koupání | ${SITE.short}`,
-    desc: `${s.name} (okres ${s.okres}): ${Q.long.toLowerCase()}${s.lastDate ? ` (odběr ${fmtDate(s.lastDate)})` : ''}.${s.reliability != null ? ` Za 5 let vyhovělo ${s.reliability} % rozborů.` : ''} Historie kvality, počasí a cesta.`,
+    title: x?.seoTitle || `${s.name} – kvalita vody ${season}, koupání | ${SITE.short}`,
+    desc: x?.seoDescription || `${s.name} (okres ${s.okres}): ${Q.long.toLowerCase()}${s.lastDate ? ` (odběr ${fmtDate(s.lastDate)})` : ''}.${s.reliability != null ? ` Za 5 let vyhovělo ${s.reliability} % rozborů.` : ''} Historie kvality, počasí a cesta.`,
     url: `/koupaliste/${s.slug}/`, body, map: true, schema,
   }));
 }
@@ -599,12 +624,12 @@ function buildGuide() {
 <section class="wrap section prose">
   <ol class="scale scale-big">${[1, 2, 3, 4, 5, 0].map((q) => `<li style="--qc:${QUALITY[q].color}" class="on"><b>${q || 'X'}</b><span><strong>${QUALITY[q].long}</strong> · ${sites.filter((s) => s.q === q).length} míst<br>${QUALITY[q].tip}</span></li>`).join('')}</ol>
   <h2 id="sinice">Sinice: co to je a jak je poznat</h2>
-  <p>Sinice (cyanobakterie) se přemnožují v teplé, stojaté vodě bohaté na živiny – typicky v rybnících a přehradách v červenci a srpnu. Mohou způsobit kožní vyrážky, záněty spojivek a zažívací potíže. Nejcitlivější jsou malé děti, alergici a lidé s oslabenou imunitou. Právě přemnožení sinic je nejčastějším důvodem horšího hodnocení (stupně 3–5).</p>
-  <ul class="tips"><li>${icon('drop')}Voda je zelená, zakalená, na hladině mohou být zelené „šmouhy“.</li><li>${icon('depth')}Test průhlednosti: vstupte po kolena – nevidíte-li na chodidla, do vody nelezte.</li><li>${icon('shower')}Po koupání se vždy osprchujte čistou vodou.</li></ul>
+  <p>Sinice (cyanobakterie) se přemnožují v teplé, stojaté vodě bohaté na živiny, typicky v rybnících a přehradách v červenci a srpnu. Mohou způsobit kožní vyrážky, záněty spojivek a zažívací potíže. Nejcitlivější jsou malé děti, alergici a lidé s oslabenou imunitou. Právě přemnožení sinic je nejčastějším důvodem horšího hodnocení (stupně 3–5).</p>
+  <ul class="tips"><li>${icon('drop')}Voda je zelená, zakalená, na hladině mohou být zelené „šmouhy“.</li><li>${icon('depth')}Test průhlednosti: vstupte po kolena, a pokud nevidíte na chodidla, do vody nelezte.</li><li>${icon('shower')}Po koupání se vždy osprchujte čistou vodou.</li></ul>
   <h2>Odkud data pocházejí</h2>
   <p>Monitoring koupacích vod zajišťují krajské hygienické stanice a souhrnně je zveřejňuje Ministerstvo zdravotnictví ČR (portál koupaci-vody.cz). Sledování probíhá zpravidla od začátku června do konce srpna. Naše data jsme naposledy aktualizovali ${updated}; mimo sezónu zobrazujeme poslední známé měření.</p>
   <h2>Co je „dlouhodobě čistá voda“</h2>
-  <p>U každého místa počítáme, kolik procent rozborů za posledních 5 sezón dopadlo stupněm 1 nebo 2. Jedno špatné měření může být náhoda – dlouhodobý podíl ukazuje, kde se dá na vodu spolehnout.</p>
+  <p>U každého místa počítáme, kolik procent rozborů za posledních 5 sezón dopadlo stupněm 1 nebo 2. Jedno špatné měření může být náhoda, dlouhodobý podíl ukazuje, kde se dá na vodu spolehnout.</p>
 </section>`;
   write('/kvalita-vody/', layout({ title: `Kvalita vody ke koupání – stupně 1–5 a sinice | ${SITE.short}`, desc: 'Co znamená hodnocení kvality vody 1 až 5, jak poznat sinice a odkud pocházejí data hygieniků.', url: '/kvalita-vody/', body, schema: [crumbSchema(items)] }));
 }
@@ -621,20 +646,20 @@ function buildAbout() {
   const items = [['Domů', '/'], ['O webu a kontakt', '/o-webu/']];
   const official = sites.filter((s) => s.monitoring === 'mz').length;
   const mail = `<a href="mailto:${SITE.email}">${SITE.email}</a>`;
-  const body = `${crumbs(items)}<header class="page-head wrap"><p class="eyebrow">O webu</p><h1>${SITE.name}</h1><p class="lead">Přehledný katalog přírodních koupališť, přehrad, rybníků, lomů a biotopů v celé České republice – s oficiálními údaji o kvalitě vody na jednom místě.</p></header>
+  const body = `${crumbs(items)}<header class="page-head wrap"><p class="eyebrow">O webu</p><h1>${SITE.name}</h1><p class="lead">Přehledný katalog přírodních koupališť, přehrad, rybníků, lomů a biotopů v celé České republice s oficiálními údaji o kvalitě vody na jednom místě.</p></header>
 <section class="wrap section prose">
   <h2>Co tu najdete</h2>
-  <p>Katalog obsahuje ${sites.length} míst ke koupání v přírodě. U ${official} z nich pravidelně sledují kvalitu vody krajské hygienické stanice – zobrazujeme poslední rozbor, historii měření za 5 let a podíl vyhovujících rozborů. U ostatních míst uvádíme, kdo kvalitu vody sleduje, případně že ji nesleduje nikdo.</p>
+  <p>Katalog obsahuje ${sites.length} míst ke koupání v přírodě. U ${official} z nich pravidelně sledují kvalitu vody krajské hygienické stanice. Zobrazujeme poslední rozbor, historii měření za 5 let a podíl vyhovujících rozborů. U ostatních míst uvádíme, kdo kvalitu vody sleduje, případně že ji nesleduje nikdo.</p>
   <h2>Odkud bereme data</h2>
   <ul class="tips">
     <li>${icon('drop')}<span><strong>Kvalita vody:</strong> Ministerstvo zdravotnictví ČR a krajské hygienické stanice (otevřená služba, ze které čerpá i portál koupaci-vody.cz). V koupací sezóně data aktualizujeme denně.</span></li>
     <li>${icon('list')}<span><strong>Další místa:</strong> weby krajských hygienických stanic a seznamy koupacích vod MZ ČR.</span></li>
     <li>${icon('map')}<span><strong>Mapy:</strong> © Seznam.cz a.s. a další (Mapy.com), polohy částečně z OpenStreetMap.</span></li>
     <li>${icon('sun')}<span><strong>Počasí:</strong> Open-Meteo.</span></li>
-    <li>${icon('heart')}<span><strong>Fotografie:</strong> Wikimedia Commons pod svobodnými licencemi – <a href="/autori-fotek/">seznam autorů</a>.</span></li>
+    <li>${icon('heart')}<span><strong>Fotografie:</strong> Wikimedia Commons pod svobodnými licencemi (<a href="/autori-fotek/">seznam autorů</a>).</span></li>
   </ul>
   <h2>Upozornění</h2>
-  <p>Informace na webu mají pouze informativní charakter. Kvalita vody se mezi jednotlivými odběry může rychle změnit, zejména v horkém počasí. Za aktuální stav odpovídají hygienici a provozovatelé koupališť – před koupáním vždy posuďte stav vody a dbejte bezpečnostních pokynů na místě. Koupání v přírodě je na vlastní nebezpečí.</p>
+  <p>Informace na webu mají pouze informativní charakter. Kvalita vody se mezi jednotlivými odběry může rychle změnit, zejména v horkém počasí. Za aktuální stav odpovídají hygienici a provozovatelé koupališť. Před koupáním vždy posuďte stav vody a dbejte bezpečnostních pokynů na místě. Koupání v přírodě je na vlastní nebezpečí.</p>
   <h2>Kontakt</h2>
   <p>Našli jste chybu, chybí vám tu oblíbené místo, nebo máte fotku koupaliště, kterou byste rádi poskytli? Napište nám na ${mail}.</p>
 </section>`;

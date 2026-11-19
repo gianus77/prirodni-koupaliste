@@ -656,7 +656,17 @@
  },
  "30232": null,
  "30233": null,
- "30238": null,
+ "30238": {
+  "file": "File:Hostivařská přehrada.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hostiva%C5%99sk%C3%A1_p%C5%99ehrada.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Hostiva%C5%99sk%C3%A1_p%C5%99ehrada.jpg/1280px-Hostiva%C5%99sk%C3%A1_p%C5%99ehrada.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Hostiva%C5%99sk%C3%A1_p%C5%99ehrada.jpg/500px-Hostiva%C5%99sk%C3%A1_p%C5%99ehrada.jpg",
+  "w": 1200,
+  "h": 900,
+  "author": "cs:ŠJů",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
  "30373": {
   "file": "File:Vodní nádrž Slapy (001).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Vodn%C3%AD_n%C3%A1dr%C5%BE_Slapy_(001).jpg",
@@ -766,10 +776,10 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
  },
  "84084": {
-  "file": "File:Dolní motolský rybník.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Doln%C3%AD_motolsk%C3%BD_rybn%C3%ADk.jpg",
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Doln%C3%AD_motolsk%C3%BD_rybn%C3%ADk.jpg/1280px-Doln%C3%AD_motolsk%C3%BD_rybn%C3%ADk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Doln%C3%AD_motolsk%C3%BD_rybn%C3%ADk.jpg/1280px-Doln%C3%AD_motolsk%C3%BD_rybn%C3%ADk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "file": "File:Rybník Motol, koupaliště.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rybn%C3%ADk_Motol,_koupali%C5%A1t%C4%9B.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Rybn%C3%ADk_Motol%2C_koupali%C5%A1t%C4%9B.jpg/1280px-Rybn%C3%ADk_Motol%2C_koupali%C5%A1t%C4%9B.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Rybn%C3%ADk_Motol%2C_koupali%C5%A1t%C4%9B.jpg/500px-Rybn%C3%ADk_Motol%2C_koupali%C5%A1t%C4%9B.jpg",
   "w": 1200,
   "h": 900,
   "author": "ŠJů (cs:ŠJů)",
@@ -989,7 +999,17 @@
  },
  "1027103": null,
  "1028775": null,
- "1029097": null,
+ "1029097": {
+  "file": "File:Praha Lhotka Biotop Lhotka.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Praha_Lhotka_Biotop_Lhotka.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Praha_Lhotka_Biotop_Lhotka.jpg/1280px-Praha_Lhotka_Biotop_Lhotka.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Praha_Lhotka_Biotop_Lhotka.jpg/500px-Praha_Lhotka_Biotop_Lhotka.jpg",
+  "w": 1200,
+  "h": 900,
+  "author": "JiriMatejicek",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
  "1032501": null,
  "1034158": {
   "file": "File:Vrchlabi Vejsplachy rybnik.jpg",
@@ -1057,13 +1077,13 @@
  "1135452": null,
  "1135487": null,
  "1136722": {
-  "file": "File:Vodní nádrž Džbán, Koospol.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Vodn%C3%AD_n%C3%A1dr%C5%BE_D%C5%BEb%C3%A1n,_Koospol.jpg",
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Vodn%C3%AD_n%C3%A1dr%C5%BE_D%C5%BEb%C3%A1n%2C_Koospol.jpg/1280px-Vodn%C3%AD_n%C3%A1dr%C5%BE_D%C5%BEb%C3%A1n%2C_Koospol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Vodn%C3%AD_n%C3%A1dr%C5%BE_D%C5%BEb%C3%A1n%2C_Koospol.jpg/1280px-Vodn%C3%AD_n%C3%A1dr%C5%BE_D%C5%BEb%C3%A1n%2C_Koospol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "file": "File:Praha, Vodní nádrž Džbán 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Praha,_Vodn%C3%AD_n%C3%A1dr%C5%BE_D%C5%BEb%C3%A1n_01.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Praha%2C_Vodn%C3%AD_n%C3%A1dr%C5%BE_D%C5%BEb%C3%A1n_01.jpg/1280px-Praha%2C_Vodn%C3%AD_n%C3%A1dr%C5%BE_D%C5%BEb%C3%A1n_01.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Praha%2C_Vodn%C3%AD_n%C3%A1dr%C5%BE_D%C5%BEb%C3%A1n_01.jpg/500px-Praha%2C_Vodn%C3%AD_n%C3%A1dr%C5%BE_D%C5%BEb%C3%A1n_01.jpg",
   "w": 1200,
   "h": 900,
-  "author": "ŠJů (cs:ŠJů)",
+  "author": "Daniel Baránek",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
  },

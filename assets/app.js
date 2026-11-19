@@ -101,7 +101,7 @@
   function cardHTML(it, D) {
     const [qs, qc] = D.qual[it.q];
     const media = it.ph
-      ? `<img class="art" src="${it.ph.t}" srcset="${it.ph.t} 500w, ${it.ph.s} 1280w" sizes="(max-width: 700px) 92vw, 380px" alt="${escH(it.n + ' – foto: ' + it.ph.a)}" loading="lazy" decoding="async">`
+      ? `<img class="art" src="${it.ph.t}" srcset="${it.ph.t} 500w, ${it.ph.s} 1280w" sizes="(max-width: 700px) 92vw, 380px" alt="${escH(it.ph.alt)}" loading="lazy" decoding="async">`
       : `<svg class="art" aria-hidden="true"><use href="#art-${it.t}"/></svg>`;
     return `<article class="card" data-slug="${it.s}">
   <a href="/koupaliste/${it.s}/" class="card-link">

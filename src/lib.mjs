@@ -27,7 +27,7 @@ export const QUALITY = {
   1: { short: 'Vhodná ke koupání',          long: 'Voda vhodná ke koupání', color: '#1f9d55', tip: 'Voda je bez omezení vhodná ke koupání.' },
   2: { short: 'Vhodná, zhoršené vlastnosti', long: 'Voda vhodná ke koupání se zhoršenými smyslově postižitelnými vlastnostmi', color: '#7cae2f', tip: 'Koupat se lze, voda může být méně průhledná nebo zbarvená.' },
   3: { short: 'Zhoršená jakost',            long: 'Zhoršená jakost vody', color: '#d99a0b', tip: 'Citlivější osoby (děti, alergici) by se měly koupání vyhnout. Po koupání se osprchujte.' },
-  4: { short: 'Nevhodná ke koupání',        long: 'Voda nevhodná ke koupání', color: '#e0612b', tip: 'Koupání se nedoporučuje – hrozí kožní a alergické reakce.' },
+  4: { short: 'Nevhodná ke koupání',        long: 'Voda nevhodná ke koupání', color: '#e0612b', tip: 'Koupání se nedoporučuje, hrozí kožní a alergické reakce.' },
   5: { short: 'Nebezpečná ke koupání',      long: 'Voda nebezpečná ke koupání', color: '#c62f2f', tip: 'Hygienici koupání zakazují. Do vody nevstupujte.' },
   0: { short: 'Neměřeno',                   long: 'Měření nebylo provedeno', color: '#8a9499', tip: 'V poslední sezóně zde hygienici kvalitu vody neměřili, aktuální stav proto neznáme.' },
 };

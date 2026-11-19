@@ -119,7 +119,7 @@ export function loadSites() {
     const lng = pts.reduce((a, p) => a + p.lng, 0) / pts.length;
     const op = pts.find((p) => p.operatorTitle && p.operatorTitle !== 'Neurčený provozovatel');
     return {
-      slug, name, ids: pts.map((p) => p.id),
+      slug, name: extra?.displayName || name, ids: pts.map((p) => p.id),
       kraj: PROVINCE[pts[0].province], okres: pts[0].district,
       type: extra?.type || waterType(pts.map((p) => p.title).join(' '), pts[0].type),
       officialType: pts[0].type,
@@ -147,7 +147,7 @@ export function loadSites() {
     if (usedSlugs.has(slug)) slug += '-' + slugify(m.okres);
     usedSlugs.add(slug);
     sites.push({
-      slug, name, ids: [m.id], kraj: m.kraj, okres: m.okres, type: extra?.type || m.type,
+      slug, name: extra?.displayName || name, ids: [m.id], kraj: m.kraj, okres: m.okres, type: extra?.type || m.type,
       officialType: { provozovatel: 'měření zajišťuje provozovatel', nesledovano: 'hygienici nesledují', vyrazeno: 'vyřazeno ze seznamu MZ' }[m.monitoring],
       lat: m.lat, lng: m.lng, q: 0, stale: true, lastDate: null, worstSeason: null, reliability: null, firstYear: null,
       totalEvals: 0, seasonEvals: [], years: Array.from({ length: HISTORY_YEARS }, (_, i) => ({ year: season - HISTORY_YEARS + 1 + i, n: 0, counts: [0, 0, 0, 0, 0, 0] })),
