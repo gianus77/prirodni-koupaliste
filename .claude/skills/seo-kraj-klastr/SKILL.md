@@ -38,6 +38,13 @@ o pravidla české typografie, české stylistiky a praxe z českého vyhledáv�
 
 Otázka nebo číslo v titulku zvyšuje proklik, ale jen bez clickbaitu („Kde se koupat v Praze? 8 míst s čistou vodou“).
 
+**Tón metadat (zpětná vazba uživatele):** spisovná, ale konverzační a živá čeština, která láká vyrazit k vodě.
+Ne suchý výčet („8 míst ke koupání a kvalita vody“), ale pozvánka s akčním slovesem a situací ze života.
+Vzor, který prošel (Praha):
+- title: „Přírodní koupaliště Praha: kam se vykoupat, když je vedro“
+- description: „Vedro v Praze? Vezměte plavky a vyrazte k vodě. Poradíme, kde je čistá voda, kolik stojí vstup a kde najdete biotopy, pláže i koupání u Prahy.“
+Hlavní fráze zůstává na začátku title, vedlejší fráze se přirozeně vpletou do description.
+
 ## 3. Struktura textu pilíře kraje
 
 1. **Úvod pod H1 (40–60 slov)** – přímá odpověď na hlavní dotaz (snippet bait): kolik míst, která jsou nejlepší,
