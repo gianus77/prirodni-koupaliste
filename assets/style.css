@@ -457,3 +457,76 @@ table.cmp th { font-size: .74rem; text-transform: uppercase; letter-spacing: .05
 table.cmp tr:last-child td { border-bottom: 0; }
 table.cmp td:first-child { font-weight: 600; white-space: nowrap; }
 .note-plain { background: var(--sand); border-radius: var(--r-sm); padding: 10px 14px; font-size: .92rem; margin: 12px 0; }
+
+/* ---- dlaždice statistik (kraje, okresy, typy) ---- */
+@property --p { syntax: '<number>'; inherits: false; initial-value: 0; }
+.kpis { display: grid; grid-template-columns: 1.25fr repeat(4, 1fr); gap: 14px; margin: 26px 0 10px; }
+.kpi { position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 6px; padding: 18px 18px 16px; border-radius: 20px; background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow); transition: transform .2s, box-shadow .2s; min-width: 0; }
+.kpi:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+.kpi-ic { width: 42px; height: 42px; border-radius: 13px; display: grid; place-items: center; background: var(--mint); color: var(--teal); margin-bottom: 4px; }
+.kpi-ic .ic { width: 23px; height: 23px; stroke-width: 2; }
+.kpi-num { font: 700 2.5rem/1 var(--serif); letter-spacing: -.02em; color: var(--ink); font-variant-numeric: tabular-nums; }
+.kpi-num small { font: 600 1rem var(--sans); color: var(--muted); letter-spacing: 0; }
+.kpi-num-sm { font-size: 1.75rem; line-height: 1.15; }
+.kpi-label { display: flex; align-items: center; gap: 6px; font: 600 .9rem/1.35 var(--sans); color: var(--ink-2); }
+.kpi-label .ic { width: 16px; height: 16px; color: var(--teal-2); flex: none; }
+
+/* hlavní dlaždice */
+.kpi-hero { background: linear-gradient(150deg, #0e4c49 0%, #17736c 70%, #1f8a80 100%); border: 0; color: #fff; padding-bottom: 46px; }
+.kpi-hero .kpi-ic { background: rgba(255,255,255,.14); color: var(--aqua); }
+.kpi-hero .kpi-num { color: #fff; font-size: 3.2rem; }
+.kpi-hero .kpi-label { color: #d7efea; font-size: .95rem; }
+.kpi-wave { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 40px; }
+.kpi-wave path:first-child { fill: rgba(127,224,210,.28); animation: kpi-wave 6s ease-in-out infinite alternate; }
+.kpi-wave path:last-child { fill: rgba(127,224,210,.45); animation: kpi-wave 4.5s ease-in-out infinite alternate-reverse; }
+@keyframes kpi-wave { to { transform: translateX(-30px); } }
+
+/* vhodná / nevhodná voda */
+.kpi-ok { background: linear-gradient(180deg, #ecf8f1, #fff 70%); border-color: #cdebd9; }
+.kpi-ok .kpi-ic { background: #d3f0df; color: #1f9d55; }
+.kpi-ok .kpi-num { color: #17803f; }
+.kpi-bad { background: linear-gradient(180deg, #fdeeea, #fff 70%); border-color: #f4d3ca; }
+.kpi-bad .kpi-ic { background: #fadbd2; color: #c8452a; }
+.kpi-bad .kpi-num { color: #b83a22; }
+.kpi-calm .kpi-ic { background: #d3f0df; color: #1f9d55; }
+.kpi-dots { display: flex; flex-wrap: wrap; gap: 4px; margin-top: auto; padding-top: 8px; }
+.kpi-dots i { width: 11px; height: 11px; border-radius: 50%; background: #e6e1d7; }
+.kpi-dots i.on-ok { background: #1f9d55; box-shadow: 0 0 0 2px #d3f0df; }
+.kpi-dots i.on-bad { background: #d6452a; box-shadow: 0 0 0 2px #fadbd2; }
+
+/* kruhový ukazatel čistoty */
+.kpi-rel { background: linear-gradient(180deg, #fbf5ea, #fff 70%); border-color: #efe3cc; align-items: flex-start; }
+.kpi-ring { --p: 0; width: 92px; height: 92px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 6px;
+  background: radial-gradient(closest-side, #fff 76%, transparent 77% 100%), conic-gradient(var(--rc) calc(var(--p) * 1%), #ece6da 0);
+  transition: --p 1.2s cubic-bezier(.2,.7,.2,1); }
+.kpi-ring b { font: 700 1.45rem var(--serif); color: var(--ink); font-variant-numeric: tabular-nums; }
+
+/* datum */
+.kpi-date .kpi-ic { background: #e6eef9; color: #2f62b8; }
+.kpi-chip { align-self: flex-start; margin-top: auto; font: 600 .74rem var(--sans); letter-spacing: .03em; padding: 4px 10px; border-radius: 99px; background: var(--sand); color: var(--ink-2); }
+.kpi-chip-live { background: #d3f0df; color: #17803f; }
+
+@media (max-width: 1100px) {
+  .kpis { grid-template-columns: repeat(2, 1fr); }
+  .kpi-hero { grid-column: 1 / -1; }
+  .kpi-rel { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 16px; }
+  .kpi-rel .kpi-ring { margin: 0; flex: none; }
+  .kpi-date { grid-column: 1 / -1; display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: "ic num chip" "ic label chip"; align-items: center; column-gap: 14px; row-gap: 2px; }
+  .kpi-date .kpi-ic { grid-area: ic; margin: 0; }
+  .kpi-date .kpi-num { grid-area: num; white-space: nowrap; }
+  .kpi-date .kpi-label { grid-area: label; }
+  .kpi-date .kpi-chip { grid-area: chip; margin: 0; white-space: nowrap; }
+}
+@media (max-width: 520px) {
+  .kpis { gap: 10px; }
+  .kpi { padding: 14px 14px 13px; border-radius: 16px; }
+  .kpi-num { font-size: 2.1rem; }
+  .kpi-hero .kpi-num { font-size: 2.6rem; }
+  .kpi-ring { width: 76px; height: 76px; }
+  .kpi-ring b { font-size: 1.2rem; }
+  .kpi-label { font-size: .84rem; }
+  .kpi-date { grid-template-columns: auto 1fr; grid-template-areas: "ic num" "ic label" "ic chip"; }
+  .kpi-date .kpi-chip { justify-self: start; margin-top: 6px; }
+  .kpi-num-sm { font-size: 1.55rem; }
+}
+@media (prefers-reduced-motion: reduce) { .kpi-wave path { animation: none !important; } .kpi-ring { transition: none; } }

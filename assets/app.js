@@ -333,6 +333,37 @@
   }
 
   // ---------- start ----------
+  // ---------- statistiky: napočítání čísel a vyplnění kruhu při zobrazení ----------
+  (function kpis() {
+    const box = $('.kpis'); if (!box) return;
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+    const nums = $$('[data-count]', box), rings = $$('.kpi-ring', box);
+    const targets = rings.map((r) => r.style.getPropertyValue('--p'));
+    nums.forEach((el) => { el.textContent = '0'; });
+    rings.forEach((r) => r.style.setProperty('--p', '0'));
+    let done = false;
+    const finish = () => { // pojistka: skutečné hodnoty vždy, i když animace neproběhne
+      nums.forEach((el) => { el.textContent = el.dataset.count; });
+      rings.forEach((r, i) => r.style.setProperty('--p', targets[i]));
+    };
+    const run = () => {
+      if (done) return; done = true; io.disconnect();
+      rings.forEach((r, i) => requestAnimationFrame(() => r.style.setProperty('--p', targets[i])));
+      const t0 = performance.now(), dur = 1100;
+      const step = (t) => {
+        const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+        nums.forEach((el) => { el.textContent = Math.round(+el.dataset.count * e); });
+        if (k < 1) requestAnimationFrame(step); else finish();
+      };
+      requestAnimationFrame(step);
+      setTimeout(finish, dur + 400);
+    };
+    // spustit, jakmile je na obrazovce kterákoli dlaždice
+    const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) run(); }, { threshold: 0.01 });
+    $$('.kpi', box).forEach((k) => io.observe(k));
+    setTimeout(() => { if (!done) { done = true; io.disconnect(); finish(); } }, 2500);
+  })();
+
   $$('.explorer').forEach(initExplorer);
   const det = $('.detail'); if (det) initDetail(det);
   syncFav();

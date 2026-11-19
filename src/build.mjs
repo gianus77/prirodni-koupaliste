@@ -224,12 +224,40 @@ function statCards(list) {
   const rels = list.map((s) => s.reliability).filter((r) => r != null);
   const avg = rels.length ? Math.round(rels.reduce((a, b) => a + b, 0) / rels.length) : null;
   const last = list.map((s) => s.lastDate).filter(Boolean).sort().pop();
-  return `<div class="stats">
-    <div class="stat"><b>${list.length}</b><span>${plural(list.length, 'sledované místo', 'sledovaná místa', 'sledovaných míst')}</span></div>
-    <div class="stat stat-ok"><b>${ok}</b><span>s vodou vhodnou ke koupání</span></div>
-    <div class="stat stat-bad"><b>${bad}</b><span>s vodou nevhodnou či nebezpečnou</span></div>
-    <div class="stat"><b>${avg == null ? '–' : avg + ' %'}</b><span>vyhovujících rozborů za 5 let</span></div>
-    <div class="stat"><b>${last ? fmtDate(last) : '–'}</b><span>poslední odběr</span></div>
+  // tečky = jednotlivá místa; zvýrazněná jsou ta, kterých se dlaždice týká
+  const sorted = [...list].sort((a, b) => (a.q || 6) - (b.q || 6));
+  const dots = (hit, cls) => `<span class="kpi-dots" aria-hidden="true">${sorted.map((s) => `<i class="${hit(s) ? cls : ''}" title="${esc(s.name)}"></i>`).join('')}</span>`;
+  const ringColor = avg == null ? '#8a9499' : avg >= 85 ? '#1f9d55' : avg >= 65 ? '#d99a0b' : '#e0612b';
+  const n = list.length;
+  return `<div class="kpis">
+    <div class="kpi kpi-hero">
+      <span class="kpi-ic">${icon('wave')}</span>
+      <b class="kpi-num" data-count="${n}">${n}</b>
+      <span class="kpi-label">${plural(n, 'sledované místo', 'sledovaná místa', 'sledovaných míst')} ke koupání v přírodě</span>
+      <svg class="kpi-wave" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 Q 50 10 100 30 T 200 30 T 300 30 T 400 30 V60 H0Z"/><path d="M0 42 Q 50 26 100 42 T 200 42 T 300 42 T 400 42 V60 H0Z"/></svg>
+    </div>
+    <div class="kpi kpi-ok">
+      <span class="kpi-ic">${icon('dropCheck')}</span>
+      <b class="kpi-num"><span data-count="${ok}">${ok}</span><small> z ${n}</small></b>
+      <span class="kpi-label">s vodou vhodnou ke koupání</span>
+      ${dots((s) => s.q === 1 || s.q === 2, 'on-ok')}
+    </div>
+    <div class="kpi ${bad ? 'kpi-bad' : 'kpi-calm'}">
+      <span class="kpi-ic">${icon(bad ? 'dropX' : 'dropCheck')}</span>
+      <b class="kpi-num"><span data-count="${bad}">${bad}</span><small> z ${n}</small></b>
+      <span class="kpi-label">${bad ? 's vodou nevhodnou či nebezpečnou' : 'žádné místo s nevhodnou vodou'}</span>
+      ${dots((s) => s.q >= 4, 'on-bad')}
+    </div>
+    <div class="kpi kpi-rel">
+      <span class="kpi-ring" style="--p:${avg ?? 0};--rc:${ringColor}" role="img" aria-label="${avg ?? 0} % vyhovujících rozborů"><b>${avg == null ? '–' : `<span data-count="${avg}">${avg}</span>&nbsp;%`}</b></span>
+      <span class="kpi-label">${icon('flask')}vyhovujících rozborů vody za 5 let</span>
+    </div>
+    <div class="kpi kpi-date">
+      <span class="kpi-ic">${icon('calendar')}</span>
+      <b class="kpi-num kpi-num-sm">${last ? fmtDate(last) : '–'}</b>
+      <span class="kpi-label">poslední odběr hygieniků</span>
+      ${SEASON_OVER ? `<span class="kpi-chip">sezóna ${season} skončila</span>` : `<span class="kpi-chip kpi-chip-live">sezóna probíhá</span>`}
+    </div>
   </div>`;
 }
 
