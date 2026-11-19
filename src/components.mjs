@@ -47,7 +47,7 @@ function places(sec, sites) {
         ${s.reliability != null ? `<span>${icon('drop')}${s.reliability}&nbsp;% čistá</span>` : ''}
       </div>
       <p>${typo(esc(it.text))}</p>
-      <a class="pcard-cta" href="/koupaliste/${s.slug}/">${esc(it.cta || 'Více o místě')}<span aria-hidden="true">→</span></a>
+      ${it.cta ? `<a class="pcard-cta" href="/koupaliste/${s.slug}/">${esc(it.cta)}<span aria-hidden="true">→</span></a>` : ''}
     </article>`;
   }).join('');
   return `<section class="blk blk-places">${h2(sec.h2)}<div class="blk-intro">${typo(sec.html || '')}</div>

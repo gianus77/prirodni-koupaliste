@@ -25,42 +25,36 @@
           "slug": "prirodni-biotop-radotin",
           "title": "Biotop Radotín",
           "fee": "200 Kč",
-          "cta": "Vše o Biotopu Radotín",
           "text": "Koupací jezero v Praze 5 o rozměrech zhruba 62 × 75 metrů, bez chloru a jiné chemie. Plavci mají k dispozici hloubku až 3,25 m, děti mělkou část s hloubkou 0,4 až 1,2 m a umělý potůček. U areálu je 55 parkovacích míst."
         },
         {
           "slug": "prirodni-biotop-lhotka-koupaci-jezero",
           "title": "Koupaliště Lhotka",
           "fee": "180 Kč",
-          "cta": "Koupaliště Lhotka podrobně",
           "text": "Biotop v Praze 4 má koupací jezero o rozloze 5 570 m², plaveckou část hlubokou až 3,25 m a neplaveckou do 1 m. Pro nejmenší je tu brouzdaliště. Na Lhotku se jezdí autobusem, parkovacích míst je u areálu málo."
         },
         {
           "slug": "koupaliste-ve-volne-prirode-motol-molo",
           "title": "Přírodní koupaliště Motol",
           "fee": "zdarma",
-          "cta": "Motol koupaliště",
           "text": "Rybník pod Motolskou nemocnicí má písečné dno, u hráze hloubku asi 3 metry a plavčíka. V sezóně 2026 byl vstup zdarma, protože se stavělo nové zázemí."
         },
         {
           "slug": "koupaliste-ve-volne-prirode-hostivar-plaz-1",
           "title": "Hostivařská přehrada",
           "fee": "170 Kč",
-          "cta": "Koupání v Hostivaři",
           "text": "Dlouhá pláž na jihovýchodě Prahy má písčitý pozvolný vstup do vody, sprchy, hřiště a půjčovnu šlapadel i paddleboardů. Nudistická pláž je od hlavní oddělená. Psi mají do areálu zákaz a vstupné se platí jen v hotovosti."
         },
         {
           "slug": "koupaliste-seberak-plaz-u-mola",
           "title": "Šeberák",
           "fee": "na webu neuvedeno",
-          "cta": "Šeberák a kvalita vody",
           "text": "Rybník v Kunraticích s 200 metrů dlouhou písčitou a travnatou pláží, půjčovnou loděk a dětským hřištěm. Voda je bohatá na živiny, proto se tu v létě často množí sinice. V srpnu 2026 platil zákaz koupání."
         },
         {
           "slug": "koupaliste-dzban",
           "title": "Vodní nádrž Džbán",
           "fee": "volný břeh zdarma",
-          "cta": "Džbán a koupání",
           "text": "Původní koupaliště u Divoké Šárky je od roku 2022 zavřené. Hygienici ale nádrž dál sledují jako volně přístupnou koupací oblast. Koupe se z travnatého a písčitého břehu bez plavčíka a zázemí."
         },
         {
@@ -68,7 +62,6 @@
           "title": "Jezero Lipence",
           "fee": "150 Kč",
           "rel": "nové místo, 2026: 6 z 6",
-          "cta": "Jezero Lipence",
           "text": "Zatopená pískovna na jihozápadním okraji Prahy u Radotína a Zbraslavi. Mezi sledované koupací vody přibyla v roce 2026 a všech šest rozborů vyhovělo. Provozovatel oznámil, že koupaliště je pro rok 2026 uzavřené."
         },
         {
@@ -77,7 +70,6 @@
           "fee": "zdarma",
           "rel": "nové místo, 2026: 6 ze 7",
           "typeLabel": "řeka Vltava",
-          "cta": "Branická pláž",
           "text": "Travnatý břeh Vltavy v Braníku u cyklostezky A2. Hygienici ji v sezóně 2026 začali sledovat jako novou koupací oblast a vodu tu měřili sedmkrát. Koupání je zdarma, ale bez plavčíka a bez úprav."
         }
       ]
