@@ -127,6 +127,20 @@ Obsah kraje ukládat do `data/obsah/kraje/{kraj}.json` (build ho použije místo
 }
 ```
 
+**Vizuální bloky** (`sections[].type`, vykresluje `src/components.mjs`). Stránka nemá být jen text pod sebou:
+střídat bloky, zigzag sekce měnit stranou (`side: left/right`), vzor viz `data/obsah/kraje/praha.json`.
+
+| type | Použití | Data |
+|---|---|---|
+| `places` | přehled: tabulka s ukazateli čistoty + karty míst s CTA | `items: [{slug, title, fee, rel?, typeLabel?, text, cta}]`, `note` |
+| `zigzag` + `visual.kind: bars` | kvalita vody, graf čistoty | `items: [slug | [slug, krátký popisek]]` |
+| `zigzag` + `visual.kind: tickets` | koupání zdarma | `items: [[slug, podtitulek]]` |
+| `zigzag` + `visual.kind: features` | pro děti, se psem apod. | `items: [[slug, výhoda, ikona]]` |
+| `compare` | biotop vs. přírodní koupaliště | `cols: [{icon, title, text, points[], examples}]` |
+| `transit` | MHD | `items: [{slug, title, mode: bus/tram/bike, lines[], text}]` |
+| `nearby` | koupání u [města] s kilometrovníkem | `from: {lat,lng}`, `items: [[slug, kde]]` (vzdálenost se počítá) |
+| (bez type) | prostý text | `h2`, `html` |
+
 Detaily míst: `data/doplnky.json` (klíč = oficiální ID prvního odběrového bodu). Používaná pole:
 
 | Pole | Význam |
