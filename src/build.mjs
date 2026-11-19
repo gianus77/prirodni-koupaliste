@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { SITE, TYPES, QUALITY, AMENITIES, icon, esc, plural, fmtDate, fmtKm, haversine, art, artSprite, artUse } from './lib.mjs';
 import { loadSites, slugify } from './data.mjs';
+import { renderSections } from './components.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -106,6 +107,7 @@ ${noindex ? '<meta name="robots" content="noindex, follow">\n' : ''}<meta name="
 <link rel="icon" href="data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#0f4f4c"/><path d="M6 19c3 2.5 6 2.5 10 0s7-2.5 10 0" stroke="#7fe0d2" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="16" cy="11" r="4" fill="#ffc861"/></svg>')}">
 ${FONT_PRELOAD}
 ${map ? LEAFLET : ''}
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('rv');setTimeout(function(){if(!window.__rv)document.documentElement.classList.remove('rv')},3000)}</script>
 <link rel="stylesheet" href="/assets/style.css?v=${ASSET_V.css}">
 ${ld}
 </head>
@@ -390,7 +392,7 @@ function buildKraj(k) {
   const items = [['Domů', '/'], ['Kraje', '/kraje/'], [k.name, `/kraj/${k.slug}/`]];
   const C = krajContent(k.slug);
   const faq = C?.faq || areaFaq(list, k.loc);
-  const content = C ? `<section class="wrap section prose content">${C.sections.map((x) => `<h2>${esc(x.h2)}</h2>${typo(x.html)}`).join('')}<p class="muted small">Text aktualizován ${fmtDate(C.updated)}. Údaje o vstupném a provozu podle webů provozovatelů, kvalita vody podle krajské hygienické stanice.</p></section>` : '';
+  const content = C ? `<div class="wrap content-blocks">${renderSections(C, sites)}<p class="muted small center">Text aktualizován ${fmtDate(C.updated)}. Údaje o vstupném a provozu podle webů provozovatelů, kvalita vody podle krajské hygienické stanice.</p></div>` : '';
   const body = `${crumbs(items)}
 <header class="page-head wrap">
   <p class="eyebrow">${esc(k.name)} · sezóna ${season}</p>

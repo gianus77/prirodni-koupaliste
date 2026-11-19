@@ -333,6 +333,18 @@
   }
 
   // ---------- start ----------
+  // ---------- odhalování bloků obsahu při posunu ----------
+  (function reveal() {
+    window.__rv = true; // pojistka v <head> obsah zobrazí sama, pokud tento skript nedoběhne
+    const els = $$('[data-reveal]');
+    if (!els.length || !document.documentElement.classList.contains('rv')) return;
+    if (!('IntersectionObserver' in window)) { els.forEach((e) => e.classList.add('in')); return; }
+    const io = new IntersectionObserver((es) => es.forEach((e) => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }), { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    els.forEach((e) => io.observe(e));
+  })();
+
   // ---------- statistiky: napočítání čísel a vyplnění kruhu při zobrazení ----------
   (function kpis() {
     const box = $('.kpis'); if (!box) return;
