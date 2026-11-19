@@ -11,7 +11,7 @@ export function typo(html) {
   return ('>' + html + '<').replace(/>([^<]+)</g, (m, t) => '>' + fix(t) + '<').slice(1, -1);
 }
 
-const TYPE_ICON = { biotop: 'leaf', rybnik: 'wave', prehrada: 'wave', jezero: 'drop', piskovna: 'sun', reka: 'wave', lom: 'depth', koupaliste: 'buoy' };
+export const TYPE_ICON = { biotop: 'leaf', rybnik: 'wave', prehrada: 'wave', jezero: 'drop', piskovna: 'sun', reka: 'wave', lom: 'depth', koupaliste: 'buoy' };
 const relColor = (r) => (r == null ? '#8a9499' : r >= 85 ? '#1f9d55' : r >= 65 ? '#d99a0b' : '#e0612b');
 const bySlug = (sites, slug) => {
   const s = sites.find((x) => x.slug === slug);

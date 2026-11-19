@@ -183,7 +183,7 @@ p { margin: 0 0 1em; }
 @media (min-width: 761px) { .water-now { width: calc(100% - 56px); } }
 
 /* sections */
-.section { padding: 56px 0 8px; }
+.section { padding-top: 56px; padding-bottom: 8px; }
 .sec-head { margin-bottom: 22px; max-width: 70ch; }
 .sec-head p { color: var(--muted); }
 .section-split { display: grid; grid-template-columns: 1.5fr 1fr; gap: 40px; align-items: start; }
@@ -687,3 +687,40 @@ table.cmp-v2 td:first-child a { display: inline-flex; align-items: center; gap: 
   table.cmp-v2 td:last-child b { white-space: nowrap; }
 }
 @media (max-width: 560px) { table.cmp-v2 .tbar { width: 34px; margin-right: 5px; } }
+
+/* ================= karty okresů / částí Prahy ================= */
+.ok2-wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 18px; align-items: start; }
+.ok2 { border-radius: 22px; background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow); overflow: hidden; transition: box-shadow .25s, transform .25s; }
+.ok2:hover { box-shadow: var(--shadow-lg); transform: translateY(-3px); }
+.ok2-head { position: relative; display: flex; align-items: center; gap: 12px; padding: 16px 18px 14px; text-decoration: none; color: #fff; background: linear-gradient(135deg, #0e4c49, #17736c 80%); overflow: hidden; }
+.ok2-head::after { content: ""; position: absolute; right: -30px; bottom: -40px; width: 120px; height: 80px; border-radius: 50%; background: rgba(127,224,210,.18); transition: transform .5s; }
+.ok2:hover .ok2-head::after { transform: translateX(-24px) scale(1.15); }
+.ok2-pin { flex: none; width: 36px; height: 36px; border-radius: 11px; display: grid; place-items: center; background: rgba(255,255,255,.15); color: var(--accent); }
+.ok2-pin .ic { width: 20px; height: 20px; stroke-width: 2.2; }
+.ok2-name { font: 650 1.25rem var(--serif); line-height: 1.15; }
+.ok2-head:hover .ok2-name { text-decoration: underline; text-underline-offset: 3px; }
+.ok2-count { margin-left: auto; position: relative; z-index: 1; font: 600 .76rem var(--sans); padding: 4px 10px; border-radius: 99px; background: rgba(255,255,255,.16); white-space: nowrap; }
+.ok2-bar { display: flex; height: 5px; }
+.ok2-bar i { flex: 1; }
+.ok2 ul { list-style: none; margin: 0; padding: 6px; }
+.ok2 li { margin: 0; }
+.ok2 li a { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; padding: 10px 10px; border-radius: 14px; text-decoration: none; color: var(--ink); transition: background .2s, transform .2s; }
+.ok2 li a:hover { background: var(--paper); transform: translateX(4px); }
+.ok2 li + li a { border-top: 1px solid var(--sand); border-radius: 0 0 14px 14px; }
+.ok2 li + li a:hover { border-radius: 14px; }
+.ok2-ic { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; color: var(--qc); background: color-mix(in srgb, var(--qc) 13%, #fff); position: relative; }
+.ok2-ic .ic { width: 21px; height: 21px; stroke-width: 2; }
+.ok2-ic::after { content: ""; position: absolute; right: -2px; top: -2px; width: 11px; height: 11px; border-radius: 50%; background: var(--qc); border: 2px solid #fff; }
+.ok2-txt { min-width: 0; }
+.ok2-txt b { display: block; font-size: .98rem; line-height: 1.3; }
+.ok2-meta { display: flex; flex-wrap: wrap; gap: 6px 10px; margin-top: 4px; font-size: .78rem; color: var(--muted); }
+.ok2-q { display: inline-flex; align-items: center; gap: 5px; font-weight: 600; color: var(--ink-2); padding: 1px 8px 1px 6px; border-radius: 99px; background: color-mix(in srgb, var(--qc) 12%, #fff); }
+.ok2-q i { width: 7px; height: 7px; border-radius: 50%; background: var(--qc); }
+.ok2-date { display: inline-flex; align-items: center; gap: 4px; }
+.ok2-date .ic { width: 13px; height: 13px; }
+.ok2-go { color: var(--teal-2); font-weight: 700; opacity: 0; transform: translateX(-6px); transition: opacity .2s, transform .2s; }
+.ok2 li a:hover .ok2-go { opacity: 1; transform: none; }
+@media (max-width: 560px) {
+  .ok2-name { font-size: 1.12rem; }
+  .ok2-go { opacity: 1; transform: none; }
+}

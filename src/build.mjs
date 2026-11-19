@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { SITE, TYPES, QUALITY, AMENITIES, icon, esc, plural, fmtDate, fmtKm, haversine, art, artSprite, artUse } from './lib.mjs';
 import { loadSites, slugify } from './data.mjs';
-import { renderSections } from './components.mjs';
+import { renderSections, TYPE_ICON } from './components.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -263,6 +263,25 @@ function statCards(list) {
   </div>`;
 }
 
+function districtCards(list) {
+  const groups = [...new Set(list.map((s) => s.okres))].map((o) => list.filter((s) => s.okres === o).sort((a, b) => (a.q || 6) - (b.q || 6)))
+    .sort((a, b) => b.length - a.length || a[0].okres.localeCompare(b[0].okres, 'cs'));
+  return `<div class="ok2-wall">${groups.map((l, i) => {
+    const o = l[0].okres;
+    return `<div class="ok2" data-reveal style="--d:${(i % 3) * 90}ms">
+    <a class="ok2-head" href="${okresUrl(l[0])}" title="Koupání v okrese ${esc(o)}">
+      <span class="ok2-pin">${icon('pin')}</span><span class="ok2-name">${esc(o)}</span>
+      <span class="ok2-count">${l.length} ${plural(l.length, 'místo', 'místa', 'míst')}</span>
+    </a>
+    <div class="ok2-bar" aria-hidden="true">${l.map((s) => `<i style="background:${QUALITY[s.q].color}"></i>`).join('')}</div>
+    <ul>${l.map((s) => `<li><a href="/koupaliste/${s.slug}/" style="--qc:${QUALITY[s.q].color}">
+      <span class="ok2-ic">${icon(TYPE_ICON[s.type] || 'wave')}</span>
+      <span class="ok2-txt"><b>${esc(s.name)}</b><span class="ok2-meta"><span class="ok2-q"><i></i>${QUALITY[s.q].short}</span>${s.lastDate ? `<span class="ok2-date">${icon('calendar')}${fmtDate(s.lastDate)}</span>` : ''}</span></span>
+      <span class="ok2-go" aria-hidden="true">→</span></a></li>`).join('')}</ul>
+  </div>`;
+  }).join('')}</div>`;
+}
+
 const listRow = (s, sub) => `<li><a href="/koupaliste/${s.slug}/"><i style="background:${QUALITY[s.q].color}"></i><span>${esc(s.name)}</span><em>${sub}</em></a></li>`;
 
 // ---------- grafy historie (SVG/HTML, bez knihoven) ----------
@@ -403,8 +422,8 @@ function buildKraj(k) {
 ${explorer({ list, preset: { kraj: k.slug }, title: C ? `Mapa přírodních koupališť ${k.loc}` : `Mapa koupališť – ${k.short}` })}
 ${content}
 <section class="wrap section">
-  <div class="sec-head"><h2>Koupání podle okresů</h2></div>
-  <div class="okresy">${okresy.map((o) => { const l = list.filter((s) => s.okres === o); return `<div class="okres"><h3><a href="${okresUrl(l[0])}">Okres ${esc(o)}</a></h3><ul>${l.map((s) => listRow(s, `${TYPES[s.type].label} · ${lastLine(s)}`)).join('')}</ul></div>`; }).join('')}</div>
+  <div class="sec-head"><h2>${k.slug === 'praha' ? 'Koupání podle částí Prahy' : 'Koupání podle okresů'}</h2></div>
+  ${districtCards(list)}
 </section>
 <section class="wrap section section-split">
   <div><h2>${C ? `Časté otázky o koupání ${esc(k.loc)}` : `Časté otázky – ${esc(k.short)}`}</h2>${C ? typo(faqBlock(faq)) : faqBlock(faq)}</div>
