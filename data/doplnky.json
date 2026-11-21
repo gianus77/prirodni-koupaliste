@@ -507,17 +507,21 @@
   },
   "1029097": {
     "displayName": "Koupaliště Lhotka",
+    "slug": "koupaliste-lhotka",
+    "oldSlugs": [
+      "prirodni-biotop-lhotka-koupaci-jezero"
+    ],
     "overeno": true,
-    "overenoDatum": "2026-11-19",
+    "overenoDatum": "2026-11-21",
     "photo": "File:Praha Lhotka Biotop Lhotka.jpg",
     "photoAlt": "Koupací jezero biotopu Lhotka obklopené trávníkem a stromy, přírodní koupaliště v Praze 4",
-    "seoTitle": "Koupaliště Lhotka: vstupné, otevírací doba a kvalita vody",
-    "seoDescription": "Koupaliště Lhotka v Praze 4: přírodní koupací jezero s brouzdalištěm, vstupné 180 Kč, autobusy na Lhotku a výsledky rozborů vody za 5 let.",
+    "seoTitle": "Koupaliště Lhotka: ceník, webkamera a kvalita vody v biotopu",
+    "seoDescription": "Vyrážíte na koupaliště Lhotka? Ceník, otevírací doba, webkamera s obsazeností, brouzdaliště pro děti a rozbory vody z biotopu na jednom místě.",
     "description": "Koupaliště Lhotka v Praze 4 je koupací biotop o rozloze 5 570 m² s vodou čištěnou bez chemie. Plavecká část je hluboká až 3,25 m, neplavecká do 1 m a pro malé děti je tu brouzdaliště.",
     "fee": "180 Kč celý den, od 15 hodin 130 Kč",
     "feeDetail": "Děti do 15 let, senioři nad 65 let a ZTP 120 Kč (odpoledne 100 Kč), rodinné 2+2 480 Kč. Děti do 1 roku zdarma. Ceník platný od 1. 6. 2025, platba kartou možná.",
     "hours": "Červenec a srpen denně od 9 do 20 hodin, v červnu a září kratší provoz. Sezóna 2026 skončila 16. 9.",
-    "mhd": "Autobusy 121, 139, 150, 157 a 197 na zastávku Lhotka nebo na zastávku Novodvorská",
+    "mhd": "Autobusy 121, 139, 150, 157 a 197 na zastávku Lhotka nebo 106, 196 a 197 na zastávku Novodvorská",
     "parking": "Parkovacích míst je u areálu málo, provozovatel doporučuje přijet MHD",
     "depth": "až 3,25 m, neplavecká část do 1 m",
     "bottom": "koupací jezero 5 570 m²",
@@ -542,7 +546,8 @@
         "url": "https://www.kudyznudy.cz/aktivity/koupaci-biotop-lhotka"
       }
     ],
-    "nameLoc": "na koupališti Lhotka"
+    "nameLoc": "na koupališti Lhotka",
+    "dog": false
   },
   "1047853": {
     "displayName": "Koupaliště Šeberák",

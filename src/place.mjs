@@ -5,7 +5,7 @@ import { typo } from './components.mjs';
 
 const relColor = (r) => (r == null ? '#8a9499' : r >= 85 ? '#1f9d55' : r >= 65 ? '#d99a0b' : '#e0612b');
 const h2 = (sec) => `<h2 class="pl-h2"><span class="pl-h2-ic">${icon(sec.icon || 'drop')}</span>${esc(sec.h2)}</h2>`;
-const ICONS = { vstupne: 'ticket', 'oteviraci-doba': 'calendar', obsazenost: 'sun', 'kvalita-vody': 'dropCheck', 'jak-funguje': 'leaf', sauna: 'temp', areal: 'list', deti: 'child', doprava: 'nav', srovnani: 'wave' };
+const ICONS = { vstupne: 'ticket', cenik: 'ticket', pribeh: 'calendar', 'oteviraci-doba': 'calendar', obsazenost: 'sun', 'kvalita-vody': 'dropCheck', 'jak-funguje': 'leaf', sauna: 'temp', areal: 'list', deti: 'child', doprava: 'nav', srovnani: 'wave' };
 const MODE_IC = { train: 'tram', bus: 'bus', car: 'car', bike: 'bike' };
 const ext = (url, html, cls = '') => `<a${cls ? ` class="${cls}"` : ''} href="${url}" target="_blank" rel="noopener">${html}</a>`;
 
@@ -55,6 +55,7 @@ const S = {
   },
 
   howitworks(sec) {
+    const dg = sec.diagram || { a: [sec.steps[0][1], sec.steps[0][2].split(',')[0]], b: [sec.steps[1][1], 'rostliny a štěrk, ' + sec.steps[1][2].split(',')[0]] };
     const svg = `<svg class="pl-flow" viewBox="0 0 640 230" role="img" aria-label="Schéma: voda proudí z koupacího jezera do čisticího jezera s rostlinami a zpět">
       <defs><linearGradient id="plw" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#7fe0d2"/><stop offset="1" stop-color="#17736c"/></linearGradient>
       <linearGradient id="plg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#bfe6c7"/><stop offset="1" stop-color="#4f9a63"/></linearGradient></defs>
@@ -64,8 +65,8 @@ const S = {
       <path class="pl-flow-a" d="M250 80 C 300 30, 360 30, 410 90" fill="none" stroke="#0f4f4c" stroke-width="3" stroke-dasharray="7 7"/>
       <path class="pl-flow-a" d="M410 170 C 360 220, 300 220, 250 180" fill="none" stroke="#0f4f4c" stroke-width="3" stroke-dasharray="7 7"/>
       <path d="M404 82 l8 10 l-12 3 z M256 188 l-10 -6 l11 -6 z" fill="#0f4f4c"/>
-      <text x="155" y="124" text-anchor="middle" class="pl-flow-t">Koupací jezero</text><text x="155" y="150" text-anchor="middle" class="pl-flow-s">${esc(sec.steps[0][2].split(",")[0])}</text>
-      <text x="485" y="190" text-anchor="middle" class="pl-flow-t pl-dark">Čisticí jezero</text><text x="485" y="212" text-anchor="middle" class="pl-flow-s pl-dark">rostliny a štěrk, ${esc(sec.steps[1][2].split(",")[0])}</text>
+      <text x="155" y="124" text-anchor="middle" class="pl-flow-t">${esc(dg.a[0])}</text><text x="155" y="150" text-anchor="middle" class="pl-flow-s">${esc(dg.a[1])}</text>
+      <text x="485" y="190" text-anchor="middle" class="pl-flow-t pl-dark">${esc(dg.b[0])}</text><text x="485" y="212" text-anchor="middle" class="pl-flow-s pl-dark">${esc(dg.b[1])}</text>
       <text x="330" y="26" text-anchor="middle" class="pl-flow-s pl-dark">voda odtéká k čištění</text><text x="330" y="224" text-anchor="middle" class="pl-flow-s pl-dark">čistá se vrací</text>
     </svg>`;
     const c = sec.compare;
@@ -83,7 +84,7 @@ const S = {
   },
 
   facilities(sec) {
-    return `${typo(sec.html)}<ul class="pl-fac">${sec.items.map(([ic, t, d], i) => `<li data-reveal style="--d:${(i % 4) * 60}ms" class="${ic === 'paw' ? 'no' : ''}"><span>${icon(ic)}</span><b>${esc(t)}</b><small>${typo(esc(d))}</small></li>`).join('')}</ul>`;
+    return `${typo(sec.html)}<ul class="pl-fac">${sec.items.map(([ic, t, d, no], i) => `<li data-reveal style="--d:${(i % 4) * 60}ms" class="${no || ic === 'paw' ? 'no' : ''}"><span>${icon(ic)}</span><b>${esc(t)}</b><small>${typo(esc(d))}</small></li>`).join('')}</ul>`;
   },
 
   kids(sec) {
@@ -108,6 +109,10 @@ const S = {
     return `${typo(sec.html)}<div class="table-wrap" data-reveal><table class="pl-table pl-vs"><thead><tr><th></th><th>${esc(s.name)}</th><th>${o ? `<a href="/koupaliste/${o.slug}/">${esc(o.name)}</a>` : 'Lhotka'}</th></tr></thead>
       <tbody>${sec.rows.map(([a, b, c]) => `<tr><th scope="row">${esc(a)}</th><td data-l="${esc(s.name)}">${typo(esc(h.fill(b)))}</td><td data-l="${esc(o?.name || '')}">${typo(esc(h.fill(c, o)))}</td></tr>`).join('')}</tbody></table></div>
       ${o ? `<p><a class="pl-more" href="/koupaliste/${o.slug}/">Podívat se na ${esc(o.name)} ${icon('nav')}</a></p>` : ''}`;
+  },
+
+  story(sec) {
+    return `${typo(sec.html)}<ol class="pl-story">${sec.items.map(([y, t], i) => `<li data-reveal style="--d:${(i % 4) * 60}ms"><b>${esc(y)}</b><span>${typo(esc(t))}</span></li>`).join('')}</ol>`;
   },
 
   html(sec) { return typo(sec.html); },
@@ -195,7 +200,7 @@ export function renderPlace(s, P, h) {
 </article>
 <nav class="pl-bar" aria-label="Rychlé akce">
   ${ext(h.gmaps, `${icon('nav')}<span>Navigovat</span>`)}
-  <a href="#vstupne">${icon('ticket')}<span>Ceník</span></a>
+  <a href="#${(P.sections.find((x) => x.type === 'prices') || { id: 'vstupne' }).id}">${icon('ticket')}<span>Ceník</span></a>
   ${P.links?.[0] ? ext(P.links[0].url, `${icon(P.links[0].icon)}<span>${esc(P.links[0].label)}</span>`) : ''}
 </nav>
 <script type="application/json" id="place-status">${JSON.stringify(P.status || {})}</script>`;
@@ -204,7 +209,7 @@ export function renderPlace(s, P, h) {
   const sc = P.schema || {};
   const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
   const ohs = [
-    ...(P.status?.pool || []).map((p) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: DAYS.slice(1).concat(DAYS[0]), opens: p.open, closes: p.close, ...(p.from ? { validFrom: p.from } : {}), validThrough: p.to })),
+    ...(P.status?.pool || []).flatMap((p) => (p.days ? Object.entries(p.days).map(([d, [o, c]]) => [[DAYS[+d]], o, c]) : [[DAYS.slice(1).concat(DAYS[0]), p.open, p.close]]).map(([dw, o, c]) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: dw, opens: o, closes: c, ...(p.from ? { validFrom: p.from } : {}), validThrough: p.to }))),
   ];
   const sauna = P.status?.sauna;
   const schema = {
@@ -212,7 +217,7 @@ export function renderPlace(s, P, h) {
     '@type': ['PublicSwimmingPool', 'TouristAttraction'],
     '@id': `${SITE.domain}/koupaliste/${s.slug}/#misto`,
     name: s.name, description: P.lead, url: `${SITE.domain}/koupaliste/${s.slug}/`,
-    ...(sc.telephone ? { telephone: sc.telephone } : {}),
+    ...(sc.telephone ? { telephone: sc.telephone } : {}), ...(sc.email ? { email: sc.email } : {}),
     address: { '@type': 'PostalAddress', ...sc.address, addressCountry: 'CZ' },
     geo: { '@type': 'GeoCoordinates', latitude: +s.lat.toFixed(5), longitude: +s.lng.toFixed(5) },
     hasMap: h.gmaps,
@@ -221,9 +226,9 @@ export function renderPlace(s, P, h) {
     ...(ohs.length ? { openingHoursSpecification: ohs } : {}),
     ...(sc.sameAs ? { sameAs: sc.sameAs } : {}),
     ...(s.photo ? { image: s.photo.src } : {}),
-    amenityFeature: (P.sections.find((x) => x.type === 'facilities')?.items || []).map(([, t]) => ({ '@type': 'LocationFeatureSpecification', name: t, value: !/nesmí/.test(t) })),
+    amenityFeature: (P.sections.find((x) => x.type === 'facilities')?.items || []).map(([ic, t, , no]) => ({ '@type': 'LocationFeatureSpecification', name: t, value: !(no || ic === 'paw') })),
     ...(sc.operator ? { parentOrganization: { '@type': 'Organization', name: sc.operator } } : {}),
-    ...(sauna ? { containsPlace: { '@type': 'SportsActivityLocation', name: 'Sauna Kijukiju', openingHoursSpecification: Object.entries(sauna.days).map(([d, [o, c]]) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: DAYS[+d], opens: o, closes: c, validFrom: sauna.from, validThrough: sauna.to })) } } : {}),
+    ...(sauna ? { containsPlace: { '@type': 'SportsActivityLocation', name: sauna.name || 'Sauna', openingHoursSpecification: Object.entries(sauna.days).map(([d, [o, c]]) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: DAYS[+d], opens: o, closes: c, validFrom: sauna.from, validThrough: sauna.to })) } } : {}),
     additionalProperty: [
       { '@type': 'PropertyValue', name: 'Kvalita vody (poslední odběr)', value: QUALITY[s.q].short, ...(s.lastDate ? { description: `odběr ${s.lastDate}` } : {}) },
       ...(s.reliability != null ? [{ '@type': 'PropertyValue', name: 'Vyhovující rozbory za 5 let', value: s.reliability, unitText: '%' }] : []),

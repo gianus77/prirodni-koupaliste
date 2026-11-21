@@ -28,7 +28,7 @@
           "text": "Koupací jezero v Praze 5 o rozměrech zhruba 62 × 75 metrů, bez chloru a jiné chemie. Plavci mají k dispozici hloubku až 3,25 m, děti mělkou část s hloubkou 0,4 až 1,2 m a umělý potůček. U areálu je 55 parkovacích míst."
         },
         {
-          "slug": "prirodni-biotop-lhotka-koupaci-jezero",
+          "slug": "koupaliste-lhotka",
           "title": "Koupaliště Lhotka",
           "fee": "180 Kč",
           "text": "Biotop v Praze 4 má koupací jezero o rozloze 5 570 m², plaveckou část hlubokou až 3,25 m a neplaveckou do 1 m. Pro nejmenší je tu brouzdaliště. Na Lhotku se jezdí autobusem, parkovacích míst je u areálu málo."
@@ -86,7 +86,7 @@
         "items": [
           "biotop-radotin",
           "koupaliste-ve-volne-prirode-motol-molo",
-          "prirodni-biotop-lhotka-koupaci-jezero",
+          "koupaliste-lhotka",
           [
             "koupaliste-ve-volne-prirode-hostivar-plaz-1",
             "Hostivař"
@@ -110,7 +110,7 @@
             "provozovatel, vstupné a zázemí",
             "omezená kapacita areálu"
           ],
-          "examples": "<a href=\"/koupaliste/biotop-radotin/\">Radotín</a> a <a href=\"/koupaliste/prirodni-biotop-lhotka-koupaci-jezero/\">Lhotka</a>"
+          "examples": "<a href=\"/koupaliste/biotop-radotin/\">Radotín</a> a <a href=\"/koupaliste/koupaliste-lhotka/\">Lhotka</a>"
         },
         {
           "icon": "wave",
@@ -163,7 +163,7 @@
             "leaf"
           ],
           [
-            "prirodni-biotop-lhotka-koupaci-jezero",
+            "koupaliste-lhotka",
             "neplavecká část do 1 m a brouzdaliště",
             "drop"
           ],
@@ -198,7 +198,7 @@
           "text": "K hlavní pláži na zastávku Selská nebo Košík. Nudistická pláž je asi 450 m od zastávky Jižní Město."
         },
         {
-          "slug": "prirodni-biotop-lhotka-koupaci-jezero",
+          "slug": "koupaliste-lhotka",
           "title": "Lhotka",
           "mode": "bus",
           "lines": [

@@ -1,0 +1,229 @@
+{
+  "id": 1029097,
+  "h1": "Koupaliště Lhotka",
+  "eyebrow": "Koupací biotop · Praha 4, Lhotka",
+  "weatherWhere": "na Lhotce",
+  "faqName": "koupališti Lhotka",
+  "lead": "Koupaliště Lhotka je koupací biotop v Praze 4 u sídliště Novodvorská. Jezero o rozloze 5 570 m² čistí rostliny v regeneračních nádržích bez chloru, plavci mají hloubku až 3,25 m a malé děti brouzdaliště. Celodenní vstup stojí 180 Kč a kolik je v areálu lidí, ověříte na webkameře.",
+  "updated": "2026-11-21",
+  "keywords": {
+    "primary": "koupaliště Lhotka",
+    "secondary": ["koupaliště Lhotka biotop", "lhotka koupaliště", "biotop Lhotka", "koupaliště Lhotka webkamera", "koupaliště Lhotka ceník", "koupaliště Lhotka otevírací doba", "koupaliště Lhotka recenze", "koupaliště Lhotka adresa", "koupaliště Lhotka Praha 4", "koupaliště Lhotka mapa", "koupaliště Lhotka otevřené"]
+  },
+  "kpis": [
+    { "kind": "quality" },
+    { "kind": "status" },
+    { "icon": "ticket", "value": "180", "unit": "Kč", "label": "celý den, od 15 hodin 130 Kč", "href": "#cenik" },
+    { "icon": "depth", "value": "3,25", "unit": "m", "label": "plavecká část, pro děti brouzdaliště", "href": "#deti" },
+    { "icon": "wave", "value": "5 570", "unit": "m²", "label": "plocha koupacího jezera", "href": "#jak-funguje" }
+  ],
+  "status": {
+    "pool": [
+      { "from": "2026-06-01", "to": "2026-06-30", "days": { "1": ["10:00", "19:00"], "2": ["10:00", "19:00"], "3": ["10:00", "19:00"], "4": ["10:00", "19:00"], "5": ["10:00", "20:00"], "6": ["09:00", "20:00"], "0": ["09:00", "19:00"] } },
+      { "from": "2026-07-01", "to": "2026-08-31", "open": "09:00", "close": "20:00" },
+      { "from": "2026-09-01", "to": "2026-09-16", "days": { "1": ["10:00", "18:00"], "2": ["10:00", "18:00"], "3": ["10:00", "18:00"], "4": ["10:00", "18:00"], "5": ["10:00", "18:00"], "6": ["09:00", "18:00"], "0": ["09:00", "18:00"] } }
+    ],
+    "closed": ["2026-08-17", "2026-08-18"],
+    "poolSeasonEnd": "2026-09-16",
+    "offText": "Sezóna 2026 skončila 16. 9. Začátek sezóny 2027 provozovatel ohlásí na jaře, letos otevíral 1. června."
+  },
+  "links": [
+    { "icon": "sun", "label": "Webkamera", "sub": "živý obraz z areálu", "url": "https://www.koupaliste-lhotka.cz/webkamera/" },
+    { "icon": "temp", "label": "Teplota vody", "sub": "provozovatel ji ukazuje živě", "url": "https://www.koupaliste-lhotka.cz/" },
+    { "icon": "ticket", "label": "Ceník", "sub": "web provozovatele", "url": "https://www.koupaliste-lhotka.cz/cenik/" },
+    { "icon": "list", "label": "Novinky", "sub": "uzavírky a začátek sezóny", "url": "https://www.koupaliste-lhotka.cz/novinky/" },
+    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=Koupali%C5%A1t%C4%9B+Lhotka" }
+  ],
+  "sections": [
+    {
+      "type": "prices",
+      "id": "cenik",
+      "nav": "Ceník",
+      "icon": "ticket",
+      "h2": "Ceník: kolik stojí vstup na koupaliště Lhotka",
+      "html": "<p>Celý den na Lhotce stojí dospělého 180&nbsp;Kč, od 15 hodin jen 130&nbsp;Kč. Děti do 15 let, senioři nad 65 let a držitelé průkazu ZTP platí 120&nbsp;Kč, miminka do jednoho roku mají vstup zdarma. Na pokladně zaplatíte i kartou, koupit vstupenku předem ani si vstup rezervovat ale nejde.</p>",
+      "tabs": [
+        {
+          "label": "Jednotlivci",
+          "cols": ["Kdo", "Celý den", "Od 15 hodin"],
+          "rows": [["Dospělý", "180 Kč", "130 Kč"], ["Děti do 15 let, senioři nad 65 let, ZTP", "120 Kč", "100 Kč"], ["Děti do 1 roku", "zdarma", "zdarma"]],
+          "note": "Papírová vstupenka platí jen v den vydání a na jeden vstup. Po odchodu turniketem ji znovu nepoužijete."
+        },
+        {
+          "label": "Rodiny",
+          "cols": ["Rodina", "Celý den", "Od 15 hodin"],
+          "rows": [["1 dospělý + 1 dítě", "240 Kč", "190 Kč"], ["1 dospělý + 2 děti", "300 Kč", "250 Kč"], ["2 dospělí + 1 dítě", "420 Kč", "320 Kč"], ["2 dospělí + 2 děti", "480 Kč", "380 Kč"]],
+          "note": "Každé další dítě platí podle běžného ceníku."
+        },
+        {
+          "label": "Kreditová vstupenka",
+          "cols": ["Kolik nabijete", "Bonus", "Cena vstupu"],
+          "rows": [["100 až 999 Kč", "0 %", "130 Kč"], ["1 000 až 1 499 Kč", "10 %", "117 Kč"], ["1 500 Kč a víc", "15 %", "110 Kč"]],
+          "note": "Kreditová vstupenka jsou čipové hodinky za 150 Kč, které vám zůstanou. Každý vstup odečte stejnou částku bez ohledu na to, jak dlouho zůstanete. Hodinky jsou jen pro jednoho člověka, prodávají se na pokladně do vyprodání a kredit propadne, když je 24 měsíců nepoužijete ani nenabijete."
+        }
+      ],
+      "tip": "Chodíte na Lhotku častěji? S kreditovou vstupenkou stojí celodenní vstup 130 Kč místo 180 Kč, takže se vám hodinky za 150 Kč vrátí už po třetí návštěvě.",
+      "source": "Ceník platný od 1. 6. 2025, <a href=\"https://www.koupaliste-lhotka.cz/cenik/\" target=\"_blank\" rel=\"noopener\">koupaliste-lhotka.cz</a>."
+    },
+    {
+      "type": "hours",
+      "id": "oteviraci-doba",
+      "nav": "Otevírací doba",
+      "h2": "Otevírací doba: kdy má koupaliště Lhotka otevřeno",
+      "html": "<p>Lhotka otevírá v létě, v roce 2026 to bylo 1. června. Během prázdnin je otevřeno denně od 9 do 20 hodin, v červnu a září se hodiny liší podle dne v týdnu. Poslední vstup je 45 minut před zavírací dobou a do vody se smí jen do čtvrt hodiny před koncem.</p>",
+      "rows": [
+        { "label": "Červen", "time": "po až čt 10 až 19, pá 10 až 20, so 9 až 20, ne 9 až 19 hodin", "icon": "leaf" },
+        { "label": "Červenec a srpen", "time": "denně 9 až 20 hodin", "icon": "sun" },
+        { "label": "Září", "time": "po až pá 10 až 18, so a ne 9 až 18 hodin", "icon": "leaf" },
+        { "label": "Mimo sezónu", "time": "areál je zavřený", "icon": "temp" }
+      ],
+      "note": "Provozní řád počítá se sezónou do 30. září, při chladném počasí ji ale provozovatel může ukončit dřív. V roce 2026 skončila 16. 9. a 17. a 18. srpna byl areál zavřený. Uzavírky oznamuje nejméně tři dny předem na webu a na Facebooku."
+    },
+    {
+      "type": "occupancy",
+      "id": "obsazenost",
+      "nav": "Obsazenost",
+      "h2": "Webkamera a obsazenost: kolik je teď na Lhotce lidí",
+      "html": "<p>Počítadlo návštěvníků na webu koupaliště v současnosti neukazuje skutečná čísla. Spolehlivější je webkamera, která pravidelně posílá nový snímek areálu. Když se kapacita naplní, další lidé jdou dovnitř jen za ty, kdo odejdou, a přednost nemají ani majitelé kreditových vstupenek.</p>",
+      "webcam": "https://www.koupaliste-lhotka.cz/webkamera/",
+      "tips": [
+        ["buoy", "Na plavání hned po otevření", "Jezero je ráno nejprázdnější a plavecká dráha volná."],
+        ["calendar", "Všední dny místo víkendu", "O horkých víkendech se kapacita plní nejrychleji."],
+        ["ticket", "Od 15 hodin levněji", "Odpolední vstup stojí 130 Kč a lidé se pomalu rozcházejí."],
+        ["sun", "Mrkněte na kameru", "Plná tráva na snímku znamená, že u vchodu můžete čekat."]
+      ]
+    },
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Kvalita vody na Lhotce: co ukázaly rozbory hygieniků",
+      "html": "<p>Hygienici odebírají na Lhotce vzorky během sezóny každých 14 dní. {seasonVerdict} Sezóna 2026 začala špatně: při prvních dvou odběrech 1. a 5. června dostala voda stupeň 4, tedy nevhodná ke koupání. Od 12. června už měla při každém odběru nejlepší stupeň 1 a provozovatel tehdy na webu zveřejnil protokol rozboru. Za posledních pět sezón vyhovělo {reliability} % odběrů, sledování běží od otevření v roce {firstYear}.</p>",
+      "temp": "<p><b>Teplotu vody</b> provozovatel ukazuje živě v horní liště <a href=\"https://www.koupaliste-lhotka.cz/\" target=\"_blank\" rel=\"noopener\">svého webu</a>, i mimo sezónu. Na konci léta 2026 měla voda kolem 18&nbsp;°C, v listopadu kolem 8&nbsp;°C.</p>"
+    },
+    {
+      "type": "howitworks",
+      "id": "jak-funguje",
+      "nav": "Biotop",
+      "h2": "Biotop Lhotka: jak funguje koupání bez chloru",
+      "html": "<p>Lhotka není klasické koupaliště s bazénem. Vodu tu nečistí chemie, ale vodní rostliny a mikroorganismy ve dvou regeneračních nádržích, kterými voda protéká a vrací se zpátky do koupacího jezera. Provozovatel proto biotop doporučuje i alergikům a lidem s citlivou pokožkou.</p><p>Jezero má tvar nepravidelného oválu. Neplavecká část je hluboká do 1 m a od plavecké, která jde až do 3,25 m, ji oddělují bóje. Pláž a ochoz kolem vody jsou z drobných oblázků zalitých pryskyřicí, dno je kluzké, takže do vody vstupujte opatrně.</p>",
+      "diagram": { "a": ["Koupací jezero", "5 570 m², až 3,25 m"], "b": ["Regenerační nádrže", "dvě, s vodními rostlinami"] },
+      "steps": [
+        ["drop", "Koupací jezero", "5 570 m², neplavci do 1 m, plavci až 3,25 m"],
+        ["leaf", "Dvě regenerační nádrže", "vodní rostliny a mikroorganismy čistí vodu, vstup do nich je zakázaný"],
+        ["flask", "Bez chemie", "žádný chlor, jen mechanické a biologické čištění"]
+      ],
+      "compare": {
+        "h3": "Biotop, nebo klasický bazén?",
+        "a": { "title": "Biotop Lhotka", "points": ["voda bez chloru, šetrná k citlivé pokožce", "jezero s pláží a trávníkem kolem", "teplota vody podle počasí, bez ohřevu"] },
+        "b": { "title": "Bazén s chlorem", "points": ["stálá teplota a průzračná voda", "otevřeno celý rok", "chlor může vadit alergikům a citlivé pokožce"] }
+      }
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi",
+      "h2": "Koupaliště Lhotka s dětmi: brouzdaliště a mělčina do 1 m",
+      "html": "<p>S malými dětmi se na Lhotce dobře vydržíte celý den. Od roku 2025 tu je brouzdaliště, neplavecká část má hloubku do 1 m a u vody hlídá plavčík. Plavecká část jde až do 3,25 m a je oddělená bójemi. Děti do 15 let smí na koupaliště jen s doprovodem starším 18 let.</p>",
+      "depth": [["brouzdaliště", "nejmenší", 10], ["do 1 m", "neplavci", 31], ["3,25 m", "plavci", 100]],
+      "points": ["děti do 1 roku zdarma, do 15 let za 120 Kč", "rodinná vstupenka 2+2 na celý den za 480 Kč", "dětské hřiště a vodní herní prvky", "malé děti do vody jen v plavkách nebo koupacích plenkách"]
+    },
+    {
+      "type": "facilities",
+      "id": "areal",
+      "nav": "Areál",
+      "h2": "Co vás na koupališti Lhotka čeká",
+      "html": "<p>Areál se od otevření v roce 2018 postupně rozrůstá. Kromě jezera a travnatých ploch na deku tu najdete občerstvení s dřevěnou terasou, šatny a sprchy a od roku 2026 i víceúčelové hřiště, pétanque a venkovní posilovnu. Platit můžete kartou.</p>",
+      "items": [
+        ["cup", "Občerstvení", "kiosek s dřevěnou terasou"],
+        ["shower", "Šatny a sprchy", "oddělené pro muže a ženy, pitná voda"],
+        ["buoy", "Plavčík", "při sníženém dozoru visí červená vlajka"],
+        ["ticket", "Skříňky a trezory", "na vratnou zálohu"],
+        ["child", "Dětské hřiště", "a vodní herní prvky"],
+        ["sun", "Sport", "víceúčelové hřiště, pétanque, posilovna"],
+        ["paw", "Psi nesmí", "vstup se zvířaty je zakázaný", true],
+        ["bike", "Kola ne", "po areálu se na kole jezdit nesmí", true]
+      ]
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se na Lhotku dostat: autobusy, adresa a mapa",
+      "html": "<p>Vchod je z ulice Nad Koupadly. Provozovatel doporučuje přijet MHD, parkovacích míst je u areálu jen pár a v létě rychle mizí.</p>",
+      "address": "Nad Koupadly, Praha 4, Lhotka",
+      "tabs": [
+        { "mode": "bus", "label": "Bus Lhotka", "lines": ["121", "139", "150", "157", "197"], "text": "Nejbližší je zastávka Lhotka, kam jezdí pět autobusových linek. Odtud dojdete pěšky ke vchodu v ulici Nad Koupadly. Spojení z vaší zastávky najdete v aplikaci PID Lítačka nebo na IDOS." },
+        { "mode": "bus", "label": "Bus Novodvorská", "lines": ["106", "196", "197"], "text": "Druhá možnost je zastávka Novodvorská u stejnojmenného sídliště. Hodí se, když jedete linkou 106 nebo 196." },
+        { "mode": "car", "label": "Autem", "lines": [], "text": "Parkování u koupaliště je hodně omezené a provozovatel autem jezdit výslovně nedoporučuje. Pokud přesto pojedete, počítejte s hledáním místa v okolních ulicích a respektujte zákazy stání v obytné zástavbě." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "pribeh",
+      "nav": "Příběh",
+      "icon": "calendar",
+      "h2": "Od zchátralého koupaliště k biotopu: příběh Lhotky",
+      "html": "<p>Na Lhotce se koupali lidé už v 70. a 80. letech. Pak areál léta chátral a málem z něj byly byty. Že je tu dnes biotop, je zásluha místních, kteří se za koupaliště postavili.</p>",
+      "items": [
+        ["70. a 80. léta", "Tradiční koupaliště Lhotka, od konce 80. let chátrá."],
+        ["2005", "Stát areál prodal soukromé firmě, která tu chtěla stavět byty."],
+        ["2012", "Místní sepsali petici za zachování koupaliště."],
+        ["2014", "Městská část Praha 4 areál odkoupila zpět."],
+        ["2018", "Po revitalizaci se 29. června otevřel biotop."],
+        ["2020", "Přibylo dětské hřiště, sprchy, převlékárny a víc trávy."],
+        ["2025", "Nové brouzdaliště pro děti a koupací mola."],
+        ["2026", "Víceúčelové hřiště, pétanque, posilovna a nový kiosek."]
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Lhotka, nebo Radotín",
+      "icon": "wave",
+      "h2": "Lhotka, nebo Radotín?",
+      "html": "<p>Oba pražské biotopy čistí vodu bez chemie a oba mají plaveckou část hlubokou 3,25 m. Lhotka má větší jezero, brouzdaliště a levnější celodenní vstup. Radotín zase nabízí parkoviště, vlak z centra a v zimě saunu.</p>",
+      "other": "312893",
+      "rows": [
+        ["Celodenní vstupné", "180 Kč", "200 Kč"],
+        ["Kratší vstup", "od 15 hodin 130 Kč", "hodina 60 Kč"],
+        ["Velikost jezera", "5 570 m²", "zhruba 62 × 75 m"],
+        ["Hloubka", "do 1 m a 3,25 m, brouzdaliště", "0,4 až 3,25 m"],
+        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
+        ["Doprava", "busy 121, 139, 150, 157, 197", "vlak S7, bus 244"],
+        ["Parkování", "jen pár míst", "55 míst u areálu + 150 zdarma"],
+        ["V zimě", "zavřeno", "sauna a vířivka"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kolik stojí vstup na koupaliště Lhotka?", "Celodenní vstup pro dospělého stojí 180 Kč, od 15 hodin 130 Kč. Děti do 15 let, senioři a ZTP platí 120 Kč (odpoledne 100 Kč), rodina 2+2 zaplatí 480 Kč a děti do 1 roku mají vstup zdarma."],
+    ["Kdy má koupaliště Lhotka otevřeno?", "V létě. V červenci a srpnu denně od 9 do 20 hodin, v červnu a září s kratšími hodinami podle dne v týdnu. Sezóna 2026 trvala od 1. 6. do 16. 9."],
+    ["Jaká je kvalita vody na koupališti Lhotka?", "{seasonVerdict} Na začátku června 2026 měla voda při dvou odběrech stupeň 4 (nevhodná ke koupání), od 12. června už vždy nejlepší stupeň 1. Za pět let vyhovělo {reliability} % rozborů."],
+    ["Co je biotop Lhotka?", "Přírodní koupaliště, kde vodu místo chloru čistí rostliny a mikroorganismy ve dvou regeneračních nádržích. Koupací jezero má 5 570 m² a hloubku až 3,25 m."],
+    ["Jak zjistím obsazenost koupaliště Lhotka?", "Nejlépe na <a href=\"https://www.koupaliste-lhotka.cz/webkamera/\" target=\"_blank\" rel=\"noopener\">webkameře</a>, která pravidelně snímá areál. Vstupenky předem koupit nejde a při naplnění kapacity se pouští jen za ty, kdo odejdou."],
+    ["Jakou teplotu má voda na Lhotce?", "Aktuální teplotu vody zveřejňuje provozovatel živě na svém webu. Na konci sezóny 2026 měla voda kolem 18 °C."],
+    ["Můžu na koupaliště Lhotka se psem?", "Ne. Vstup se psy i jinými zvířaty je zakázaný."],
+    ["Je koupaliště Lhotka vhodné pro malé děti?", "Ano. Je tu brouzdaliště, neplavecká část do 1 m, dětské hřiště a plavčík. Děti do 15 let ale smí jen s doprovodem staršího 18 let."],
+    ["Jak funguje kreditová vstupenka na Lhotce?", "Na pokladně si koupíte čipové hodinky za 150 Kč a nabijete je. Každý vstup pak stojí 130 Kč, při vkladu od 1 000 Kč 117 Kč a od 1 500 Kč 110 Kč. Hodinky jsou jen pro jednoho a kredit propadne po 24 měsících bez použití."],
+    ["Dá se u koupaliště Lhotka parkovat?", "Jen omezeně. Míst je u areálu málo a provozovatel doporučuje přijet autobusem na zastávku Lhotka nebo Novodvorská."],
+    ["Jak se na koupaliště Lhotka dostanu MHD?", "Autobusy 121, 139, 150, 157 a 197 na zastávku Lhotka, případně 106, 196 a 197 na zastávku Novodvorská. Vchod je z ulice Nad Koupadly."],
+    ["Kdy je na Lhotce nejlepší čas na plavání?", "Hned po otevření, v létě od 9 hodin. Jezero je ráno nejklidnější a plavecká část volná."]
+  ],
+  "schema": {
+    "address": { "streetAddress": "Nad Koupadly", "addressLocality": "Praha 4, Lhotka", "addressRegion": "Hlavní město Praha" },
+    "email": "info@koupaliste-lhotka.cz",
+    "sameAs": ["https://www.koupaliste-lhotka.cz/", "https://www.facebook.com/biotoplhotka/"],
+    "priceRange": "100 až 480 Kč",
+    "operator": "4-Majetková, a.s."
+  },
+  "sources": [
+    { "nazev": "Koupaliště Lhotka: ceník", "url": "https://www.koupaliste-lhotka.cz/cenik/" },
+    { "nazev": "Koupaliště Lhotka: otevírací doba", "url": "https://www.koupaliste-lhotka.cz/oteviraci-doba/" },
+    { "nazev": "Koupaliště Lhotka: časté dotazy", "url": "https://www.koupaliste-lhotka.cz/caste-dotazy/" },
+    { "nazev": "Koupaliště Lhotka: návštěvní řád", "url": "https://www.koupaliste-lhotka.cz/navstevni-rad/" },
+    { "nazev": "Koupaliště Lhotka: historie", "url": "https://www.koupaliste-lhotka.cz/historie/" },
+    { "nazev": "Hygienická stanice hl. m. Prahy", "url": "https://www.hygpraha.cz/koupaliste-s-prirodnim-cistenim-vody-lhotka/" },
+    { "nazev": "Kudy z nudy", "url": "https://www.kudyznudy.cz/aktivity/koupaci-biotop-lhotka" }
+  ]
+}

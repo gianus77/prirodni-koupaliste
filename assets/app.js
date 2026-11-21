@@ -406,8 +406,11 @@
     const inP = (p) => (!p.from || date >= p.from) && (!p.to || date <= p.to);
     const fmtD = (d) => { const [, mo, dd] = d.split('-'); return `${+dd}. ${+mo}.`; };
     let st = 'closed', title, sub, chip, short, kpiSub;
-    const pi = (S.pool || []).findIndex(inP), pool = S.pool?.[pi];
-    if (pool) {
+    const pi = (S.pool || []).findIndex(inP); let pool = S.pool?.[pi];
+    const pd = pool && !(S.closed || []).includes(date) ? (pool.days ? pool.days[dow] : [pool.open, pool.close]) : null;
+    if (pool && !pd) { title = 'Dnes je zavřeno'; short = 'Zavřeno'; sub = 'Mimořádná uzavírka nebo zavírací den'; chip = title; kpiSub = 'dnes zavřeno'; }
+    else if (pool) {
+      pool = { open: pd[0], close: pd[1] };
       const o = m(pool.open), c = m(pool.close);
       if (mins < o) { st = 'soon'; title = `Dnes otevírá v ${hm(pool.open)} hodin`; short = `Od ${hm(pool.open)}`; }
       else if (mins < c) { st = 'open'; title = `Otevřeno, zavírá v ${hm(pool.close)} hodin`; short = 'Otevřeno'; }
