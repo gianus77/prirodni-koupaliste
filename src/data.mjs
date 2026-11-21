@@ -85,7 +85,7 @@ export function loadSites() {
     // doplňky jsou klíčované oficiálním ID prvního odběrového bodu (stabilní i při změně názvu)
     const extra = pts.map((p) => extras[p.id]).find(Boolean) || null;
     const name = extra?.name || cap(groupName(pts.map((p) => p.title)));
-    let slug = slugify(name);
+    let slug = extra?.slug || slugify(name);
     if (usedSlugs.has(slug)) slug += '-' + slugify(pts[0].district);
     usedSlugs.add(slug);
 

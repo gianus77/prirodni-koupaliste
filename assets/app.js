@@ -376,6 +376,80 @@
     setTimeout(() => { if (!done) { done = true; io.disconnect(); finish(); } }, 2500);
   })();
 
+  // ---------- šablona detailu místa: záložky, živý stav otevření, mobilní lišta ----------
+  (function place() {
+    const root = $('.detail.pl'); if (!root) return;
+    // záložky (ARIA tabs, šipky na klávesnici)
+    $$('[data-tabs]', root).forEach((box) => {
+      const tabs = $$('[role="tab"]', box);
+      const sel = (t, focus) => {
+        tabs.forEach((x) => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; $('#' + x.getAttribute('aria-controls')).hidden = !on; });
+        if (focus) t.focus();
+        if (box.closest('#doprava')) window.dispatchEvent(new Event('resize'));
+      };
+      tabs.forEach((t, i) => {
+        t.addEventListener('click', () => sel(t));
+        t.addEventListener('keydown', (e) => {
+          const k = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!k) return;
+          e.preventDefault(); sel(tabs[(i + k + tabs.length) % tabs.length], true);
+        });
+      });
+    });
+
+    // živý stav podle pražského času
+    let S = {}; try { S = JSON.parse($('#place-status').textContent); } catch { /* */ }
+    const P = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Prague', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', weekday: 'short', hourCycle: 'h23' }).formatToParts(new Date()).map((p) => [p.type, p.value]));
+    const date = `${P.year}-${P.month}-${P.day}`, mins = +P.hour * 60 + +P.minute;
+    const dow = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(P.weekday);
+    const m = (t) => { const [h, mm] = t.split(':'); return +h * 60 + +mm; };
+    const hm = (t) => t.replace(/^0/, '').replace(':00', '');
+    const inP = (p) => (!p.from || date >= p.from) && (!p.to || date <= p.to);
+    const fmtD = (d) => { const [, mo, dd] = d.split('-'); return `${+dd}. ${+mo}.`; };
+    let st = 'closed', title, sub, chip, short, kpiSub;
+    const pi = (S.pool || []).findIndex(inP), pool = S.pool?.[pi];
+    if (pool) {
+      const o = m(pool.open), c = m(pool.close);
+      if (mins < o) { st = 'soon'; title = `Dnes otevírá v ${hm(pool.open)} hodin`; short = `Od ${hm(pool.open)}`; }
+      else if (mins < c) { st = 'open'; title = `Otevřeno, zavírá v ${hm(pool.close)} hodin`; short = 'Otevřeno'; }
+      else { title = 'Dnes už je zavřeno'; short = 'Zavřeno'; }
+      sub = `Dnes ${hm(pool.open)} až ${hm(pool.close)} hodin`; chip = title; kpiSub = sub.toLowerCase();
+    } else {
+      const sa = S.sauna && inP(S.sauna) ? S.sauna : null, d = sa?.days?.[dow];
+      title = 'Koupací jezero je mimo sezónu zavřené';
+      short = 'Mimo sezónu';
+      if (sa && d) {
+        const o = m(d[0]), c = m(d[1]);
+        if (mins >= o && mins < c) { st = 'open'; sub = `Sauna je teď otevřená do ${hm(d[1])} hodin`; }
+        else if (mins < o) { st = 'soon'; sub = `Sauna dnes od ${hm(d[0])} do ${hm(d[1])} hodin`; }
+        else sub = 'Sauna má dnes už zavřeno';
+        chip = `Jezero zavřené, ${sub.charAt(0).toLowerCase() + sub.slice(1)}`;
+        kpiSub = `sauna dnes ${hm(d[0])} až ${hm(d[1])} h`;
+        const sl = $('[data-sauna-live]'); if (sl) sl.textContent = sub;
+      } else {
+        sub = S.offText || 'Otevírací dobu najdete níže.';
+        chip = S.poolSeasonEnd && date > S.poolSeasonEnd ? `Sezóna skončila ${fmtD(S.poolSeasonEnd)}` : title;
+        kpiSub = 'koupání v létě';
+      }
+    }
+    $$('[data-live-card]').forEach((el) => { el.dataset.state = st; $('[data-live-title]', el).textContent = title; $('[data-live-sub]', el).textContent = sub; });
+    const chipEl = $('[data-live-chip]'); if (chipEl) { chipEl.dataset.state = st; $('[data-live-chiptext]', chipEl).textContent = chip; }
+    const kpi = $('[data-live-kpi]'); if (kpi) { kpi.dataset.state = st; $('[data-live-short]', kpi).textContent = short; $('[data-live-kpi-sub]', kpi).textContent = kpiSub; }
+    const rows = $$('.pl-hrs li'); if (rows.length) (rows[pi >= 0 ? pi : rows.length - 1] || rows[0]).classList.add('on');
+
+    // spodní lišta na mobilu: ukáže se po odscrollování z úvodu
+    const bar = $('.pl-bar'), hero = $('.pl-hero');
+    if (bar && hero && 'IntersectionObserver' in window) {
+      new IntersectionObserver(([e]) => bar.classList.toggle('show', !e.isIntersecting)).observe(hero);
+    }
+    // aktivní položka navigace
+    const links = $$('.pl-jump a');
+    const io = new IntersectionObserver((es) => es.forEach((e) => {
+      if (!e.isIntersecting) return;
+      links.forEach((a) => { const on = a.getAttribute('href') === '#' + e.target.id; a.classList.toggle('on', on); if (on) a.parentNode.scrollTo({ left: a.offsetLeft - 16, behavior: 'smooth' }); });
+    }), { rootMargin: '-35% 0px -60% 0px' });
+    links.forEach((a) => { const t = $(a.getAttribute('href')); if (t) io.observe(t); });
+  })();
+
   $$('.explorer').forEach(initExplorer);
   const det = $('.detail'); if (det) initDetail(det);
   syncFav();

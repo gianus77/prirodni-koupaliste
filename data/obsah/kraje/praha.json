@@ -22,7 +22,7 @@
       "note": "Vstupné za celý den pro dospělého podle webů provozovatelů v sezóně 2026. Čistá voda: podíl rozborů ve stupni 1 nebo 2 podle Hygienické stanice hlavního města Prahy.",
       "items": [
         {
-          "slug": "prirodni-biotop-radotin",
+          "slug": "biotop-radotin",
           "title": "Biotop Radotín",
           "fee": "200 Kč",
           "text": "Koupací jezero v Praze 5 o rozměrech zhruba 62 × 75 metrů, bez chloru a jiné chemie. Plavci mají k dispozici hloubku až 3,25 m, děti mělkou část s hloubkou 0,4 až 1,2 m a umělý potůček. U areálu je 55 parkovacích míst."
@@ -84,7 +84,7 @@
         "title": "Čistá voda za posledních 5 let",
         "caption": "Podíl rozborů ve stupni 1 nebo 2",
         "items": [
-          "prirodni-biotop-radotin",
+          "biotop-radotin",
           "koupaliste-ve-volne-prirode-motol-molo",
           "prirodni-biotop-lhotka-koupaci-jezero",
           [
@@ -110,7 +110,7 @@
             "provozovatel, vstupné a zázemí",
             "omezená kapacita areálu"
           ],
-          "examples": "<a href=\"/koupaliste/prirodni-biotop-radotin/\">Radotín</a> a <a href=\"/koupaliste/prirodni-biotop-lhotka-koupaci-jezero/\">Lhotka</a>"
+          "examples": "<a href=\"/koupaliste/biotop-radotin/\">Radotín</a> a <a href=\"/koupaliste/prirodni-biotop-lhotka-koupaci-jezero/\">Lhotka</a>"
         },
         {
           "icon": "wave",
@@ -158,7 +158,7 @@
         "title": "Kam s malými dětmi",
         "items": [
           [
-            "prirodni-biotop-radotin",
+            "biotop-radotin",
             "neplavecká zóna 0,4 až 1,2 m a umělý potůček",
             "leaf"
           ],

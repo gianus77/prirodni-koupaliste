@@ -7,6 +7,7 @@ import { createHash } from 'node:crypto';
 import { SITE, TYPES, QUALITY, AMENITIES, icon, esc, plural, fmtDate, fmtKm, haversine, art, artSprite, artUse } from './lib.mjs';
 import { loadSites, slugify } from './data.mjs';
 import { renderSections, TYPE_ICON } from './components.mjs';
+import { renderPlace } from './place.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -476,6 +477,24 @@ function buildDetail(s) {
   const nSeason = s.seasonEvals.length;
   const unverified = x && !x.overeno ? '<span class="tag tag-warn">Doplněno redakcí · čeká na ověření</span>' : x?.overenoDatum ? `<span class="tag">Ověřeno ${fmtDate(x.overenoDatum)}</span>` : '';
 
+  // nová šablona: místo s redakčním obsahem v data/obsah/mista/{slug}.json
+  const placeFile = path.join(ROOT, 'data/obsah/mista', s.slug + '.json');
+  if (fs.existsSync(placeFile)) {
+    const P = JSON.parse(fs.readFileSync(placeFile, 'utf8'));
+    const r = renderPlace(s, P, {
+      season, updated, gmaps, mapy, gps, sites, seasonChart, yearsChart, faqBlock,
+      crumbs: crumbs(items), media: media(s, 'hero'), credit: s.photo ? credit(s.photo) : '',
+      nearbyCards: nearby.map(({ o, d }) => card(o).replace('<span class="card-dist"></span>', `<span class="card-dist">${fmtKm(d)}</span>`)).join(''),
+    });
+    const nearbyJson = `<script type="application/json" id="nearby-data">${JSON.stringify([...s.points.map((p) => ({ lat: p.lat, lng: p.lng, q: p.last && +p.last.date.slice(0, 4) === season ? p.last.q : 0, name: s.name, main: true })), ...nearby.map(({ o }) => ({ slug: o.slug, name: o.name, lat: o.lat, lng: o.lng, q: o.q }))])}</script>`;
+    write(`/koupaliste/${s.slug}/`, layout({
+      title: x?.seoTitle || P.title, desc: x?.seoDescription || P.description,
+      url: `/koupaliste/${s.slug}/`, body: r.body + nearbyJson, map: true,
+      schema: [...r.schema, crumbSchema(items), faqSchema(r.faq)],
+    }));
+    return;
+  }
+
   const safety = [];
   if (s.q >= 3) safety.push(['alert', `${Q.tip} Sinice mohou způsobit vyrážku, záněty spojivek i zažívací potíže.`]);
   if (s.stale) safety.push(['alert', s.monitoring === 'mz' ? `V sezóně ${season} se zde kvalita vody neměřila. Před koupáním posuďte vodu sami (průhlednost, zbarvení).` : 'O kvalitě vody zde nemáme oficiální data. Před koupáním posuďte vodu sami (průhlednost, zbarvení).']);
@@ -745,5 +764,7 @@ fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="
 // Cloudflare Pages: soubory s otiskem verze v adrese (?v=…) nebo s neměnným obsahem si prohlížeč smí držet rok
 fs.writeFileSync(path.join(DIST, '_headers'), ['/assets/fonts/*', '/assets/vendor/*', '/assets/style.css', '/assets/app.js', '/data/mista.json']
   .map((p) => `${p}\n  Cache-Control: public, max-age=31536000, immutable`).join('\n') + '\n');
+// 301 ze starých adres míst (doplňky: oldSlugs)
+fs.writeFileSync(path.join(DIST, '_redirects'), sites.flatMap((s) => (s.extra?.oldSlugs || []).flatMap((o) => [`/koupaliste/${o}/ /koupaliste/${s.slug}/ 301`, `/koupaliste/${o} /koupaliste/${s.slug}/ 301`])).join('\n') + '\n');
 fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nDisallow: /oblibene/\nSitemap: ${SITE.domain}/sitemap.xml\n`);
 console.log(`Hotovo: ${sitemap.length} stránek, ${sites.length} míst (sezóna ${season}) v /dist`);

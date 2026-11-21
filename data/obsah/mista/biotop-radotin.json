@@ -1,0 +1,214 @@
+{
+  "id": 312893,
+  "h1": "Biotop Radotín",
+  "eyebrow": "Koupací biotop · Praha 16, Radotín",
+  "weatherWhere": "v Radotíně",
+  "lead": "Biotop Radotín je přírodní koupací jezero na jihu Prahy, kde vodu čistí rostliny a štěrkové filtry místo chloru. Plavci mají hloubku až 3,25 m, děti mělkou část od 0,4 m. Všechny rozbory vody za posledních pět sezón vyhověly hygienikům a v zimě areál žije saunou Kijukiju.",
+  "updated": "2026-11-21",
+  "keywords": {
+    "primary": "biotop Radotín",
+    "secondary": ["koupaliště Radotín", "biotop Radotín otevírací doba", "biotop Radotín obsazenost", "biotop Radotín vstupné", "biotop Radotín kvalita vody", "biotop Radotín sauna", "biotop Radotín webkamera", "biotop Radotín teplota vody", "biotop Radotín cena"]
+  },
+  "kpis": [
+    { "kind": "quality" },
+    { "kind": "status" },
+    { "icon": "ticket", "value": "60", "unit": "Kč", "pre": "od", "label": "hodinový vstup, celý den 200 Kč", "href": "#vstupne" },
+    { "icon": "depth", "value": "3,25", "unit": "m", "label": "největší hloubka, pro děti od 0,4 m", "href": "#jak-funguje" },
+    { "icon": "parking", "value": "55", "unit": "míst", "label": "u areálu, další 150 míst zdarma v okolí", "href": "#doprava" }
+  ],
+  "status": {
+    "pool": [
+      { "to": "2026-08-31", "open": "09:00", "close": "20:00" },
+      { "from": "2026-09-01", "to": "2026-09-18", "open": "10:00", "close": "18:00" }
+    ],
+    "poolSeasonEnd": "2026-09-18",
+    "sauna": { "from": "2026-10-05", "to": "2027-04-30", "days": { "1": ["16:00", "22:00"], "2": ["16:00", "22:00"], "3": ["16:00", "22:00"], "4": ["16:00", "22:00"], "5": ["16:00", "22:00"], "6": ["15:00", "21:00"], "0": ["15:00", "22:00"] } },
+    "offText": "Letní sezóna 2026 skončila 18. 9. Začátek sezóny 2027 provozovatel ohlásí na jaře."
+  },
+  "links": [
+    { "icon": "sun", "label": "Webkamera", "sub": "živý pohled na areál", "url": "http://www.southprague.net/Informace/Kamera-Biotop/" },
+    { "icon": "ticket", "label": "Ceník 2026", "sub": "web provozovatele", "url": "https://biotopradotin.cz/cenik/" },
+    { "icon": "calendar", "label": "Rezervace sauny", "sub": "online systém", "url": "https://bazenradotin.isportsystem.cz/" },
+    { "icon": "list", "label": "Akce a novinky", "sub": "aktuality provozovatele", "url": "https://biotopradotin.cz/" },
+    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=Biotop+Radot%C3%ADn" }
+  ],
+  "sections": [
+    {
+      "type": "prices",
+      "id": "vstupne",
+      "nav": "Vstupné",
+      "h2": "Vstupné do Biotopu Radotín: kolik zaplatíte",
+      "html": "<p>Nejkratší vstup na hodinu vyjde na 60&nbsp;Kč, celý den na 200&nbsp;Kč. Děti do 6 let mají vstup zdarma a rodina se dvěma dětmi zaplatí za celý den 500&nbsp;Kč. Vstupenku předem koupit ani rezervovat nejde, platí se na pokladně, i kartou.</p>",
+      "tabs": [
+        {
+          "label": "Jednorázový vstup",
+          "cols": ["Vstup", "Dospělý", "Zlevněný", "Rodina 2+2"],
+          "rows": [["Celý den", "200 Kč", "160 Kč", "500 Kč"], ["4 hodiny", "150 Kč", "120 Kč", "400 Kč"], ["2 hodiny", "100 Kč", "80 Kč", "není"], ["1 hodina", "60 Kč", "50 Kč", "není"]],
+          "note": "Zlevněné vstupné platí pro děti od 6 do 12 let, seniory a držitele průkazu ZTP. Děti do 6 let zdarma."
+        },
+        {
+          "label": "Permanentka",
+          "cols": ["Kdy přijdete", "Cena za hodinu"],
+          "rows": [["7 až 11 hodin", "40 Kč"], ["11 až 17 hodin", "50 Kč"], ["17 až 20 hodin", "40 Kč"], ["Strop za den", "200 Kč"]],
+          "note": "Čipová karta stojí 100 Kč a nabíjí se od 200 Kč. Kredit platí dva roky od posledního nabití, na jednu kartu může jít až pět lidí a zaplatíte s ní i v bistru. Ranní plavání je jen pro držitele permanentek."
+        },
+        {
+          "label": "Parkování",
+          "cols": ["Parkoviště", "Míst", "Cena", "Pěšky"],
+          "rows": [["U biotopu", "55", "1,5 hodiny zdarma, pak 20 Kč za hodinu, max. 80 Kč", "u vchodu"], ["Ke Zděři, Stadiónová", "30", "zdarma", "2 minuty"], ["Sportovní hala", "55", "zdarma", "5 minut"], ["Bistro U Ondřeje", "65", "zdarma", "9 minut"]],
+          "note": "Parkoviště u vchodu se v teplých dnech plní brzy. Bezplatná místa v okolí jsou jistější."
+        }
+      ],
+      "tip": "Vyplatí se to spočítat: na tři hodiny odpoledne zaplatíte s permanentkou 150 Kč, s jednorázovou vstupenkou na čtyři hodiny stejně. Permanentka se tedy hodí hlavně těm, kdo chodí ráno nebo navečer.",
+      "source": "Ceník platný pro letní sezónu 2026, <a href=\"https://biotopradotin.cz/cenik/\" target=\"_blank\" rel=\"noopener\">biotopradotin.cz</a>."
+    },
+    {
+      "type": "hours",
+      "id": "oteviraci-doba",
+      "nav": "Otevírací doba",
+      "h2": "Otevírací doba: kdy má Biotop Radotín otevřeno",
+      "html": "<p>Koupací jezero je otevřené jen v létě. Během prázdnin se tu koupete denně od 9 do 20 hodin, v září se provoz zkracuje na 10 až 18 hodin. Když se naplní kapacita, pokladna přestane pouštět i držitele permanentek, takže v horkých víkendech dává smysl přijet hned ráno.</p>",
+      "rows": [
+        { "label": "Léto do 31. srpna", "time": "denně 9 až 20 hodin", "icon": "sun" },
+        { "label": "1. až 18. září", "time": "denně 10 až 18 hodin", "icon": "leaf" },
+        { "label": "Říjen až duben", "time": "koupací jezero zavřené, v provozu je sauna", "icon": "temp" }
+      ],
+      "note": "Údaje platí pro sezónu 2026. Přesné datum otevření v roce 2027 zveřejní provozovatel na svém webu, my ho sem doplníme hned, jak bude známé."
+    },
+    {
+      "type": "occupancy",
+      "id": "obsazenost",
+      "nav": "Obsazenost",
+      "h2": "Obsazenost a webkamera: kolik je teď v biotopu lidí",
+      "html": "<p>Počítadlo návštěvníků Biotop Radotín nemá. Obsazenost si ale ověříte na webkameře, která snímá trávník i jezero. Stačí se podívat před cestou a hned vidíte, jestli je na dece místo.</p>",
+      "webcam": "http://www.southprague.net/Informace/Kamera-Biotop/",
+      "tips": [
+        ["sun", "Ráno do 11 hodin", "Je klidněji a s permanentkou platíte jen 40 Kč za hodinu."],
+        ["calendar", "Všední dny", "O víkendu při vedru hrozí, že se areál naplní a pokladna zavře."],
+        ["leaf", "Po 17. hodině", "Večerní koupání je levnější a lidé už se rozcházejí."],
+        ["parking", "Auto nechte dál", "Když je parkoviště u vchodu plné, bývá plný i areál. Bezplatná místa jsou do 9 minut chůze."]
+      ]
+    },
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Kvalita vody v Biotopu Radotín: co ukazují rozbory hygieniků",
+      "html": "<p>Vodu tu hygienici odebírají zhruba každé dva týdny a kdyby byla závadná, provozovatel musí koupání zakázat. Výsledky ale biotop sám nezveřejňuje, proto je přinášíme přímo z databáze ministerstva zdravotnictví. {seasonVerdict} Za posledních pět let vyhovělo {reliability} % odběrů, sledování tu běží od roku {firstYear}.</p>",
+      "temp": "<p><b>Teplota vody</b> se veřejně neuvádí, nikde ji nenajdete ani na webu provozovatele. Orientačně pomůže počasí: biotop je prohřátý po několika teplých dnech za sebou, po studené noci je ráno voda znatelně chladnější. Aktuální předpověď pro Radotín najdete <a href=\"#pocasi\">níže na stránce</a>.</p>"
+    },
+    {
+      "type": "howitworks",
+      "id": "jak-funguje",
+      "nav": "Jak funguje",
+      "h2": "Jak funguje koupací biotop a proč voda nepotřebuje chlor",
+      "html": "<p>Slovo biotop znamená v přírodě místo, kde spolu žijí rostliny a živočichové. Biotopové koupaliště z toho bere princip: vodu nečistí chemie, ale rostliny, štěrk a mikroorganismy. V Radotíně je hned vedle koupacího jezera druhé, čisticí jezero, kterým voda neustále protéká a vrací se zpátky čistá.</p><p>Biotop vznikl v letech 2008 až 2014 na místě bývalé čistírny odpadních vod. Rozdíl proti klasickému bazénu poznáte hned: voda nepálí v očích, nevoní chlorem a na dně občas zahlédnete řasy nebo vodního brouka. To je v pořádku, patří to k živé vodě.</p>",
+      "steps": [
+        ["drop", "Koupací jezero", "zhruba 62 × 75 m, hloubka 0,4 až 3,25 m"],
+        ["leaf", "Čisticí jezero", "80 × 30 m, mělké 0,25 až 0,85 m, plné vodních rostlin"],
+        ["flask", "Bez chemie", "žádný chlor, vodu čistí rostliny a filtry"]
+      ],
+      "compare": {
+        "h3": "Biotop, nebo klasický bazén?",
+        "a": { "title": "Biotop", "points": ["voda bez chloru, nedráždí oči ani kůži", "měkké přírodní dno a tráva místo dlažby", "voda má teplotu podle počasí, bez ohřevu"] },
+        "b": { "title": "Bazén s chlorem", "points": ["stálá teplota a průzračná voda", "otevřeno celý rok", "chlor může vadit citlivé pokožce a alergikům"] }
+      }
+    },
+    {
+      "type": "sauna",
+      "id": "sauna",
+      "nav": "Sauna",
+      "h2": "Sauna Kijukiju a vířivka: Radotín i v zimě",
+      "html": "<p>Když jezero zavře, otevře se sauna Kijukiju s venkovní vířivkou. Funguje od 5. října do jara a vstup je jen na rezervaci, telefonicky nebo online. Rezervaci zrušíte zdarma nejpozději 48 hodin předem, později se platí storno 50&nbsp;%.</p>",
+      "prices": [["Saunování, dospělý", "300 Kč"], ["Dítě do 10 let", "180 Kč"], ["Rodina 2+2", "750 Kč"], ["Velká sauna pro 16 osob, 1 hodina", "3 000 Kč"], ["Malá sauna pro 8 osob, 1 hodina", "2 000 Kč"], ["Venkovní vířivka (sud), 1 hodina", "600 Kč"]],
+      "hours": [["Pondělí až pátek", "16 až 22 hodin"], ["Sobota", "15 až 21 hodin"], ["Neděle", "15 až 22 hodin"]],
+      "note": "O víkendu od 15 do 17 hodin je společné saunování pro muže i ženy při 70&nbsp;°C. Rozpis ostatních časů podle skupin a volná místa ukazuje <a href=\"https://bazenradotin.isportsystem.cz/\" target=\"_blank\" rel=\"noopener\">rezervační systém</a>, telefon 774&nbsp;485&nbsp;998."
+    },
+    {
+      "type": "facilities",
+      "id": "areal",
+      "nav": "Areál",
+      "h2": "Koupaliště Radotín: co vás v areálu čeká",
+      "html": "<p>Kolem jezera je zavlažovaný trávník, takže ani v srpnu neležíte na vyprahlé hlíně. Najdete tu převlékárny, venkovní sprchy, toalety a bufet s občerstvením. Hned vedle stojí krytý bazén Radotín, kam se dá schovat, když se počasí pokazí.</p>",
+      "items": [
+        ["cup", "Občerstvení", "bufet v areálu, permanentkou zaplatíte i v bistru"],
+        ["shower", "Sprchy a převlékárny", "venkovní sprchy, letní toalety"],
+        ["sun", "Slunečníky", "půjčovna, kusů je málo, vlastní se hodí"],
+        ["child", "Dětské hřiště", "v areálu biotopu"],
+        ["bike", "Stojany na kola", "kolo jen do stojanů, ne na trávu"],
+        ["wheel", "Bezbariérový vstup", "areál uvádí bezbariérový přístup"],
+        ["paw", "Psi nesmí", "vstup se zvířaty je zakázaný"],
+        ["buoy", "Krytý bazén vedle", "když prší nebo v zimě"]
+      ]
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi",
+      "h2": "Biotop Radotín s dětmi a pro neplavce",
+      "html": "<p>Pro rodiny je Radotín jedno z nejlepších míst v Praze. Neplavecká část má hloubku od 0,4 do 1,2 m, takže si batole užije vodu po kolena a školák si zkusí plavat tam, kde dosáhne na dno. Plavecká část jde až do 3,25 m a je od mělčiny oddělená, přesto děti u vody nenechávejte bez dozoru.</p>",
+      "depth": [["0,4 m", "batolata", 12], ["1,2 m", "neplavci", 37], ["3,25 m", "plavci", 100]],
+      "points": ["děti do 6 let mají vstup zdarma", "rodinná vstupenka 2+2 na celý den za 500 Kč", "bezbariérový vstup do areálu", "dětské hřiště v areálu"]
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se do Biotopu Radotín dostat vlakem, autobusem i autem",
+      "html": "<p>Z centra Prahy je nejrychlejší vlak. Autem to jde taky, jen v létě počítejte s tím, že parkoviště u vchodu bývá rychle plné.</p>",
+      "address": "K Lázním 9, 153 00 Praha 16, Radotín",
+      "tabs": [
+        { "mode": "train", "label": "Vlakem", "lines": ["S7"], "text": "Vlak S7 jede ze Smíchova do stanice Praha-Radotín 8 minut, z hlavního nádraží 17 minut. Od nádraží dojdete k biotopu pěšky zhruba za 10 minut." },
+        { "mode": "bus", "label": "Autobusem", "lines": ["244"], "text": "Autobus 244 jede ze Smíchovského nádraží asi 21 minut na zastávku Nádraží Radotín. Starší informace na webu provozovatele uvádějí zastávku Otínská, obě leží kousek od areálu." },
+        { "mode": "car", "label": "Autem", "lines": [], "text": "U vchodu je 55 placených míst (1,5 hodiny zdarma). Bezplatně zaparkujete v ulici Ke Zděři (30 míst, 2 minuty pěšky), u sportovní haly (55 míst, 5 minut) nebo u Bistra U Ondřeje (65 míst, 9 minut)." },
+        { "mode": "bike", "label": "Na kole", "lines": [], "text": "Biotop leží kousek od Berounky, takže sem pohodlně dojedete po cyklostezce podél řeky. Kolo nechte ve stojanech, na trávu ani k plotu se nesmí." }
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Radotín, nebo Lhotka",
+      "h2": "Biotop Radotín, nebo Lhotka?",
+      "html": "<p>Oba pražské biotopy čistí vodu bez chemie a oba mají plaveckou část hlubokou 3,25 m. Radotín má víc parkování, zimní saunu a vlak z centra, Lhotka je blíž pro lidi z Prahy 4 a jezdí k ní víc autobusů.</p>",
+      "other": "1029097",
+      "rows": [
+        ["Celodenní vstupné", "200 Kč", "180 Kč"],
+        ["Hloubka", "0,4 až 3,25 m", "do 1 m a 3,25 m, brouzdaliště"],
+        ["Velikost jezera", "zhruba 62 × 75 m", "5 570 m²"],
+        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
+        ["Doprava", "vlak S7, bus 244", "busy 121, 139, 150, 157, 197"],
+        ["Parkování", "55 míst u areálu + 150 zdarma", "málo míst"],
+        ["V zimě", "sauna a vířivka", "zavřeno"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kolik stojí vstupenka do Biotopu Radotín?", "Celodenní vstupné pro dospělého stojí 200 Kč, zlevněné 160 Kč a rodinné 2+2 vyjde na 500 Kč. Na hodinu zaplatíte 60 Kč, na čtyři hodiny 150 Kč. Děti do 6 let mají vstup zdarma (ceník 2026)."],
+    ["Jaká je kvalita vody v Biotopu Radotín?", "Výborná. {seasonVerdict} Za posledních pět let bylo bez výhrad {reliability} % odběrů."],
+    ["Co znamená slovo biotop?", "Biotop je místo v přírodě, kde spolu žijí určité rostliny a živočichové, třeba rybník, louka nebo mokřad. U koupališť se tak říká jezeru, kde vodu čistí příroda místo chemie."],
+    ["Co je biotopové koupaliště?", "Je to umělé koupací jezero bez chloru. Voda proudí přes čisticí zónu s rostlinami a štěrkem, které ji filtrují. V Radotíně má čisticí jezero 80 × 30 m a leží hned vedle koupacího."],
+    ["Jak zjistím, kolik je v Biotopu Radotín lidí?", "Podívejte se na <a href=\"http://www.southprague.net/Informace/Kamera-Biotop/\" target=\"_blank\" rel=\"noopener\">webkameru</a>, která snímá areál. Počítadlo návštěvníků biotop nemá a vstupenky nejdou rezervovat. Při naplnění kapacity pokladna zavře."],
+    ["Jakou teplotu má voda v Biotopu Radotín?", "Teplotu vody provozovatel nezveřejňuje. Voda se ohřívá jen sluncem, takže je nejteplejší po několika horkých dnech za sebou a nejchladnější po studené noci."],
+    ["Kdy má Biotop Radotín otevřeno?", "V létě denně od 9 do 20 hodin, v září od 10 do 18 hodin. Sezóna 2026 skončila 18. 9., od 5. 10. je v provozu sauna Kijukiju."],
+    ["Můžu do Biotopu Radotín vzít psa?", "Ne. Vstup se psy i jinými zvířaty je zakázaný."],
+    ["Je Biotop Radotín vhodný pro malé děti a neplavce?", "Ano. Neplavecká část má hloubku 0,4 až 1,2 m a je oddělená od plavecké. Děti do 6 let mají vstup zdarma a v areálu je dětské hřiště."],
+    ["Kdy funguje sauna Kijukiju a kolik stojí?", "Od 5. října do jara, ve všední dny od 16 do 22 hodin, o víkendu od 15 hodin. Saunování stojí 300 Kč, dítě do 10 let 180 Kč. Vstup je jen na rezervaci."],
+    ["Jak se do Biotopu Radotín dostanu vlakem?", "Vlakem S7 ze Smíchova (8 minut) nebo z hlavního nádraží (17 minut) do stanice Praha-Radotín. Odtud je to k biotopu asi 10 minut pěšky."]
+  ],
+  "schema": {
+    "address": { "streetAddress": "K Lázním 9", "postalCode": "153 00", "addressLocality": "Praha 16, Radotín", "addressRegion": "Hlavní město Praha" },
+    "telephone": "+420774485998",
+    "sameAs": ["https://biotopradotin.cz/"],
+    "priceRange": "60 až 500 Kč",
+    "operator": "Radotínská z.ú."
+  },
+  "sources": [
+    { "nazev": "Biotop Radotín: ceník 2026", "url": "https://biotopradotin.cz/cenik/" },
+    { "nazev": "Biotop Radotín: časté dotazy", "url": "https://biotopradotin.cz/caste-dotazy/" },
+    { "nazev": "Biotop Radotín: o biotopu", "url": "https://biotopradotin.cz/biotop/" },
+    { "nazev": "Biotop Radotín: parkování", "url": "https://biotopradotin.cz/parkovani/" },
+    { "nazev": "Biotop Radotín: sauna Kijukiju", "url": "https://biotopradotin.cz/sauna/" },
+    { "nazev": "Biotop Radotín: kontakt", "url": "https://biotopradotin.cz/kontakt/" },
+    { "nazev": "Prague City Tourism", "url": "https://prague.eu/cs/objevujte/biotop-radotin/" }
+  ]
+}

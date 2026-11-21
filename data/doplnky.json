@@ -402,10 +402,14 @@
   },
   "312893": {
     "displayName": "Biotop Radotín",
+    "slug": "biotop-radotin",
+    "oldSlugs": [
+      "prirodni-biotop-radotin"
+    ],
     "overeno": true,
-    "overenoDatum": "2026-11-19",
-    "seoTitle": "Biotop Radotín: vstupné, otevírací doba a kvalita vody",
-    "seoDescription": "Biotop Radotín v Praze 5: koupání bez chloru, celodenní vstupné 200 Kč, parkování u areálu a voda, která v sezóně 2026 vždy vyhověla hygienikům.",
+    "overenoDatum": "2026-11-21",
+    "seoTitle": "Biotop Radotín: kdy vyrazit, kolik zaplatíte a jaká je voda",
+    "seoDescription": "Chystáte se do Biotopu Radotín? Vstupné od 60 Kč, otevírací doba, webkamera s obsazeností, sauna Kijukiju a výsledky rozborů vody na jednom místě.",
     "description": "Biotop Radotín je koupací jezero v Praze 5, kde vodu čistí rostliny a filtry bez chloru. Plavecká část má hloubku až 3,25 m, neplavecká 0,4 až 1,2 m. V sezóně 2026 vyhověly hygienikům všechny rozbory vody.",
     "fee": "200 Kč celý den (2026)",
     "feeDetail": "Zlevněné vstupné 160 Kč (děti 6 až 12 let, senioři, ZTP), rodinné 2+2 500 Kč, hodina 60 Kč, 4 hodiny 150 Kč. Děti do 6 let zdarma.",
@@ -437,7 +441,8 @@
         "url": "https://prague.eu/cs/objevujte/biotop-radotin/"
       }
     ],
-    "nameLoc": "v Biotopu Radotín"
+    "nameLoc": "v Biotopu Radotín",
+    "dog": false
   },
   "334317": {
     "overeno": false,
