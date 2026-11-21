@@ -88,8 +88,8 @@ const S = {
   },
 
   kids(sec) {
-    return `<div class="pl-kids"><div>${typo(sec.html)}<ul class="pl-checks">${sec.points.map((p) => `<li>${icon('check')}${typo(esc(p))}</li>`).join('')}</ul></div>
-      <figure class="pl-depth" data-reveal aria-label="Hloubka vody v jednotlivých částech jezera">${sec.depth.map(([d, who, pct]) => `<div style="--h:${pct}"><i></i><b>${esc(d)}</b><small>${esc(who)}</small></div>`).join('')}</figure></div>`;
+    return `<div class="pl-kids${sec.depth ? '' : ' pl-kids-1'}"><div>${typo(sec.html)}<ul class="pl-checks">${sec.points.map((p) => `<li>${icon('check')}${typo(esc(p))}</li>`).join('')}</ul></div>
+      ${sec.depth ? `<figure class="pl-depth" data-reveal aria-label="Hloubka vody v jednotlivých částech jezera">${sec.depth.map(([d, who, pct]) => `<div style="--h:${pct}"><i></i><b>${esc(d)}</b><small>${esc(who)}</small></div>`).join('')}</figure>` : ''}</div>`;
   },
 
   transport(sec, s, h) {
@@ -115,6 +115,11 @@ const S = {
     return `${typo(sec.html)}<ol class="pl-story">${sec.items.map(([y, t], i) => `<li data-reveal style="--d:${(i % 4) * 60}ms"><b>${esc(y)}</b><span>${typo(esc(t))}</span></li>`).join('')}</ol>`;
   },
 
+  cards(sec) {
+    return `${typo(sec.html)}${sec.stats ? `<ul class="pl-stats">${sec.stats.map(([v, l], i) => `<li data-reveal style="--d:${i * 60}ms"><b>${esc(v)}</b><span>${esc(l)}</span></li>`).join('')}</ul>` : ''}
+      <div class="pl-cards">${sec.cards.map((c, i) => `<article class="pl-card" data-reveal data-from="${i % 2 ? 'right' : 'left'}"><h3><span>${icon(c.icon)}</span>${esc(c.title)}</h3><p>${typo(esc(c.text))}</p>${c.points ? `<ul class="pl-checks">${c.points.map((x) => `<li>${icon('check')}${typo(esc(x))}</li>`).join('')}</ul>` : ''}</article>`).join('')}</div>`;
+  },
+
   html(sec) { return typo(sec.html); },
 };
 
@@ -138,7 +143,7 @@ export function renderPlace(s, P, h) {
     const n = s.seasonEvals.length, ok = s.seasonEvals.filter((e) => e.q <= 2).length;
     const v = {
       season: h.season, nSeason: n, reliability: s.reliability ?? 'nedostatek dat', firstYear: s.firstYear, totalEvals: s.totalEvals,
-      otherReliability: other?.reliability ?? 'nedostatek dat',
+      otherReliability: other?.reliability ?? 'nedostatek dat', lastQ: `${s.q} (${QUALITY[s.q].short.toLowerCase()})`,
       seasonVerdict: !n ? `V sezóně ${h.season} se zde zatím neměřilo.` : ok === n ? `V sezóně ${h.season} vyhověl${n === 1 ? '' : 'o'} ${n === 1 ? 'jediný rozbor' : `všech ${n} ${plural(n, 'rozbor', 'rozbory', 'rozborů')}`}${s.worstSeason === 1 ? ' a voda měla vždy nejlepší stupeň 1' : ''}.` : `V sezóně ${h.season} vyhovělo ${ok} z ${n} rozborů.`,
     }[k];
     return v ?? m;
@@ -221,7 +226,7 @@ export function renderPlace(s, P, h) {
     address: { '@type': 'PostalAddress', ...sc.address, addressCountry: 'CZ' },
     geo: { '@type': 'GeoCoordinates', latitude: +s.lat.toFixed(5), longitude: +s.lng.toFixed(5) },
     hasMap: h.gmaps,
-    ...(sc.priceRange ? { priceRange: sc.priceRange, currenciesAccepted: 'CZK', paymentAccepted: 'Hotovost, platební karta' } : {}),
+    ...(sc.priceRange ? { priceRange: sc.priceRange, currenciesAccepted: 'CZK', paymentAccepted: sc.payment || 'Hotovost, platební karta' } : {}),
     isAccessibleForFree: false, publicAccess: true, petsAllowed: s.extra?.dog === true,
     ...(ohs.length ? { openingHoursSpecification: ohs } : {}),
     ...(sc.sameAs ? { sameAs: sc.sameAs } : {}),

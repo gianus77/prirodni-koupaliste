@@ -265,12 +265,16 @@
   },
   "30238": {
     "displayName": "Hostivařská přehrada",
+    "slug": "hostivarska-prehrada",
+    "oldSlugs": [
+      "koupaliste-ve-volne-prirode-hostivar-plaz-1"
+    ],
     "overeno": true,
-    "overenoDatum": "2026-11-19",
+    "overenoDatum": "2026-11-21",
     "photo": "File:Hostivařská přehrada.jpg",
     "photoAlt": "Hostivařská přehrada s písečnou pláží na protějším břehu, koupaliště Hostivař v Praze",
-    "seoTitle": "Hostivař koupaliště: vstupné, pláže a kvalita vody",
-    "seoDescription": "Koupaliště Hostivař na Hostivařské přehradě: písčitá pláž s pozvolným vstupem, nudistická pláž, vstupné 170 Kč a autobusy k pláži. Psi mají zákaz.",
+    "seoTitle": "Hostivařská přehrada: koupaliště, nudapláž a stav vody",
+    "seoDescription": "Vyrážíte na Hostivařskou přehradu? Vstupné od 70 Kč, otevírací doba, webkamera, nudapláž, parkování zdarma a aktuální stav vody podle hygieniků.",
     "description": "Hostivařská přehrada na jihovýchodě Prahy má dlouhou písčitou pláž s pozvolným vstupem do vody a oddělenou nudistickou pláž. Areál provozuje firma Hostik, k dispozici jsou sprchy, občerstvení, dětské hřiště a půjčovna šlapadel i paddleboardů.",
     "fee": "170 Kč celý den, od 15 hodin 130 Kč, od 18 hodin 70 Kč",
     "feeDetail": "Studenti 140 Kč, děti 100 až 140 cm, senioři a ZTP 110 Kč, rodinné 2+2 400 Kč. Děti do 100 cm zdarma. Vstupné jen v hotovosti, Multisport bez doplatku.",

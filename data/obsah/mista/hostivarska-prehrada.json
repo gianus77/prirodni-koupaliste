@@ -1,0 +1,230 @@
+{
+  "id": 30238,
+  "h1": "Hostivařská přehrada",
+  "eyebrow": "Koupaliště v přírodě · Praha 10, Hostivař",
+  "weatherWhere": "na Hostivaři",
+  "faqName": "Hostivařské přehradě",
+  "lead": "Hostivařská přehrada je největší vodní plocha v Praze a v létě i největší koupaliště ve městě. Na levém břehu je placený areál s dlouhou písčitou pláží, pozvolným vstupem do vody a vlastní nudapláží. Vstup stojí 170 Kč na celý den, platí se jen hotově a parkování u pláže je zdarma.",
+  "updated": "2026-11-21",
+  "keywords": {
+    "primary": "hostivařská přehrada",
+    "secondary": ["koupaliště hostivařská přehrada", "nudapláž Hostivař", "hostivařská přehrada aktuálně", "hostivařská přehrada koupání", "hostivařská přehrada vstup", "hostivařská přehrada akce", "hostivařská přehrada otevírací doba", "hostivařská přehrada kvalita vody", "hostivařská přehrada stav vody", "hostivařská přehrada webkamera", "hostivařská přehrada mapa", "hostivařská přehrada fotky", "hostivařská přehrada recenze"]
+  },
+  "kpis": [
+    { "kind": "quality" },
+    { "kind": "status" },
+    { "icon": "ticket", "value": "70", "pre": "od", "unit": "Kč", "label": "večer od 18 hodin, celý den 170 Kč", "href": "#vstupne" },
+    { "icon": "wave", "value": "43,8", "unit": "ha", "label": "největší vodní plocha v Praze", "href": "#plaze" },
+    { "icon": "parking", "value": "0", "unit": "Kč", "label": "parkování u hlavní pláže", "href": "#doprava" }
+  ],
+  "status": {
+    "pool": [
+      { "from": "2026-05-01", "to": "2026-09-30", "open": "10:00", "close": "20:00" }
+    ],
+    "offTitle": "Koupaliště je mimo sezónu zavřené",
+    "offText": "Areál je otevřený v koupací sezóně, zhruba od května do září. Začátek sezóny 2027 ohlásí provozovatel na svém webu."
+  },
+  "links": [
+    { "icon": "sun", "label": "Webkamera", "sub": "obraz se obnovuje každou minutu", "url": "https://www.hostivarskaprehrada.cz/webcam/" },
+    { "icon": "ticket", "label": "Ceníky", "sub": "vstupné a permanentky", "url": "https://www.hostivarskaprehrada.cz/ceniky/" },
+    { "icon": "map", "label": "Mapa areálu", "sub": "PDF s legendou", "url": "https://www.hostivarskaprehrada.cz/areal/" },
+    { "icon": "calendar", "label": "Rezervace sportovišť", "sub": "paddleboardy, wake, volejbal", "url": "https://www.hostivarskaprehrada.cz/sport/" },
+    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=Hostiva%C5%99sk%C3%A1+p%C5%99ehrada+koupali%C5%A1t%C4%9B" }
+  ],
+  "sections": [
+    {
+      "type": "prices",
+      "id": "vstupne",
+      "nav": "Vstupné",
+      "h2": "Vstupné: kolik stojí koupaliště na Hostivařské přehradě",
+      "html": "<p>Dospělý zaplatí za celý den 170&nbsp;Kč, od 15 hodin 130&nbsp;Kč a večer od 18 hodin jen 70&nbsp;Kč. Děti do 100&nbsp;cm mají vstup zdarma a ve vstupném je i obří trampolína, dvoudráhová skluzavka a dětské hřiště. Pozor, u vstupu se platí <b>jen hotově</b>, karty pokladna nebere. Karta Multisport platí bez doplatku.</p>",
+      "tabs": [
+        {
+          "label": "Jednorázové",
+          "cols": ["Kdo", "Celý den", "Od 15 hodin", "Od 18 hodin"],
+          "rows": [["Dospělí", "170 Kč", "130 Kč", "70 Kč"], ["Studenti", "140 Kč", "100 Kč", "50 Kč"], ["Děti 100 až 140 cm, senioři, ZTP", "110 Kč", "80 Kč", "40 Kč"], ["Děti do 100 cm", "zdarma", "zdarma", "zdarma"]],
+          "note": "Celodenní vstupné platí od 9 hodin. V ceně je obří trampolína, skluzavka i dětské hřiště."
+        },
+        {
+          "label": "Rodinné",
+          "cols": ["Rodina", "Celý den", "Od 15 hodin"],
+          "rows": [["1 dospělý + 2 děti (100 až 140 cm)", "270 Kč", "200 Kč"], ["2 dospělí + 2 děti (100 až 140 cm)", "400 Kč", "300 Kč"]],
+          "note": "Rodinné vstupné II. stojí večer od 18 hodin 150 Kč."
+        },
+        {
+          "label": "Permanentky",
+          "cols": ["Kdo", "5 vstupů", "10 vstupů", "Celá sezóna"],
+          "rows": [["Dospělí", "650 Kč", "1 200 Kč", "2 300 Kč"], ["Studenti", "530 Kč", "1 000 Kč", "1 900 Kč"], ["Děti, senioři, ZTP", "420 Kč", "780 Kč", "1 500 Kč"]],
+          "note": "S desetivstupovou permanentkou vyjde dospělý vstup na 120 Kč. Sezónní permanentka je na jméno."
+        }
+      ],
+      "tip": "Nejlevnější koupání je večer: od 18 hodin zaplatíte 70 Kč a do zavírací doby ve 20 hodin máte přehradu skoro pro sebe. Hotovost si připravte předem, kartou zaplatíte jen v občerstvení.",
+      "source": "Ceník provozovatele, <a href=\"https://www.hostivarskaprehrada.cz/ceniky/\" target=\"_blank\" rel=\"noopener\">hostivarskaprehrada.cz</a>, ověřeno v listopadu 2026."
+    },
+    {
+      "type": "hours",
+      "id": "oteviraci-doba",
+      "nav": "Otevírací doba",
+      "h2": "Otevírací doba Hostivařské přehrady",
+      "html": "<p>Během sezóny je areál otevřený denně od 10 do 20 hodin, dovnitř vás pustí do 19 hodin. Sezóna se řídí počasím a obvykle trvá od května do září. Přehrada se dá obejít a projet na kole i mimo sezónu, placený areál s plážemi je ale zavřený.</p>",
+      "rows": [
+        { "label": "Koupací sezóna", "time": "denně 10 až 20 hodin, vstup do 19 hodin", "icon": "sun" },
+        { "label": "Mimo sezónu", "time": "areál s plážemi zavřený", "icon": "temp" }
+      ],
+      "note": "Přesné datum otevření sezóny provozovatel zveřejňuje na webu a sociálních sítích. Celodenní vstupné platí od 9 hodin, na akce jako Čarodějnice se areál otevírá zvlášť."
+    },
+    {
+      "type": "occupancy",
+      "id": "aktualne",
+      "nav": "Aktuálně",
+      "icon": "sun",
+      "h2": "Hostivařská přehrada aktuálně: webkamera a obsazenost",
+      "html": "<p>Areál je velký, vejde se do něj až 10 tisíc lidí,. Jak plná je pláž, uvidíte na webkameře, obraz se obnovuje každou minutu.</p>",
+      "webcam": "https://www.hostivarskaprehrada.cz/webcam/",
+      "tips": [
+        ["sun", "Dopoledne po otevření", "Na písčité pláži snáz najdete místo u vody."],
+        ["calendar", "Všední dny", "O víkendu přijíždí nejvíc rodin a sportovců."],
+        ["ticket", "Večer od 18 hodin", "Vstup za 70 Kč a klidnější pláž až do zavírací doby."],
+        ["leaf", "Nudapláž", "Je v nejklidnější části areálu, 800 m od hlavní pláže."]
+      ]
+    },
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Stav vody",
+      "h2": "Stav vody na Hostivaři: co ukazují rozbory a sinice",
+      "html": "<p>Hostivař patří mezi pražská koupaliště, kde voda během léta kolísá nejvíc. Hygienici tu odebírají vzorky každých 14 dní. {seasonVerdict} V předchozích letech to ale vypadalo jinak: v srpnu 2024 i v srpnu 2025 hodnotili hygienici vodu při všech třech odběrech stupněm 4, tedy nevhodná ke koupání. Za posledních pět sezón vyhovělo {reliability} % odběrů.</p><p>Provozovatel na svém webu píše, že se voda od roku 2019 zlepšuje. Pro sezónu 2023 to sedělo, další dvě léta ale ukázala, že se sinice na přehradu vracejí, a to hlavně v srpnu. Než vyrazíte, podívejte se na poslední odběr výše. Zelená, zakalená voda s mazlavými vločkami znamená, že do vody nelézt.</p>",
+      "temp": "<p><b>Teplotu vody</b> provozovatel ani hygienici nezveřejňují. Přehrada je velká a hluboká přes 10 m, takže se ohřívá pomaleji než menší rybníky a biotopy. Nejteplejší je voda u pláže na mělčině.</p>"
+    },
+    {
+      "type": "cards",
+      "id": "plaze",
+      "nav": "Pláže",
+      "icon": "wave",
+      "h2": "Hlavní pláž a nudapláž: kde se na Hostivaři koupat",
+      "html": "<p>Koupaliště leží na levém, plochém břehu přehrady. Obě pláže patří do jednoho placeného areálu a vstupenka platí pro obě.</p>",
+      "stats": [["43,8 ha", "vodní plocha"], ["přes 10 m", "největší hloubka"], ["10 000", "kapacita areálu"], ["bahnité", "dno, místy písek"]],
+      "cards": [
+        { "icon": "sun", "title": "Hlavní pláž", "text": "Dlouhá písčitá pláž s pozvolným vstupem do vody, vhodná i pro malé děti, a kolem ní travnaté plochy. Vlevo je dlouhé molo na ležení.", "points": ["převlékárny a sprchy s pitnou vodou po celé pláži", "stánky, restaurace s terasou, pizzerie a beach bar", "držáky na kola a bezpečnostní schránky", "vchod z ulice K Jezeru, parkoviště zdarma"] },
+        { "icon": "leaf", "title": "Nudapláž", "text": "Jedna z nejstarších nudistických pláží v Česku je v nejklidnější části areálu, od hlavní pláže ji odděluje les. Je asi 800 m od hlavní brány a dá se k ní dojít i od Petrovic.", "points": ["v plavkách ani oblečení se tu chodit nesmí", "fotografovat a natáčet je zakázáno", "dvě občerstvení, sprchy, volejbal, ping-pong", "o sobotách hudba a DJ, vlastní parkoviště nemá"] }
+      ]
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi",
+      "h2": "Hostivařská přehrada s dětmi",
+      "html": "<p>Pro rodiny je Hostivař hlavně o písčité pláži s pozvolným vstupem do vody, kde si děti hrají na mělčině jako u moře. Ve vstupném je obří trampolína, nafukovací skluzavka se dvěma drahami a časomírou a dětské hřiště s prolézačkami. Děti do 15 let smí do areálu jen s doprovodem staršího 18 let. Neplavci se mají držet na mělčině, u vody hlídá plavčík.</p>",
+      "points": ["děti do 100 cm zdarma, do 140 cm za 110 Kč", "rodinná vstupenka 2+2 za 400 Kč", "trampolína, skluzavka a hřiště v ceně vstupu", "v létě příměstské tábory pro děti od 6 do 12 let"]
+    },
+    {
+      "type": "facilities",
+      "id": "sport",
+      "nav": "Sport",
+      "icon": "buoy",
+      "h2": "Paddleboardy, šlapadla a wakeboard: sport na přehradě",
+      "html": "<p>Hostivař není jen na ležení. Půjčovna pod volejbalovými kurty má lodičky, šlapadla se skluzavkou, kajaky a paddleboardy pro začátečníky i závodníky, na paddleboardy jsou i kurzy s trenérem. Vytížená sportoviště je potřeba rezervovat přes systém na webu provozovatele.</p>",
+      "items": [
+        ["boat", "Šlapadla a lodičky", "i šlapadla se skluzavkou, kajaky"],
+        ["wave", "Paddleboardy", "půjčovna a kurzy s trenérem"],
+        ["buoy", "Wakeboard a vodní lyže", "vlek na přehradě"],
+        ["sun", "Beach volejbal", "dvě hřiště, rezervace předem"],
+        ["check", "Workout a fit zóna", "venkovní posilovna"],
+        ["list", "Skate rampa", "u-rampa pro skateboard"],
+        ["leaf", "Pétanque a slackline", "frisbee, malý fotbal, streetbal"],
+        ["child", "Příměstské tábory", "vodní sporty a Krav Maga"]
+      ]
+    },
+    {
+      "type": "facilities",
+      "id": "pravidla",
+      "nav": "Pravidla",
+      "icon": "alert",
+      "h2": "Co si vzít s sebou a co v areálu nesmíte",
+      "html": "<p>Tohle návštěvníky překvapí nejčastěji: do areálu se <b>nesmí nosit jídlo a pití koupené jinde</b>, výjimkou je jen dětská výživa a speciální diety. Občerstvení je ale na každém kroku, od pizzy po zmrzlinu. Porušení pravidel může provozovatel pokutovat až 10&nbsp;000&nbsp;Kč.</p>",
+      "items": [
+        ["ticket", "Hotovost na vstup", "kartou platíte jen v občerstvení"],
+        ["check", "Multisport", "vstup bez doplatku"],
+        ["cup", "Vlastní jídlo a pití", "zakázané, kromě dětské výživy", true],
+        ["paw", "Psi a zvířata", "vstup zakázaný", true],
+        ["sun", "Gril a oheň", "vlastní gril ani oheň nesmíte", true],
+        ["alert", "Sklo a ostré předměty", "do areálu nesmí", true],
+        ["bike", "Kolo a brusle", "v areálu se nejezdí, kolo do stojanu", true],
+        ["depth", "Skákání z mola", "zakázané, koupání jen na vyhrazených místech", true]
+      ]
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se k Hostivařské přehradě dostat a kde zaparkovat",
+      "html": "<p>Kolem přehrady je devět zastávek MHD, k hlavní bráně je to z nejbližších zhruba kilometr pěšky. Autem se jede ulicí K Jezeru od sídliště Košík a parkování na veřejném parkovišti u hlavní pláže je zdarma.</p>",
+      "address": "K Jezeru, 100 00 Praha 10, Hostivař",
+      "tabs": [
+        { "mode": "bus", "label": "Selská", "lines": ["177", "181", "506", "609"], "text": "Zastávka Selská na Košíku je nejrychlejší spojení k hlavní bráně. Pěšky je to asi 970 m." },
+        { "mode": "bus", "label": "Jižní Město", "lines": ["136", "165", "170", "213", "505"], "text": "Ze zastávky Jižní Město je to k hlavní bráně asi 970 m, ze zastávky Wagnerova na Hájích (bus 293) asi 900 m." },
+        { "mode": "tram", "label": "Metro a tram", "lines": ["C", "22", "26"], "text": "Ze stanice metra Háje dojdete k bráně asi za 1,6 km. Hezčí je cesta z Hostivaře, kam jezdí tramvaje 22 a 26: lesoparkem podél přehrady." },
+        { "mode": "car", "label": "Autem", "lines": [], "text": "K hlavní pláži jeďte ulicí K Jezeru od sídliště Košík, od Hájů je ulice neprůjezdná. Veřejné parkoviště je zdarma, další místa jsou na Hájích kolem ulice Výstavní. Na nudapláž zaparkujte podél ulic Výstavní a Novopetrovická a dojděte polní cestou." },
+        { "mode": "bike", "label": "Na kole", "lines": [], "text": "Z Měcholup a Petrovic je to na kole asi 10 minut, z Hostivaře lesoparkem. V areálu se na kole jezdit nesmí, u pláže jsou stojany." }
+      ]
+    },
+    {
+      "type": "html",
+      "id": "akce",
+      "nav": "Akce",
+      "icon": "calendar",
+      "h2": "Akce na Hostivařské přehradě",
+      "html": "<p>Největší akcí roku jsou <b>Čarodějnice na pláži</b>: 30. dubna se areál otevírá už v 15 hodin a čeká vás program pro děti, opékání buřtů, velký oheň a fireshow. V roce 2026 stál vstup pro dospělé 180&nbsp;Kč a děti do 140&nbsp;cm měly vstup zdarma. Přes léto se na pláži hraje živá hudba a na nudapláži bývají o sobotách parkety s DJ. Na podzim se tu běží charitativní Run for Movember.</p><p>Aktuální program zveřejňuje provozovatel na webu v sekci Program a na sociálních sítích.</p>"
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Hostivař, nebo Džbán",
+      "icon": "wave",
+      "h2": "Hostivař, nebo Džbán?",
+      "html": "<p>Obě přehrady jsou velké nádrže, kde se koupe v přírodní vodě. Hostivař je placené koupaliště s plážemi, plavčíkem a spoustou zázemí. Džbán na okraji Divoké Šárky je od zavření koupaliště v roce 2022 volný břeh bez provozovatele: zadarmo, ale bez plavčíka a sprch.</p>",
+      "other": "1136722",
+      "rows": [
+        ["Vstup", "170 Kč, večer 70 Kč", "volný břeh zdarma"],
+        ["Plocha", "43,8 ha", "16 ha"],
+        ["Hloubka", "přes 10 m, pozvolný vstup u pláže", "u hráze až 8,5 m"],
+        ["Plavčík a zázemí", "ano, sprchy, občerstvení", "ne"],
+        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
+        ["Nudapláž", "ano, samostatná", "ne"],
+        ["Doprava", "busy na Košík a Jižní Město", "tramvaje 20 a 26"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kolik stojí vstup na Hostivařskou přehradu?", "Dospělý zaplatí 170 Kč na celý den, 130 Kč od 15 hodin a 70 Kč od 18 hodin. Studenti platí 140 Kč, děti 100 až 140 cm, senioři a ZTP 110 Kč a děti do 100 cm mají vstup zdarma."],
+    ["Kde mohu zaparkovat u Hostivařské přehrady?", "Na veřejném parkovišti u hlavní pláže, příjezd ulicí K Jezeru od Košíku. Parkování je zdarma. Další místa najdete na Hájích kolem ulice Výstavní."],
+    ["Jak se dostat k Hostivařské přehradě?", "Autobusem na zastávku Selská (177, 181, 506, 609) nebo Jižní Město (136, 165, 170, 213, 505), odkud je to k bráně asi kilometr pěšky. Z metra Háje asi 1,6 km."],
+    ["Jakou otevírací dobu má Hostivařská přehrada?", "V sezóně denně od 10 do 20 hodin, poslední vstup do areálu je v 19 hodin. Sezóna obvykle trvá od května do září podle počasí."],
+    ["Jaký je aktuálně stav vody na Hostivařské přehradě?", "Při posledním odběru hygieniků byla voda ve stupni {lastQ}. {seasonVerdict} V srpnu 2024 i 2025 ale byla voda při všech odběrech nevhodná ke koupání."],
+    ["Kde je nudapláž na Hostivařské přehradě?", "V nejklidnější části areálu, asi 800 m od hlavní brány, oddělená lesem. Vstupenka platí pro obě pláže a dojít se dá i od Petrovic. Vlastní parkoviště nudapláž nemá."],
+    ["Dá se na Hostivaři platit kartou?", "Vstupné jen hotově, karty u vstupu neberou. Karta Multisport platí bez doplatku a v občerstvení zaplatíte i kartou."],
+    ["Můžu si na Hostivařskou přehradu vzít vlastní jídlo?", "Ne. Jídlo a pití koupené mimo areál se dovnitř nosit nesmí, výjimkou je dětská výživa a speciální diety. Občerstvení je v areálu hodně."],
+    ["Můžu na Hostivařskou přehradu se psem?", "Ne, psi a jiná zvířata mají do areálu zákaz vstupu."],
+    ["Jakou teplotu má voda na Hostivařské přehradě?", "Teplotu vody nikdo nezveřejňuje. Přehrada je hluboká přes 10 m, ohřívá se pomaleji a nejteplejší je voda na mělčině u pláže."],
+    ["Je Hostivařská přehrada vhodná pro děti?", "Ano. Písčitá pláž má pozvolný vstup do vody, v ceně vstupu je trampolína, skluzavka a dětské hřiště a u vody hlídá plavčík. Děti do 15 let smí jen s doprovodem dospělého."],
+    ["Kde si na Hostivaři půjčím paddleboard?", "V půjčovně pod volejbalovými kurty, kde mají i šlapadla, lodičky a kajaky. Vytížené sporty a kurzy je dobré rezervovat přes web provozovatele."]
+  ],
+  "schema": {
+    "address": { "streetAddress": "K Jezeru", "postalCode": "100 00", "addressLocality": "Praha 10, Hostivař", "addressRegion": "Hlavní město Praha" },
+    "telephone": "+420251550075",
+    "email": "info@hostivarskaprehrada.cz",
+    "sameAs": ["https://www.hostivarskaprehrada.cz/"],
+    "priceRange": "40 až 400 Kč",
+    "payment": "Hotovost, Multisport",
+    "operator": "Hostik s.r.o."
+  },
+  "sources": [
+    { "nazev": "Hostivařská přehrada: ceníky", "url": "https://www.hostivarskaprehrada.cz/ceniky/" },
+    { "nazev": "Hostivařská přehrada: areál a provozní řád", "url": "https://www.hostivarskaprehrada.cz/areal/" },
+    { "nazev": "Hostivařská přehrada: kontakty a doprava", "url": "https://www.hostivarskaprehrada.cz/kontakty/" },
+    { "nazev": "Hostivařská přehrada: sport", "url": "https://www.hostivarskaprehrada.cz/sport/" },
+    { "nazev": "Hostivařská přehrada: Koupání zaručeno", "url": "https://www.hostivarskaprehrada.cz/koupani-zaruceno/" },
+    { "nazev": "Hygienická stanice hl. m. Prahy", "url": "https://www.hygpraha.cz/koupaliste-hostivar/" },
+    { "nazev": "Kudy z nudy", "url": "https://www.kudyznudy.cz/aktivity/koupaliste-hostivarska-prehrada" }
+  ]
+}

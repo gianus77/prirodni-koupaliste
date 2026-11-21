@@ -40,7 +40,7 @@
           "text": "Rybník pod Motolskou nemocnicí má písečné dno, u hráze hloubku asi 3 metry a plavčíka. V sezóně 2026 byl vstup zdarma, protože se stavělo nové zázemí."
         },
         {
-          "slug": "koupaliste-ve-volne-prirode-hostivar-plaz-1",
+          "slug": "hostivarska-prehrada",
           "title": "Hostivařská přehrada",
           "fee": "170 Kč",
           "text": "Dlouhá pláž na jihovýchodě Prahy má písčitý pozvolný vstup do vody, sprchy, hřiště a půjčovnu šlapadel i paddleboardů. Nudistická pláž je od hlavní oddělená. Psi mají do areálu zákaz a vstupné se platí jen v hotovosti."
@@ -88,7 +88,7 @@
           "koupaliste-ve-volne-prirode-motol-molo",
           "koupaliste-lhotka",
           [
-            "koupaliste-ve-volne-prirode-hostivar-plaz-1",
+            "hostivarska-prehrada",
             "Hostivař"
           ],
           "koupaliste-seberak-plaz-u-mola",
@@ -121,7 +121,7 @@
             "často levnější nebo zdarma",
             "v horkém létě riziko sinic"
           ],
-          "examples": "<a href=\"/koupaliste/koupaliste-seberak-plaz-u-mola/\">Šeberák</a>, <a href=\"/koupaliste/koupaliste-ve-volne-prirode-hostivar-plaz-1/\">Hostivař</a>, <a href=\"/koupaliste/koupaliste-ve-volne-prirode-motol-molo/\">Motol</a> a <a href=\"/koupaliste/koupaliste-dzban/\">Džbán</a>"
+          "examples": "<a href=\"/koupaliste/koupaliste-seberak-plaz-u-mola/\">Šeberák</a>, <a href=\"/koupaliste/hostivarska-prehrada/\">Hostivař</a>, <a href=\"/koupaliste/koupaliste-ve-volne-prirode-motol-molo/\">Motol</a> a <a href=\"/koupaliste/koupaliste-dzban/\">Džbán</a>"
         }
       ]
     },
@@ -173,7 +173,7 @@
             "buoy"
           ],
           [
-            "koupaliste-ve-volne-prirode-hostivar-plaz-1",
+            "hostivarska-prehrada",
             "pozvolný vstup, hřiště a o víkendu hlídání dětí",
             "sun"
           ]
@@ -186,7 +186,7 @@
       "h2": "Jak se ke koupalištím dostat MHD",
       "items": [
         {
-          "slug": "koupaliste-ve-volne-prirode-hostivar-plaz-1",
+          "slug": "hostivarska-prehrada",
           "title": "Hostivař",
           "mode": "bus",
           "lines": [

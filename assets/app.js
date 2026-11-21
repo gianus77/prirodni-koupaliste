@@ -418,7 +418,7 @@
       sub = `Dnes ${hm(pool.open)} až ${hm(pool.close)} hodin`; chip = title; kpiSub = sub.toLowerCase();
     } else {
       const sa = S.sauna && inP(S.sauna) ? S.sauna : null, d = sa?.days?.[dow];
-      title = 'Koupací jezero je mimo sezónu zavřené';
+      title = S.offTitle || 'Koupaliště je mimo sezónu zavřené';
       short = 'Mimo sezónu';
       if (sa && d) {
         const o = m(d[0]), c = m(d[1]);
