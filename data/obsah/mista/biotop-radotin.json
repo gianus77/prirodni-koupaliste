@@ -95,7 +95,7 @@
       "nav": "Kvalita vody",
       "h2": "Kvalita vody v Biotopu Radotín: co ukazují rozbory hygieniků",
       "html": "<p>Vodu tu hygienici odebírají zhruba každé dva týdny a kdyby byla závadná, provozovatel musí koupání zakázat. Výsledky ale biotop sám nezveřejňuje, proto je přinášíme přímo z databáze ministerstva zdravotnictví. {seasonVerdict} Za posledních pět let vyhovělo {reliability} % odběrů, sledování tu běží od roku {firstYear}.</p>",
-      "temp": "<p><b>Teplota vody</b> se veřejně neuvádí, nikde ji nenajdete ani na webu provozovatele. Orientačně pomůže počasí: biotop je prohřátý po několika teplých dnech za sebou, po studené noci je ráno voda znatelně chladnější. Aktuální předpověď pro Radotín najdete <a href=\"#pocasi\">níže na stránce</a>.</p>"
+      "temp": "<p><b>Teplota vody</b> se veřejně neuvádí, nikde ji nenajdete ani na webu provozovatele. Orientačně pomůže počasí: biotop je prohřátý po několika teplých dnech za sebou, po studené noci je ráno voda znatelně chladnější.</p>"
     },
     {
       "type": "howitworks",
