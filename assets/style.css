@@ -974,3 +974,9 @@ table.cmp-v2 td:first-child a { display: inline-flex; align-items: center; gap: 
   .pl .scale li:not(.on) span { display: none; }
 }
 .pl-main { overflow-x: clip; }
+/* záložky: všechny vždy viditelné, stejná šířka; s ikonou ikona nad textem */
+.pl-tablist { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); overflow: visible; }
+.pl-tablist button { min-width: 0; padding: 10px 6px; text-align: center; line-height: 1.2; }
+.pl-tablist button:has(.ic) { flex-direction: column; gap: 4px; padding: 9px 4px; font-size: .84rem; }
+.pl-tablist button:has(.ic) .ic { width: 20px; height: 20px; }
+@media (max-width: 640px) { .pl-tablist button { padding: 9px 4px; font-size: .8rem; } }
