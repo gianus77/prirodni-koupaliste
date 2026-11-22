@@ -1,0 +1,191 @@
+{
+  "id": 1169462,
+  "h1": "Jezero Lipence",
+  "eyebrow": "Přírodní koupaliště v pískovně · Praha 16, Lipence",
+  "weatherWhere": "v Lipencích",
+  "faqName": "jezeře Lipence",
+  "nearbyH2": "Další koupání v okolí Lipenců",
+  "lead": "Jezero Lipence je přírodní koupaliště v zatopené pískovně na jihozápadním okraji Prahy, kousek od soutoku Vltavy s Berounkou. Na jezeře o rozloze 4,9 ha je písčitá pláž, půjčovna paddleboardů a glamping. Vstup stojí 150 Kč, místní mají polovic a sezóna 2026 skončila v srpnu.",
+  "updated": "2026-11-22",
+  "keywords": {
+    "primary": "jezero Lipence",
+    "secondary": ["Lipence koupání", "koupaliště Lipence", "koupání Lipence", "pískovna Lipence", "jezero Lipence vstupné", "jezero Lipence recenze", "jezero Lipence parkování", "jezero Lipence kvalita vody", "jezero Lipence teplota vody", "glamping jezero Lipence", "jezero Lipence ceny"]
+  },
+  "kpis": [
+    { "kind": "lastq" },
+    { "icon": "ticket", "value": "150", "unit": "Kč", "label": "základní vstupné, od 15 hodin 90 Kč", "href": "#vstupne" },
+    { "icon": "check", "value": "50", "unit": "%", "label": "sleva pro místní z okolních obcí", "href": "#vstupne" },
+    { "icon": "wave", "value": "4,9", "unit": "ha", "label": "plocha jezera v bývalé pískovně", "href": "#areal" },
+    { "icon": "flask", "value": "6", "unit": "×", "label": "rozbory vody v sezóně 2026", "href": "#kvalita-vody" }
+  ],
+  "status": {
+    "pool": [],
+    "offTitle": "Sezóna 2026 skončila",
+    "offText": "Provozovatel ukončil koupací sezónu v srpnu 2026. Začátek sezóny 2027 zatím neohlásil."
+  },
+  "links": [
+    { "icon": "flask", "label": "Kvalita vody", "sub": "aktuální stav od provozovatele", "url": "https://www.jezero.ooo/voda/" },
+    { "icon": "ticket", "label": "Koupaliště", "sub": "vstupné a pravidla", "url": "https://www.jezero.ooo/koupaliste/" },
+    { "icon": "tent", "label": "Glamping", "sub": "ubytování u jezera", "url": "https://www.jezero.ooo/glamping/" },
+    { "icon": "list", "label": "Rozbory hygieniků", "sub": "Hygienická stanice hl. m. Prahy", "url": "https://www.hygpraha.cz/koupaliste-jezero-lipence/" },
+    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=Jezero+Lipence" }
+  ],
+  "sections": [
+    {
+      "type": "prices",
+      "id": "vstupne",
+      "nav": "Vstupné",
+      "h2": "Vstupné na jezero Lipence: kolik zaplatíte",
+      "html": "<p>Základní vstupné stojí 150&nbsp;Kč, od 15 hodin 90&nbsp;Kč. Děti do 6 let mají vstup zdarma a rodina se dvěma dětmi zaplatí 380&nbsp;Kč. Kdo bydlí v Lipencích, Černošicích, Radotíně nebo na Zbraslavi, má slevu 50&nbsp;%. Platit můžete hotově i kartou.</p>",
+      "tabs": [
+        {
+          "label": "Vstupné",
+          "cols": ["Kdo", "Cena"],
+          "rows": [["Dospělý", "150 Kč"], ["Vstup od 15 hodin", "90 Kč"], ["Senioři a ZTP", "100 Kč"], ["Děti do 6 let", "zdarma"], ["Rodina (2 dospělí a 2 děti od 6 do 15 let)", "380 Kč"]],
+          "note": "Ceny platily v sezóně 2026. Na sezónu 2027 je ověřte u provozovatele."
+        },
+        {
+          "label": "Sleva pro místní",
+          "cols": ["Kdo", "Sleva"],
+          "rows": [["Obyvatelé Lipenců", "50 %"], ["Obyvatelé Černošic", "50 %"], ["Obyvatelé Radotína", "50 %"], ["Obyvatelé Zbraslavi", "50 %"]],
+          "note": "Takzvané lokálové vstupné."
+        }
+      ],
+      "tip": "Odpolední vstup od 15 hodin za 90 Kč se vyplatí hlavně v létě, kdy je otevřeno až do 21 hodin. Zbývá tak ještě šest hodin u vody.",
+      "source": "Ceník provozovatele pro sezónu 2026, <a href=\"https://www.jezero.ooo/koupaliste/\" target=\"_blank\" rel=\"noopener\">jezero.ooo</a>."
+    },
+    {
+      "type": "hours",
+      "id": "oteviraci-doba",
+      "nav": "Otevírací doba",
+      "h2": "Otevírací doba a sezóna",
+      "html": "<p>Během sezóny je koupaliště otevřené každý den od 9 do 21 hodin. Sezóna 2026 skončila v srpnu, provozovatel to oznámil 21. 8. a těší se na sezónu 2027. Areál ale nežije jen létem: firemní akce, soukromé pronájmy a glamping běží celý rok a v zimě se tu otužuje.</p>",
+      "rows": [
+        { "label": "Koupací sezóna", "time": "denně 9 až 21 hodin", "icon": "sun" },
+        { "label": "Mimo sezónu", "time": "koupaliště zavřené, glamping a akce celoročně", "icon": "tent" }
+      ],
+      "note": "Datum otevření sezóny 2027 zatím provozovatel neoznámil. Doplníme ho, jakmile bude známé."
+    },
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Kvalita vody v jezeře Lipence: rozbory, sinice a cerkárie",
+      "html": "<p>Jezero Lipence sledují hygienici teprve od roku 2026. {seasonVerdict} Na začátku léta měla voda nejlepší stupeň 1, od konce července stupeň 2 kvůli snížené průhlednosti. Sinice se podle provozovatele v jezeře neobjevily.</p><p>Provozovatel o vodě píše otevřeně na vlastní stránce a výsledky odběrů průběžně zveřejňuje.</p>",
+      "temp": "<p><b>Teplotu vody</b> provozovatel neuvádí. Platí ale, že mělčina u břehu se v horkém létě přehřívá, zatímco hlubší voda o pár metrů dál zůstává chladná. Na plavání je proto příjemnější dál od břehu.</p>"
+    },
+    {
+      "type": "cards",
+      "id": "cerkarie",
+      "nav": "Cerkárie",
+      "icon": "alert",
+      "h2": "Cerkárie: co dělat, když vylezete z vody",
+      "html": "<p>V létě 2026 se v jezeře poprvé objevily cerkárie. Jsou to larvy motolice, které kolují mezi kachnami a vodními plži v mělčině. Člověk do jejich cyklu nepatří a larva v kůži uhyne, tělo na ni ale může reagovat svěděním a červenými pupínky. Není to nemoc a mezi lidmi se nepřenáší. Za letošní výskyt podle provozovatele může dlouhé sucho a vedro, které přehřálo mělčiny.</p>",
+      "cards": [
+        { "icon": "depth", "title": "Kde je riziko", "text": "Cerkárie se drží v teplé vodě u břehu, v rákosí a vegetaci.", "points": ["mělčina do 1 m je nejrizikovější", "dlouhé brouzdání a postávání ve vodě", "o pár metrů dál v hlubší vodě je situace výrazně lepší"] },
+        { "icon": "check", "title": "Po vylezení z vody", "text": "Larva proniká kůží, když na ní voda osychá. Rozhoduje první minuta.", "points": ["hned se energicky osušte ručníkem, drhněte", "potom se osprchujte, sprcha ručník nenahradí", "nekrmte kachny, stahují je ke břehu"] },
+        { "icon": "alert", "title": "Když se objeví vyrážka", "text": "Pupínky naskočí během pár hodin, vrchol mají druhý až třetí den a do týdne zmizí.", "points": ["chlaďte studeným obkladem nebo sprchou", "pomůže antihistaminikum nebo mast na svědění", "k lékaři, pokud se vyrážka šíří, hnisá nebo přijde horečka"] }
+      ]
+    },
+    {
+      "type": "facilities",
+      "id": "areal",
+      "nav": "Areál",
+      "icon": "list",
+      "h2": "Koupání v Lipencích: pláž, paddleboardy a co v areálu najdete",
+      "html": "<p>Jezero vzniklo po těžbě štěrkopísku. Z pískovny zbylo pět jezírek, čtyři ale patří golfovému hřišti a ke koupání slouží to největší. Areál je oplocený a placený, takže to není volné koupání v pískovně, ale koupaliště s pláží a zázemím. Návštěvníci chválí hlavně jemný písek a klidnou atmosféru bez diskotéky u vody.</p>",
+      "items": [
+        ["sun", "Písčitá pláž", "jemný písek a lehátka"],
+        ["wave", "Paddleboardy", "půjčovna přímo u jezera"],
+        ["cup", "Občerstvení", "káva, zmrzlina a foodtruck"],
+        ["child", "Dětské hřiště", "s klouzačkou"],
+        ["check", "Beach volejbal", "hřiště na písku"],
+        ["leaf", "Ohniště", "velké ohniště v areálu"],
+        ["ticket", "Platba kartou", "i hotově"],
+        ["paw", "Psi nesmí", "vstup se zvířaty není povolený", true]
+      ]
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi a psem",
+      "h2": "Jezero Lipence s dětmi a se psem",
+      "html": "<p>S dětmi se na Lipence jezdí hlavně kvůli písčité pláži, která připomíná moře, a malému hřišti s klouzačkou. Děti do 15 let smí do areálu jen s dospělým doprovodem. Kvůli cerkáriím je dobré hlídat, aby děti nestály dlouho v mělčině, a po koupání je hned pořádně osušit ručníkem. Psi mají do areálu zákaz vstupu.</p>",
+      "points": ["děti do 6 let zdarma", "rodinné vstupné 2+2 za 380 Kč", "písčitá pláž a dětské hřiště", "po koupání hned osušit ručníkem"]
+    },
+    {
+      "type": "cards",
+      "id": "glamping",
+      "nav": "Glamping",
+      "icon": "tent",
+      "h2": "Glamping a ubytování u jezera",
+      "html": "<p>Kromě koupaliště provozuje areál celoroční glamping s výhledem na jezero. K ubytování patří snídaně, pop-up venkovní kuchyně a krytý taneční parket. Areál se pronajímá i na firemní akce, svatby a oslavy.</p>",
+      "cards": [
+        { "icon": "tent", "title": "Kde se dá spát", "text": "Glampingové posedy, malé domečky (tiny house) a stany v soukromé části areálu.", "points": ["celoroční provoz", "snídaňový koš na objednání", "rezervace přes web provozovatele"] },
+        { "icon": "calendar", "title": "Akce", "text": "Přes léto koncerty a akce pro děti, v září závod HYDROMAN Aquatlon (běh a plavání).", "points": ["firemní teambuildingy a offsite", "svatby a soukromé oslavy", "v zimě otužování"] }
+      ]
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se k jezeru Lipence dostat a kde zaparkovat",
+      "html": "<p>Jezero leží v Lipencích u golfového hřiště mezi Radotínem a Zbraslaví. MHD se dojede autobusem, na kole po cyklotrase 8100 a autem až k areálu.</p>",
+      "address": "Jezero Lipence, Praha 16, Lipence (GPS 49.967916, 14.354036)",
+      "tabs": [
+        { "mode": "bus", "label": "Autobusem", "lines": [], "text": "Ze Smíchovského nádraží autobusem na zastávku Lipenská škola. Odtud je to k jezeru asi kilometr pěšky. Spojení najdete v aplikaci PID Lítačka nebo na IDOS." },
+        { "mode": "bike", "label": "Na kole", "lines": ["8100"], "text": "Kolem jezera vede cyklotrasa 8100 z Černošic na Zbraslav. Z Prahy se sem dá dojet po cyklostezce podél Vltavy přes Braník, Modřany a Zbraslav." },
+        { "mode": "car", "label": "Autem", "lines": [], "text": "Navigujte na GPS 49.967916, 14.354036. Podle návštěvníků se dá zaparkovat přímo u areálu, provozovatel ale parkování na webu blíž nepopisuje." }
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Lipence, nebo Radotín",
+      "icon": "wave",
+      "h2": "Jezero Lipence, nebo Biotop Radotín?",
+      "html": "<p>Obě koupaliště jsou od sebe jen něco přes kilometr. Lipence nabízejí větší jezero v pískovně s písčitou pláží a glampingem, Radotín biotop s vodou čištěnou rostlinami, mělčinou pro malé děti a vlakem z centra.</p>",
+      "other": "312893",
+      "rows": [
+        ["Celodenní vstupné", "150 Kč", "200 Kč"],
+        ["Kratší vstup", "od 15 hodin 90 Kč", "hodina 60 Kč"],
+        ["Voda", "přírodní jezero v pískovně", "biotop čištěný rostlinami"],
+        ["Plocha", "4,9 ha", "zhruba 62 × 75 m"],
+        ["Pláž", "písčitá", "travnatá"],
+        ["Měření vody", "od roku 2026", "{otherReliability} % čistá za 5 let"],
+        ["Doprava", "bus na Lipenskou školu", "vlak S7, bus 244"],
+        ["Mimo sezónu", "glamping a otužování", "sauna a vířivka"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kolik stojí vstupné na jezero Lipence?", "Základní vstupné je 150 Kč, od 15 hodin 90 Kč. Senioři a ZTP platí 100 Kč, děti do 6 let mají vstup zdarma a rodina 2+2 zaplatí 380 Kč. Místní z Lipenců, Černošic, Radotína a Zbraslavi mají slevu 50 %."],
+    ["Je jezero Lipence volně přístupné?", "Ne. Koupaliště je oplocený areál se vstupným, nejde o volné koupání v pískovně."],
+    ["Jaká je kvalita vody v jezeře Lipence?", "Při posledním odběru hygieniků byla voda ve stupni {lastQ}. {seasonVerdict} Sinice se v jezeře neobjevily, v létě 2026 se ale u břehu poprvé vyskytly cerkárie."],
+    ["Co jsou cerkárie a jak se jim vyhnout?", "Larvy motolice z kachen a vodních plžů, které v kůži způsobí svědivé pupínky. Nejvíc jich je v teplé mělčině. Pomáhá plavat dál od břehu a po koupání se hned energicky osušit ručníkem."],
+    ["Kdy má jezero Lipence otevřeno?", "V sezóně denně od 9 do 21 hodin. Sezóna 2026 skončila v srpnu, začátek sezóny 2027 provozovatel zatím neoznámil."],
+    ["Jakou teplotu má voda v jezeře Lipence?", "Teplotu vody provozovatel nezveřejňuje. V létě se mělčina u břehu přehřívá, hlubší voda dál od břehu zůstává chladnější."],
+    ["Můžu na jezero Lipence se psem?", "Ne, zvířata mají do areálu koupaliště zákaz vstupu."],
+    ["Je jezero Lipence vhodné pro malé děti?", "Ano, je tu písčitá pláž a dětské hřiště s klouzačkou a děti do 6 let mají vstup zdarma. Děti do 15 let smí jen s dospělým a kvůli cerkáriím je lepší, když dlouho nestojí v mělčině."],
+    ["Jak se k jezeru Lipence dostanu MHD?", "Autobusem ze Smíchovského nádraží na zastávku Lipenská škola a odtud asi kilometr pěšky. Na kole po cyklotrase 8100 z Černošic na Zbraslav."],
+    ["Dá se u jezera Lipence parkovat?", "Podle návštěvníků ano, přímo u areálu. Provozovatel parkování na webu blíž nepopisuje, navigujte na GPS 49.967916, 14.354036."],
+    ["Dá se u jezera Lipence přespat?", "Ano. Areál nabízí celoroční glamping v posedech, tiny housech a stanech s výhledem na jezero."],
+    ["Patří Lipence k Praze?", "Ano. Lipence jsou městská část Prahy na jejím jihozápadním okraji, nejde o Prahu-Západ. Hygienici jezero vedou pod okresem Praha 5."]
+  ],
+  "schema": {
+    "address": { "addressLocality": "Praha 16, Lipence", "addressRegion": "Hlavní město Praha" },
+    "email": "info@jezero.ooo",
+    "sameAs": ["https://www.jezero.ooo/"],
+    "priceRange": "0 až 380 Kč",
+    "payment": "Hotovost, platební karta",
+    "operator": "Jezero.ooo s.r.o."
+  },
+  "sources": [
+    { "nazev": "Jezero.ooo: koupaliště", "url": "https://www.jezero.ooo/koupaliste/" },
+    { "nazev": "Jezero.ooo: kvalita vody", "url": "https://www.jezero.ooo/voda/" },
+    { "nazev": "Jezero.ooo: kontakty", "url": "https://www.jezero.ooo/kontakty/" },
+    { "nazev": "Hygienická stanice hl. m. Prahy", "url": "https://www.hygpraha.cz/koupaliste-jezero-lipence/" },
+    { "nazev": "Kudy z nudy", "url": "https://www.kudyznudy.cz/aktivity/jezero-lipence-alias-radotinska-laguna" },
+    { "nazev": "Ověřeno rodiči", "url": "https://overenorodici.cz/detail-mista/p2044-jezero-lipence-koupani-a-glamping-skoro-v-praze" }
+  ]
+}
