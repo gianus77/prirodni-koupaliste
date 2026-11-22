@@ -130,7 +130,7 @@
       "id": "doprava",
       "nav": "Doprava",
       "h2": "Jak se k jezeru Lipence dostat a kde zaparkovat",
-      "html": "<p>Jezero leží v Lipencích u golfového hřiště mezi Radotínem a Zbraslaví. MHD se dojede autobusem, na kole po cyklotrase 8100 a autem až k areálu.</p>",
+      "html": "<p>Jezero leží v Lipencích u golfového hřiště mezi Radotínem a Zbraslaví. Dostanete se sem MHD, na kole po cyklotrase 8100 nebo autem přímo k areálu.</p>",
       "address": "Jezero Lipence, Praha 16, Lipence (GPS 49.967916, 14.354036)",
       "tabs": [
         { "mode": "bus", "label": "Autobusem", "lines": [], "text": "Ze Smíchovského nádraží autobusem na zastávku Lipenská škola. Odtud je to k jezeru asi kilometr pěšky. Spojení najdete v aplikaci PID Lítačka nebo na IDOS." },
