@@ -5,7 +5,7 @@
   "weatherWhere": "v Braníku",
   "faqName": "Branické pláži",
   "nearbyH2": "Další koupání v okolí Braníku",
-  "lead": "Branická pláž je velká travnatá louka na pravém břehu Vltavy v Braníku, kousek od Mostu inteligence. Do řeky se tu leze po kamenných a betonových schodech, vstup je zdarma a stín dává dlouhá alej. Plavčík, převlékárny ani záchody tu nejsou a hygienici tu vodu sledují teprve od roku 2026.",
+  "lead": "Branická pláž je velká travnatá louka na pravém břehu Vltavy v Braníku, kousek od Mostu Inteligence. Do řeky se dostanete po kamenných a betonových schodech. Vstup je zdarma a stín poskytuje dlouhá alej. Plavčík, převlékárny ani záchody tu nejsou a hygienici sledují kvalitu vody teprve od roku 2026.",
   "updated": "2026-11-22",
   "keywords": {
     "primary": "branická pláž",
@@ -42,6 +42,7 @@
     {
       "type": "facilities",
       "id": "bezpecnost",
+      "amenity": false,
       "nav": "Zdarma a bezpečnost",
       "icon": "alert",
       "h2": "Je koupání na Branické pláži zdarma a bezpečné?",

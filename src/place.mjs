@@ -235,7 +235,7 @@ export function renderPlace(s, P, h) {
     ...(ohs.length ? { openingHoursSpecification: ohs } : {}),
     ...(sc.sameAs ? { sameAs: sc.sameAs } : {}),
     ...(s.photo ? { image: s.photo.src } : {}),
-    amenityFeature: (P.sections.find((x) => x.type === 'facilities')?.items || []).map(([ic, t, , no]) => ({ '@type': 'LocationFeatureSpecification', name: t, value: !(no || ic === 'paw') })),
+    amenityFeature: (P.sections.find((x) => x.type === 'facilities' && x.amenity !== false)?.items || []).map(([ic, t, , no]) => ({ '@type': 'LocationFeatureSpecification', name: t, value: !(no || ic === 'paw') })),
     ...(sc.operator ? { parentOrganization: { '@type': 'Organization', name: sc.operator } } : {}),
     ...(sauna ? { containsPlace: { '@type': 'SportsActivityLocation', name: sauna.name || 'Sauna', openingHoursSpecification: Object.entries(sauna.days).map(([d, [o, c]]) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: DAYS[+d], opens: o, closes: c, validFrom: sauna.from, validThrough: sauna.to })) } } : {}),
     additionalProperty: [
