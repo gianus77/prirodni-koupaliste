@@ -84,7 +84,7 @@
       "cards": [
         { "icon": "depth", "title": "Kde je riziko", "text": "Cerkárie se drží v teplé vodě u břehu, v rákosí a vegetaci.", "points": ["mělčina do 1 m je nejrizikovější", "dlouhé brouzdání a postávání ve vodě", "o pár metrů dál v hlubší vodě je situace výrazně lepší"] },
         { "icon": "check", "title": "Po vylezení z vody", "text": "Larva proniká kůží, když na ní voda osychá. Rozhoduje první minuta.", "points": ["hned se osušte ručníkem", "potom se osprchujte", "nekrmte kachny"] },
-        { "icon": "alert", "title": "Když se objeví vyrážka", "text": "Pupínky naskočí během pár hodin, vrchol mají druhý až třetí den a do týdne zmizí.", "points": ["chlaďte studeným obkladem nebo sprchou", "pomůže antihistaminikum nebo mast na svědění", "k lékaři, pokud se vyrážka šíří, hnisá nebo přijde horečka"] }
+        { "icon": "alert", "title": "Když se objeví vyrážka", "text": "Pupínky naskočí během pár hodin, vrchol mají druhý až třetí den a do týdne zmizí.", "points": ["chlaďte studeným obkladem nebo sprchou", "pomůže antihistaminikum nebo mast na svědění", "navštivte lékaře, pokud se vyrážka šíří, hnisá nebo nastane horečka"] }
       ]
     },
     {
