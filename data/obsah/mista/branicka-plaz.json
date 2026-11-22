@@ -82,8 +82,8 @@
       "id": "deti",
       "nav": "S dětmi a psem",
       "h2": "Branická pláž s dětmi a se psem",
-      "html": "<p>S dětmi je Branická pláž hlavně na piknik, běhání po trávě a brouzdání u schodů. Na plavání v řece jsou ale potřeba dospělí, kteří stojí vedle: není tu mělčina ani plavčík a proud a lodě jsou kousek od břehu. Psi jsou na louce běžní, protože jde o veřejný prostor. Do vody je pouštějte mimo místa, kde se koupou lidé.</p>",
-      "points": ["piknik a stín v aleji", "do vody jen s dospělým vedle sebe", "bez dětského hřiště a záchodů", "pro malé děti je kousek Koupaliště Lhotka s brouzdalištěm"]
+      "html": "<p>S dětmi je Branická pláž hlavně o pikniku, řádění po trávě a brouzdání u schodů. Na plavání v řece je zapotřebí dozor dospělého. Není tu totiž mělčina ani plavčík, a proud a lodě jsou kousek od břehu. Psi jsou na louce běžní, protože se jedná o veřejný prostor. Psi do vody proto pouštějte v místech, kde se nekoupou lidé.</p>",
+      "points": ["piknik a stín v aleji", "děti smí do vody pouze s dospělým", "pro malé děti je kousek <a href=\"/koupaliste/koupaliste-lhotka/\">Koupaliště Lhotka</a> s brouzdalištěm"]
     },
     {
       "type": "transport",

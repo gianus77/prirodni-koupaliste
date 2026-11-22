@@ -88,7 +88,7 @@ const S = {
   },
 
   kids(sec) {
-    return `<div class="pl-kids${sec.depth ? '' : ' pl-kids-1'}"><div>${typo(sec.html)}<ul class="pl-checks">${sec.points.map((p) => `<li>${icon('check')}${typo(esc(p))}</li>`).join('')}</ul></div>
+    return `<div class="pl-kids${sec.depth ? '' : ' pl-kids-1'}"><div>${typo(sec.html)}<ul class="pl-checks">${sec.points.map((p) => `<li>${icon('check')}${typo(p)}</li>`).join('')}</ul></div>
       ${sec.depth ? `<figure class="pl-depth" data-reveal aria-label="Hloubka vody v jednotlivých částech jezera">${sec.depth.map(([d, who, pct]) => `<div style="--h:${pct}"><i></i><b>${esc(d)}</b><small>${esc(who)}</small></div>`).join('')}</figure>` : ''}</div>`;
   },
 
