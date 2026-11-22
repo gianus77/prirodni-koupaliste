@@ -105,7 +105,11 @@ ${noindex ? '<meta name="robots" content="noindex, follow">\n' : ''}<meta name="
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0f4f4c">
-<link rel="icon" href="data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#0f4f4c"/><path d="M6 19c3 2.5 6 2.5 10 0s7-2.5 10 0" stroke="#7fe0d2" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="16" cy="11" r="4" fill="#ffc861"/></svg>')}">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/favicon/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 ${FONT_PRELOAD}
 ${map ? LEAFLET : ''}
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('rv');setTimeout(function(){if(!window.__rv)document.documentElement.classList.remove('rv')},3000)}</script>
@@ -766,5 +770,11 @@ fs.writeFileSync(path.join(DIST, '_headers'), ['/assets/fonts/*', '/assets/vendo
   .map((p) => `${p}\n  Cache-Control: public, max-age=31536000, immutable`).join('\n') + '\n');
 // 301 ze starých adres míst (doplňky: oldSlugs)
 fs.writeFileSync(path.join(DIST, '_redirects'), sites.flatMap((s) => (s.extra?.oldSlugs || []).flatMap((o) => [`/koupaliste/${o}/ /koupaliste/${s.slug}/ 301`, `/koupaliste/${o} /koupaliste/${s.slug}/ 301`])).join('\n') + '\n');
+// favicony: /favicon.ico v kořeni (prohlížeče i Google se ptají právě tam) a manifest pro Android
+fs.copyFileSync(path.join(ROOT, 'assets/favicon/favicon.ico'), path.join(DIST, 'favicon.ico'));
+fs.writeFileSync(path.join(DIST, 'site.webmanifest'), JSON.stringify({
+  name: SITE.name, short_name: SITE.short, start_url: '/', display: 'standalone', background_color: '#fbf8f2', theme_color: '#0f4f4c',
+  icons: [192, 512].map((s) => ({ src: `/assets/favicon/favicon-${s}.png`, sizes: `${s}x${s}`, type: 'image/png' })),
+}) + '\n');
 fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nDisallow: /oblibene/\nSitemap: ${SITE.domain}/sitemap.xml\n`);
 console.log(`Hotovo: ${sitemap.length} stránek, ${sites.length} míst (sezóna ${season}) v /dist`);
