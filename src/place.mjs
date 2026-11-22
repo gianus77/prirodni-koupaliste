@@ -117,7 +117,7 @@ const S = {
 
   cards(sec) {
     return `${typo(sec.html)}${sec.stats ? `<ul class="pl-stats">${sec.stats.map(([v, l], i) => `<li data-reveal style="--d:${i * 60}ms"><b>${esc(v)}</b><span>${esc(l)}</span></li>`).join('')}</ul>` : ''}
-      <div class="pl-cards">${sec.cards.map((c, i) => `<article class="pl-card" data-reveal data-from="${i % 2 ? 'right' : 'left'}"><h3><span>${icon(c.icon)}</span>${esc(c.title)}</h3><p>${typo(esc(c.text))}</p>${c.points ? `<ul class="pl-checks">${c.points.map((x) => `<li>${icon('check')}${typo(esc(x))}</li>`).join('')}</ul>` : ''}</article>`).join('')}</div>`;
+      <div class="pl-cards">${sec.cards.map((c, i) => `<article class="pl-card${c.negative ? ' pl-card-no' : ''}" data-reveal data-from="${i % 2 ? 'right' : 'left'}"><h3><span>${icon(c.icon)}</span>${esc(c.title)}</h3><p>${typo(esc(c.text))}</p>${c.points ? `<ul class="pl-checks">${c.points.map((x) => `<li>${icon(c.negative ? 'cross' : 'check')}${typo(esc(x))}</li>`).join('')}</ul>` : ''}</article>`).join('')}</div>`;
   },
 
   html(sec) { return typo(sec.html); },

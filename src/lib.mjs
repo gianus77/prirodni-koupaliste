@@ -63,6 +63,7 @@ const ICONS = {
   temp: '<path d="M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0Z"/><path d="M12 11v5"/>',
   leaf: '<path d="M5 20c0-9 6-15 15-15 0 9-6 15-15 15Z"/><path d="M5 20c3-4.5 6.5-7.5 10.5-10"/>',
   check: '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
+  cross: '<path d="m7 7 10 10M17 7 7 17"/>',
   tram: '<rect x="6" y="4" width="12" height="13" rx="3"/><path d="M6 11h12M9.5 21l1-4M14.5 21l-1-4M10 4l2-2 2 2"/><circle cx="9.5" cy="14" r=".6"/><circle cx="14.5" cy="14" r=".6"/>',
   bike: '<circle cx="6" cy="16" r="3.5"/><circle cx="18" cy="16" r="3.5"/><path d="m6 16 4-7h5l3 7M9 9h3M12 16l3-7"/>',
   dropCheck: '<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11Z"/><path d="m9.3 14.2 1.9 1.9 3.6-3.9"/>',
