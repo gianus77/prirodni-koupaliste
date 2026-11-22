@@ -706,7 +706,7 @@
     ],
     "nameLoc": "na Branické pláži",
     "photo": "File:Most Inteligence 2022 05.jpg",
-    "photoAlt": "Vltava u Braníku z Mostu inteligence v létě, zelené břehy a zalesněné stráně nad řekou"
+    "photoAlt": "Vltava u Braníku z Mostu Inteligence v létě, zelené břehy a zalesněné stráně nad řekou"
   },
   "_navod": "Redakční doplňky k oficiálním datům. Klíč = oficiální ID odběrového bodu MZ ČR. Pole: name (přepíše název), type (rybnik|lom|prehrada|biotop|piskovna|jezero|reka|koupaliste), description, fee (text, null = zdarma), dog (true/false), amenities [wc, sprchy, obcerstveni, parkovani, pujcovna, plavcik, detske, nudi, bezbarier, kemp, molo], bottom, entry, depth, season, mhd, parking, overeno (true až po ověření)."
 }

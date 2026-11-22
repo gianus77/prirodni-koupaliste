@@ -75,7 +75,7 @@
       "nav": "Nudapláž",
       "icon": "leaf",
       "h2": "Nudapláž Braník",
-      "html": "<p>Jižní část louky, blíž k železničnímu Mostu inteligence, si oblíbili naturisté. Není to oficiálně vymezená nudistická pláž, jen kus břehu, kde se opalování bez plavek léta toleruje. Přijde se k ní stejně jako na Branickou pláž, stačí jít po proudu směrem k mostu. Pokud hledáte oficiální nudapláž se zázemím, nejbližší je na <a href=\"/koupaliste/hostivarska-prehrada/\">Hostivařské přehradě</a>.</p>"
+      "html": "<p>Jižní část louky, blíž k železničnímu Mostu Inteligence, si oblíbili naturisté. Není to oficiálně vymezená nudistická pláž, jen kus břehu, kde se opalování bez plavek léta toleruje. Přijde se k ní stejně jako na Branickou pláž, stačí jít po proudu směrem k mostu. Pokud hledáte oficiální nudapláž se zázemím, nejbližší je na <a href=\"/koupaliste/hostivarska-prehrada/\">Hostivařské přehradě</a>.</p>"
     },
     {
       "type": "kids",
@@ -93,7 +93,7 @@
       "html": "<p>Nejjednodušší je přijet vlakem nebo tramvají na Nádraží Braník a projít podchodem k řece. Pláž leží přímo na cyklostezce podél Vltavy, takže na kole je to z centra pohodlná jízda.</p>",
       "address": "Branická louka, Praha 4, Braník",
       "tabs": [
-        { "mode": "train", "label": "Vlakem", "lines": [], "text": "Vlakem do stanice Praha-Braník. Od nádraží projdete podchodem pod silnicí a k řece dojdete ulicí U Kempinku nebo podél Mostu inteligence." },
+        { "mode": "train", "label": "Vlakem", "lines": [], "text": "Vlakem do stanice Praha-Braník. Od nádraží projdete podchodem pod silnicí a k řece dojdete ulicí U Kempinku nebo podél Mostu Inteligence." },
         { "mode": "tram", "label": "Tram a bus", "lines": [], "text": "Tramvají nebo autobusem na zastávku Nádraží Braník. Odtud podchodem pod silnicí a pár minut k louce. Spojení najdete v aplikaci PID Lítačka nebo na IDOS." },
         { "mode": "bike", "label": "Na kole", "lines": ["A2", "EV7"], "text": "Kolem pláže vede cyklostezka A2 podél Vltavy a také mezinárodní trasy Eurovelo 4 a Eurovelo 7. Z centra jedete po rovině podél řeky, cesta je oblíbená i na in-line brusle." },
         { "mode": "car", "label": "Autem", "lines": [], "text": "Parkovat se dá u zastávky Nádraží Braník, odkud je to k louce pěšky. Přímo k řece se autem nedostanete a v létě se místa rychle plní." }
@@ -116,12 +116,12 @@
   "faq": [
     ["Je koupání na Branické pláži zdarma?", "Ano. Branická pláž je veřejný břeh Vltavy bez provozovatele, vstup je zdarma a přístupný kdykoli."],
     ["Je voda na Branické pláži teď vhodná ke koupání?", "Při posledním odběru hygieniků byla voda ve stupni {lastQ}. {seasonVerdict} Po bouřkách a vydatném dešti se ale voda v řece rychle zhoršuje."],
-    ["Kde je Branická pláž a jak se tam dostanu?", "Na pravém břehu Vltavy v Praze 4 v Braníku, severně od Mostu inteligence. Vlakem nebo tramvají na Nádraží Braník a podchodem k řece, na kole po cyklostezce A2."],
+    ["Kde je Branická pláž a jak se tam dostanu?", "Na pravém břehu Vltavy v Praze 4 v Braníku, severně od Mostu Inteligence. Vlakem nebo tramvají na Nádraží Braník a podchodem k řece, na kole po cyklostezce A2."],
     ["Jsou na Branické pláži záchody a sprchy?", "Ne. Na louce nejsou záchody, převlékárny ani sprchy. Počítejte s tím, hlavně když jedete s dětmi."],
     ["Kde se na Branické pláži najíst?", "V létě funguje sezónní občerstvení Cactus Café, obvykle odpoledne za teplého počasí. Jinak se vyplatí vzít si piknik s sebou."],
     ["Můžu na Branickou pláž se psem?", "Ano, louka je veřejný prostor a psi jsou tu běžní. Do vody je pouštějte mimo místa, kde se koupou lidé."],
     ["Je Branická pláž vhodná pro malé děti?", "Na piknik a hraní v trávě ano. Na koupání méně: v řece není mělčina ani plavčík a je tu proud. S malými dětmi je lepší Koupaliště Lhotka 2,6 km odtud."],
-    ["Kde je nudapláž v Braníku?", "V jižní části louky, blíž k železničnímu Mostu inteligence. Není oficiálně vymezená, opalování bez plavek se tu toleruje."],
+    ["Kde je nudapláž v Braníku?", "V jižní části louky, blíž k železničnímu Mostu Inteligence. Není oficiálně vymezená, opalování bez plavek se tu toleruje."],
     ["Jak teplá je voda ve Vltavě v Braníku?", "Spíš studená. Vltava teče přes přehrady Vltavské kaskády a k Braníku se nestačí ohřát. Teplotu vody tu nikdo neměří."],
     ["Kdo se o Branickou pláž stará?", "Nikdo jako provozovatel. Jde o veřejný břeh bez správce a oficiálního webu. Kvalitu vody v koupací sezóně sleduje Hygienická stanice hl. m. Prahy."],
     ["Kdy na Branickou pláž přijít, aby nebylo plno?", "Ve všední dny a dopoledne. O horkých víkendech odpoledne se louka zaplní nejvíc."],
