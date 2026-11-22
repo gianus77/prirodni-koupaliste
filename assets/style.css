@@ -994,7 +994,7 @@ table.cmp-v2 td:first-child a { display: inline-flex; align-items: center; gap: 
 .pl-stats li { padding: 14px 16px; border-radius: 16px; background: linear-gradient(160deg, #0e4c49, #17736c); color: #fff; }
 .pl-stats b { display: block; font: 700 1.45rem/1.1 var(--serif); }
 .pl-stats span { font-size: .82rem; color: #cfe9e4; }
-.pl-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.pl-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
 .pl-card { padding: 18px 20px; border-radius: 20px; background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow); }
 .pl-card h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 8px; font: 650 1.2rem var(--serif); }
 .pl-card h3 > span { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; background: var(--mint); color: var(--teal); }

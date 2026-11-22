@@ -434,6 +434,7 @@
         kpiSub = 'koupání v létě';
       }
     }
+    if (S.alwaysOpen) st = 'open';
     $$('[data-live-card]').forEach((el) => { el.dataset.state = st; $('[data-live-title]', el).textContent = title; $('[data-live-sub]', el).textContent = sub; });
     const chipEl = $('[data-live-chip]'); if (chipEl) { chipEl.dataset.state = st; $('[data-live-chiptext]', chipEl).textContent = chip; }
     const kpi = $('[data-live-kpi]'); if (kpi) { kpi.dataset.state = st; $('[data-live-short]', kpi).textContent = short; $('[data-live-kpi-sub]', kpi).textContent = kpiSub; }

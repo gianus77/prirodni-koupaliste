@@ -42,7 +42,7 @@ async function api(params) {
   }
 }
 
-const II = { prop: 'imageinfo|coordinates', iiprop: 'url|size|mime|extmetadata', iiurlwidth: 1200, iiextmetadatafilter: 'LicenseShortName|LicenseUrl|Artist|Credit' };
+const II = { prop: 'imageinfo|coordinates', iiprop: 'url|size|mime|extmetadata|user', iiurlwidth: 1200, iiextmetadatafilter: 'LicenseShortName|LicenseUrl|Artist|Credit' };
 
 function toPhoto(p) {
   const ii = p.imageinfo?.[0]; if (!ii) return null;
@@ -53,7 +53,7 @@ function toPhoto(p) {
     file: p.title, page: ii.descriptionurl, src: ii.thumburl.split('?')[0],
     thumb: ii.thumburl.split('?')[0].replace(/\/\d+px-/, '/500px-'), // Commons podporuje standardní šířky (500, 960, 1280…)
     w: ii.thumbwidth, h: ii.thumbheight,
-    author: strip(m.Artist?.value) || strip(m.Credit?.value) || 'neznámý autor',
+    author: strip(m.Artist?.value) || strip(m.Credit?.value) || ii.user || 'neznámý autor', // bez metadat: kdo soubor nahrál
     license, licenseUrl: m.LicenseUrl?.value || null,
   };
 }

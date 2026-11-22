@@ -130,6 +130,10 @@ function kpis(P, s) {
       const r = s.reliability;
       return `<a class="kpi kpi-rel" href="#kvalita-vody" style="--rc:${relColor(r)}"><span class="kpi-ring" style="--p:${r ?? 0}"><b><span data-count="${r ?? 0}">${r ?? 0}</span>&nbsp;%</b></span><span class="kpi-label">${icon('dropCheck')}čistá voda za 5 let</span></a>`;
     }
+    if (k.kind === 'lastq') {
+      const Q = QUALITY[s.q];
+      return `<a class="kpi" href="#kvalita-vody"><span class="kpi-ic" style="background:color-mix(in srgb, ${Q.color} 16%, #fff);color:${Q.color}">${icon('dropCheck')}</span><span class="kpi-num">${s.q || '–'}<small> stupeň</small></span><span class="kpi-label">${esc(Q.short.toLowerCase())}, odběr ${fmtDate(s.lastDate)}</span></a>`;
+    }
     if (k.kind === 'status') {
       return `<a class="kpi pl-kpi-status" href="#oteviraci-doba" data-live-kpi><span class="kpi-ic">${icon('calendar')}</span><span class="kpi-num kpi-num-sm" data-live-short>Otevírací doba</span><span class="kpi-label" data-live-kpi-sub>podle sezóny</span></a>`;
     }
@@ -199,13 +203,13 @@ export function renderPlace(s, P, h) {
 </div>
 
 <section class="wrap section" id="okoli">
-  <div class="sec-head"><h2>Další koupání v okolí</h2></div>
+  <div class="sec-head"><h2>${esc(P.nearbyH2 || 'Další koupání v okolí')}</h2></div>
   <div class="grid-cards grid-4">${h.nearbyCards}</div>
 </section>
 </article>
 <nav class="pl-bar" aria-label="Rychlé akce">
   ${ext(h.gmaps, `${icon('nav')}<span>Navigovat</span>`)}
-  <a href="#${(P.sections.find((x) => x.type === 'prices') || { id: 'vstupne' }).id}">${icon('ticket')}<span>Ceník</span></a>
+  ${P.bar ? `<a href="${P.bar.href}">${icon(P.bar.icon)}<span>${esc(P.bar.label)}</span></a>` : `<a href="#${(P.sections.find((x) => x.type === 'prices') || { id: 'vstupne' }).id}">${icon('ticket')}<span>Ceník</span></a>`}
   ${P.links?.[0] ? ext(P.links[0].url, `${icon(P.links[0].icon)}<span>${esc(P.links[0].label)}</span>`) : ''}
 </nav>
 <script type="application/json" id="place-status">${JSON.stringify(P.status || {})}</script>`;
@@ -219,7 +223,7 @@ export function renderPlace(s, P, h) {
   const sauna = P.status?.sauna;
   const schema = {
     '@context': 'https://schema.org',
-    '@type': ['PublicSwimmingPool', 'TouristAttraction'],
+    '@type': sc.type || ['PublicSwimmingPool', 'TouristAttraction'],
     '@id': `${SITE.domain}/koupaliste/${s.slug}/#misto`,
     name: s.name, description: P.lead, url: `${SITE.domain}/koupaliste/${s.slug}/`,
     ...(sc.telephone ? { telephone: sc.telephone } : {}), ...(sc.email ? { email: sc.email } : {}),
@@ -227,7 +231,7 @@ export function renderPlace(s, P, h) {
     geo: { '@type': 'GeoCoordinates', latitude: +s.lat.toFixed(5), longitude: +s.lng.toFixed(5) },
     hasMap: h.gmaps,
     ...(sc.priceRange ? { priceRange: sc.priceRange, currenciesAccepted: 'CZK', paymentAccepted: sc.payment || 'Hotovost, platební karta' } : {}),
-    isAccessibleForFree: false, publicAccess: true, petsAllowed: s.extra?.dog === true,
+    isAccessibleForFree: !!sc.free, publicAccess: true, petsAllowed: sc.pets ?? s.extra?.dog === true,
     ...(ohs.length ? { openingHoursSpecification: ohs } : {}),
     ...(sc.sameAs ? { sameAs: sc.sameAs } : {}),
     ...(s.photo ? { image: s.photo.src } : {}),

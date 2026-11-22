@@ -65,7 +65,7 @@
           "text": "Zatopená pískovna na jihozápadním okraji Prahy u Radotína a Zbraslavi. Mezi sledované koupací vody přibyla v roce 2026 a všech šest rozborů vyhovělo. Provozovatel oznámil, že koupaliště je pro rok 2026 uzavřené."
         },
         {
-          "slug": "vltava-branicka-plaz",
+          "slug": "branicka-plaz",
           "title": "Branická pláž",
           "fee": "zdarma",
           "rel": "nové místo, 2026: 6 ze 7",
@@ -137,7 +137,7 @@
             "volný břeh, Praha 6"
           ],
           [
-            "vltava-branicka-plaz",
+            "branicka-plaz",
             "Vltava, Braník"
           ],
           [
@@ -221,7 +221,7 @@
           "text": "Na zastávku Nad Džbánem, odtud asi 300 m pěšky. Z metra Nádraží Veleslavín zhruba 15 minut chůze."
         },
         {
-          "slug": "vltava-branicka-plaz",
+          "slug": "branicka-plaz",
           "title": "Branická pláž",
           "mode": "bike",
           "lines": [

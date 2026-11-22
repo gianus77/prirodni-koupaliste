@@ -678,10 +678,14 @@
   },
   "1171226": {
     "displayName": "Branická pláž",
+    "slug": "branicka-plaz",
+    "oldSlugs": [
+      "vltava-branicka-plaz"
+    ],
     "overeno": true,
-    "overenoDatum": "2026-11-19",
-    "seoTitle": "Branická pláž: koupání ve Vltavě v Praze a kvalita vody",
-    "seoDescription": "Branická pláž v Braníku: koupání ve Vltavě zdarma, bez plavčíka a zázemí. Hygienici zde v roce 2026 měřili vodu sedmkrát a většinou vyhověla.",
+    "overenoDatum": "2026-11-22",
+    "seoTitle": "Branická pláž: koupání ve Vltavě zdarma, voda a nudapláž",
+    "seoDescription": "Chystáte se na Branickou pláž? Koupání ve Vltavě zdarma, výsledky rozborů vody, Cactus Café, nudapláž a jak se k louce v Braníku dostat.",
     "description": "Branická pláž je travnatý břeh Vltavy v Praze 4 v Braníku, hned u cyklostezky A2. Hygienici ji v sezóně 2026 začali sledovat jako novou koupací oblast. Nemá provozovatele, plavčíka ani zázemí, v létě tu bývá jen občerstvení Cactus Café.",
     "fee": null,
     "mhd": "Leží u cyklostezky A2 podél Vltavy, dobře dostupná na kole i pěšky",
@@ -700,7 +704,9 @@
         "url": "https://www.kudyznudy.cz/aktivity/branicka-plaz-v-praze"
       }
     ],
-    "nameLoc": "na Branické pláži"
+    "nameLoc": "na Branické pláži",
+    "photo": "File:Most Inteligence 2022 05.jpg",
+    "photoAlt": "Vltava u Braníku z Mostu inteligence v létě, zelené břehy a zalesněné stráně nad řekou"
   },
   "_navod": "Redakční doplňky k oficiálním datům. Klíč = oficiální ID odběrového bodu MZ ČR. Pole: name (přepíše název), type (rybnik|lom|prehrada|biotop|piskovna|jezero|reka|koupaliste), description, fee (text, null = zdarma), dog (true/false), amenities [wc, sprchy, obcerstveni, parkovani, pujcovna, plavcik, detske, nudi, bezbarier, kemp, molo], bottom, entry, depth, season, mhd, parking, overeno (true až po ověření)."
 }
