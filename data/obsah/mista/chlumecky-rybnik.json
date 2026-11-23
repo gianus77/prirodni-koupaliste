@@ -37,7 +37,7 @@
       "id": "kvalita-vody",
       "nav": "Kvalita vody",
       "h2": "Kvalita vody: od roku 2013 bez jediného horšího rozboru",
-      "html": "<p>Krajská hygienická stanice odebírá vzorky z Chlumeckého rybníka v sezóně každých 14 dní, sleduje ho od roku {firstYear}. {seasonVerdict} V létě 2026 dostala voda sedmkrát nejlepší stupeň 1 a jednou, 29. června, stupeň 2. Za posledních pět sezón vyhovělo {reliability} % rozborů a od roku 2013 tu voda nikdy nespadla pod stupeň 2.</p><p>Rybník vznikl zatopením bývalého lomu a patří k nejstálejším koupacím vodám v kraji. Na konci léta se ale voda občas zakalí a dostane stupeň 2, tedy vhodná ke koupání se zhoršenými vlastnostmi.</p>",
+      "html": "<p>Krajská hygienická stanice odebírá vzorky z Chlumeckého rybníka v sezóně každých 14 dní. Sledují ho od roku {firstYear}. {seasonVerdict} V létě 2026 dostala voda sedmkrát nejlepší stupeň 1 a 29. června stupeň 2. Za posledních pět sezón vyhovělo {reliability} % rozborů a od roku 2013 tu voda nikdy nespadla pod stupeň 2.</p><p>Chlumecký rybník vznikl zatopením bývalého lomu a patří k nejstálejším koupacím vodám v Ústeckém kraji. Na konci léta se ale voda občas zakalí a dostane stupeň 2, tedy je vhodná ke koupání, ale má zhoršené vlastnosti.</p>",
       "temp": "<p><b>Teplotu vody</b> u Chlumeckého rybníka nikdo neměří ani nezveřejňuje. Rybník se v létě prohřívá podobně jako ostatní stojaté vody v okolí Ústí.</p>"
     },
     {
