@@ -56,8 +56,8 @@
       "type": "transport",
       "id": "doprava",
       "nav": "Doprava",
-      "h2": "Jak se do Chlumce k rybníku dostat",
-      "html": "<p>Chlumec leží asi 5 km severozápadně od Ústí nad Labem a jezdí sem městská doprava. Rybník je na východním okraji města, u příjezdové cesty je restaurace s parkovištěm.</p>",
+      "h2": "Jak se dostat ke Chlumeckému rybníku",
+      "html": "<p>Chlumec leží asi 5 km severozápadně od Ústí nad Labem a jezdí sem městská doprava. Rybník se nachází na východním okraji města, u příjezdové cesty je restaurace s parkovištěm.</p>",
       "address": "Nový rybník, Chlumec, okres Ústí nad Labem",
       "tabs": [
         { "mode": "bus", "label": "Autobusem", "lines": ["81"], "text": "Linka 81 MHD Ústí nad Labem jezdí z Hlavního nádraží a Divadla do Chlumce, ve všední den zhruba každých 15 až 30 minut. Ze zastávek v Chlumci dojdete k rybníku pěšky." },
