@@ -631,18 +631,22 @@
     "parking": "Parkoviště u areálu"
   },
   "1136722": {
-    "displayName": "Vodní nádrž Džbán",
+    "displayName": "Koupaliště Džbán",
+    "slug": "dzban",
+    "oldSlugs": [
+      "koupaliste-dzban"
+    ],
     "overeno": true,
-    "overenoDatum": "2026-11-19",
+    "overenoDatum": "2026-11-23",
     "photo": "File:Praha, Vodní nádrž Džbán 01.jpg",
     "photoAlt": "Vodní nádrž Džbán v Praze 6 při pohledu ze skal Divoké Šárky na podzim",
-    "seoTitle": "Džbán: koupání v nádrži, kvalita vody a sinice (Praha 6)",
-    "seoDescription": "Vodní nádrž Džbán u Divoké Šárky: původní koupaliště je zavřené, koupat se dá na volném břehu bez plavčíka. Tramvaj 20 a 26, rozbory vody za 5 let.",
-    "description": "Džbán je 16hektarová vodní nádrž v Praze 6 na okraji Divoké Šárky. Původní placené koupaliště je od roku 2022 zavřené. Hygienici ale nádrž dál sledují jako volně přístupnou koupací oblast bez provozovatele a bez plavčíka.",
+    "seoTitle": "Koupaliště Džbán: proč je zavřené, kde se koupat a voda",
+    "seoDescription": "Hledáte koupaliště Džbán? Proč je od roku 2022 zavřené, kde se dá u nádrže koupat, Džbán Park, výsledky rozborů vody, sinice a doprava.",
+    "description": "Koupaliště Džbán v Praze 6 na okraji Divoké Šárky je od roku 2022 zavřené. Na nádrži o ploše 13 ha se dá koupat z volného levého břehu a v Džbán Parku, bez plavčíka. V létě vodu trápí sinice.",
     "fee": "Volný břeh zdarma, odpočinková plocha Wake Parku 20 Kč (2025)",
     "mhd": "Tramvaje 20 a 26 na zastávku Nad Džbánem (asi 300 m), z metra Nádraží Veleslavín asi 15 minut pěšky",
     "parking": "Na konci ulice Nad Lávkou",
-    "depth": "u hráze až 8,5 m",
+    "depth": "až 7 m",
     "bottom": "písčité a štěrkové dno, travnato písčitá pláž dlouhá 500 m",
     "amenities": [],
     "note": "Na jižním břehu funguje Wake Park s vlekem na wakeboard, bistrem a sprchami. Průhlednost vody v sezóně kolísá mezi 0,3 a 1,2 m.",

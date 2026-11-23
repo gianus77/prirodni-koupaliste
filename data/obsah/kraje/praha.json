@@ -52,7 +52,7 @@
           "text": "Rybník v Kunraticích s 200 metrů dlouhou písčitou a travnatou pláží, půjčovnou loděk a dětským hřištěm. Voda je bohatá na živiny, proto se tu v létě často množí sinice. V srpnu 2026 platil zákaz koupání."
         },
         {
-          "slug": "koupaliste-dzban",
+          "slug": "dzban",
           "title": "Vodní nádrž Džbán",
           "fee": "volný břeh zdarma",
           "text": "Původní koupaliště u Divoké Šárky je od roku 2022 zavřené. Hygienici ale nádrž dál sledují jako volně přístupnou koupací oblast. Koupe se z travnatého a písčitého břehu bez plavčíka a zázemí."
@@ -92,7 +92,7 @@
             "Hostivař"
           ],
           "koupaliste-seberak-plaz-u-mola",
-          "koupaliste-dzban"
+          "dzban"
         ]
       },
       "html": "<p>Vodu na všech osmi místech odebírá v sezóně Hygienická stanice hlavního města Prahy, obvykle jednou za dva až tři týdny. Výsledek se hodnotí na stupnici 1 až 5, kde 1 a 2 znamenají vodu vhodnou ke koupání.</p><ul><li><strong>Biotop Radotín:</strong> v roce 2026 devět rozborů a všechny ve stupni 1. Za posledních pět let ani jeden horší výsledek.</li><li><strong>Lhotka a Motol:</strong> dlouhodobě kolem 90 % vyhovujících rozborů.</li><li><strong>Hostivař:</strong> v roce 2026 vyhovělo 7 z 8 rozborů, poslední odběr 24. 8. byl ve stupni 1.</li><li><strong>Šeberák a Džbán:</strong> rybníky s velkým množstvím živin, kde se v létě množí sinice. V sezóně 2026 se na obou kvůli sinicím vyhlásil zákaz koupání.</li></ul><p>Sinice se nejvíc množí při dlouhém vedru v červenci a srpnu. Pokud ve vodě po kolena nevidíte na chodidla, raději se nekoupejte. Víc najdete v <a href=\"/kvalita-vody/\">průvodci kvalitou vody</a>.</p>"
@@ -121,7 +121,7 @@
             "často levnější nebo zdarma",
             "v horkém létě riziko sinic"
           ],
-          "examples": "<a href=\"/koupaliste/koupaliste-seberak-plaz-u-mola/\">Šeberák</a>, <a href=\"/koupaliste/hostivarska-prehrada/\">Hostivař</a>, <a href=\"/koupaliste/koupaliste-motol/\">Motol</a> a <a href=\"/koupaliste/koupaliste-dzban/\">Džbán</a>"
+          "examples": "<a href=\"/koupaliste/koupaliste-seberak-plaz-u-mola/\">Šeberák</a>, <a href=\"/koupaliste/hostivarska-prehrada/\">Hostivař</a>, <a href=\"/koupaliste/koupaliste-motol/\">Motol</a> a <a href=\"/koupaliste/dzban/\">Džbán</a>"
         }
       ]
     },
@@ -133,7 +133,7 @@
         "kind": "tickets",
         "items": [
           [
-            "koupaliste-dzban",
+            "dzban",
             "volný břeh, Praha 6"
           ],
           [
@@ -211,7 +211,7 @@
           "text": "Na zastávku Lhotka nebo Novodvorská. Autem se kvůli malému parkovišti nevyplatí."
         },
         {
-          "slug": "koupaliste-dzban",
+          "slug": "dzban",
           "title": "Džbán",
           "mode": "tram",
           "lines": [

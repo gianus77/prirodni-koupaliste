@@ -1,0 +1,169 @@
+{
+  "id": 1136722,
+  "h1": "Koupaliště Džbán",
+  "eyebrow": "Vodní nádrž · Praha 6, Divoká Šárka",
+  "weatherWhere": "na Džbánu",
+  "faqName": "koupališti Džbán",
+  "nearbyH2": "Další koupání v okolí Džbánu",
+  "lead": "Koupaliště Džbán na okraji Divoké Šárky je od ledna 2022 zavřené. Vodní nádrž ale zůstala a koupat se dá z volného levého břehu, v létě i v odpočinkovém Džbán Parku. Hygienici tu vodu dál sledují, v létě ji ale trápí sinice: v červenci 2026 byla dvakrát ve stupni 5, tedy se zákazem koupání.",
+  "updated": "2026-11-23",
+  "keywords": {
+    "primary": "koupaliště Džbán",
+    "secondary": ["vodní nádrž Džbán", "Džbán koupaliště", "Džbán koupání", "koupaliště Džbán historie", "vodní nádrž Džbán koupání", "přírodní koupaliště Džbán", "nudapláž Džbán", "koupaliště Džbán vstupné", "koupaliště Džbán otevírací doba", "koupaliště Džbán kvalita vody", "Džbán Park", "koupaliště Džbán ceník", "koupaliště Džbán fotky", "koupaliště Džbán recenze"]
+  },
+  "kpis": [
+    { "kind": "lastq" },
+    { "kind": "quality" },
+    { "icon": "wave", "value": "13", "unit": "ha", "label": "plocha nádrže", "href": "#historie" },
+    { "icon": "depth", "value": "7", "unit": "m", "label": "největší hloubka", "href": "#historie" },
+    { "icon": "buoy", "value": "bez", "unit": "plavčíka", "label": "volný břeh, koupání na vlastní nebezpečí", "href": "#kde-koupat" }
+  ],
+  "status": {
+    "pool": [],
+    "offTitle": "Koupaliště zavřené od roku 2022",
+    "offText": "Levý břeh nádrže je volně přístupný, Džbán Park fungoval v minulých sezónách od léta do září."
+  },
+  "bar": { "href": "#kvalita-vody", "icon": "drop", "label": "Stav vody" },
+  "links": [
+    { "icon": "flask", "label": "Rozbory vody", "sub": "Hygienická stanice hl. m. Prahy", "url": "https://www.hygpraha.cz/koupaliste-dzban/" },
+    { "icon": "list", "label": "Vodní nádrž Džbán", "sub": "Pražská příroda, web města", "url": "https://www.praha-priroda.cz/vodni-plochy-a-potoky/vodni-plochy-dle-katastru/liboc/vd-dzban/" },
+    { "icon": "sun", "label": "Džbán Park", "sub": "zpráva Prahy 6", "url": "https://www.praha6.cz/zpravodajstvi/dzban-park-nabizi-moznost-koupani-i-relax_69486.html" },
+    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=Koupali%C5%A1t%C4%9B+D%C5%BEb%C3%A1n" }
+  ],
+  "sections": [
+    {
+      "type": "cards",
+      "id": "otevreno",
+      "nav": "Je otevřeno?",
+      "icon": "alert",
+      "h2": "Je koupaliště Džbán otevřené?",
+      "html": "<p>Ne. Původní placené koupaliště na pravém břehu je zavřené od ledna 2022. Areál uzavřeli kvůli havarijnímu stavu budov, za neprovozuschopný a nebezpečný ho označili i přizvaní odborníci. Pozemky patří soukromému majiteli a v roce 2026 byly na prodej. Praha 6 tlačí na rychlé řešení a podle zpráv z června 2026 zvažuje odkup hlavní město. Rozhodnuto ale zatím nic není.</p>",
+      "cards": [
+        { "icon": "alert", "title": "Co nefunguje", "text": "Bývalé koupaliště s placeným vstupem, plavčíkem a zázemím je mimo provoz.", "negative": true, "points": ["placený areál s plážemi na pravém břehu", "plavčík, převlékárny a sprchy starého koupaliště", "půjčovna loděk a stánky u bývalého vchodu"] },
+        { "icon": "check", "title": "Co funguje", "text": "Nádrž samotná je dál přístupná a hygienici ji sledují jako koupací oblast.", "points": ["volný levý břeh s travnatými plážemi", "v létě odpočinkový Džbán Park na jižním břehu", "Wake Park s vodními vleky a paddleboardy", "kemp Džbán u nádrže"] }
+      ]
+    },
+    {
+      "type": "cards",
+      "id": "kde-koupat",
+      "nav": "Kde se koupat",
+      "icon": "wave",
+      "h2": "Kde se u nádrže Džbán dá koupat",
+      "html": "<p>Koupat se dá ze dvou míst. Obě jsou bez plavčíka, takže na vlastní nebezpečí, a obě se vyplatí kombinovat s pohledem na poslední rozbor vody.</p>",
+      "cards": [
+        { "icon": "leaf", "title": "Volný levý břeh", "text": "Travnaté pláže s kamennými schody do vody, které vznikly při revitalizaci nádrže. Přístup od tramvajové zastávky Nad Džbánem.", "points": ["zdarma, kdykoli", "bez zázemí a bez plavčíka", "do vody po kamenných schodech"] },
+        { "icon": "sun", "title": "Džbán Park", "text": "Odpočinková plocha na jižním břehu, kterou Praha 6 otevřela jako náhradu za zavřené koupaliště.", "points": ["lehátka, houpací sítě, paddleboardy", "toalety, sprcha a občerstvení", "v sezóně 2024 symbolických 20 Kč na celý den"] }
+      ]
+    },
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Kvalita vody v nádrži Džbán: sinice a zákazy koupání",
+      "html": "<p>Džbán patří k pražským místům s nejhorší vodou v létě. {seasonVerdict} V červnu 2026 měla voda stupeň 2, pak se ale přemnožily sinice: 14. a 28. července hygienici hodnotili vodu stupněm 5, tedy zákaz koupání, a v srpnu dvakrát stupněm 4. Podobně dopadlo léto 2022, kdy byla voda čtyřikrát za sebou ve stupni 5. Za posledních pět sezón vyhovělo jen {reliability} % rozborů.</p><p>Příčina je známá: Litovicko-Šárecký potok přináší do nádrže znečištění z obcí za hranicí Prahy, hlavně z Hostivic a Jenče. Na webu hygieniků přitom dodnes najdete starší hodnocení „orientačně výborná kvalita vody“. To ale vychází z dřívější klasifikace, ne z letošních odběrů. Než vlezete do vody, podívejte se na poslední rozbor výše.</p>",
+      "temp": "<p><b>Teplotu vody</b> nikdo nezveřejňuje. Nádrž je hluboká až 7 m, u břehu se ale v létě prohřeje rychle, a právě v teplé vodě se sinicím daří nejvíc.</p>"
+    },
+    {
+      "type": "story",
+      "id": "historie",
+      "nav": "Historie",
+      "icon": "calendar",
+      "h2": "Vodní nádrž Džbán: historie a fakta",
+      "html": "<p>Nádrž na Litovicko-Šáreckém potoce vznikla pro rekreaci obyvatel Prahy 6. Hráz vysoká 8,5 m zadržuje asi 302 000 m³ vody na ploše 13 ha, nejhlubší místo má asi 7 m. Džbán je také sportovní rybářský revír a leží v přírodním parku Šárka-Lysolaje.</p>",
+      "items": [
+        ["1966 až 1971", "Stavba vodní nádrže pro rekreaci Pražanů."],
+        ["2007", "Džbán se stal prvním koupalištěm v Praze, kde kvůli sinicím zakázali koupání."],
+        ["2007 a 2008", "Nádrž vypustili a odbahnili, odvezli přes 52 000 m³ sedimentu, opravili stavidla a postavili kamenné schody do vody."],
+        ["2022", "V lednu se koupaliště na pravém břehu zavřelo kvůli havarijnímu stavu budov."],
+        ["2023", "Praha 6 otevřela na jižním břehu odpočinkovou plochu Džbán Park."],
+        ["2024", "Džbán Park pro městskou část spravuje Wake Park, celodenní pobyt stojí 20 Kč."],
+        ["2026", "Pozemky starého koupaliště jsou na prodej, hlavní město zvažuje odkup."]
+      ]
+    },
+    {
+      "type": "facilities",
+      "id": "dzban-park",
+      "nav": "Džbán Park",
+      "icon": "sun",
+      "h2": "Džbán Park: lehátka, paddleboardy a občerstvení",
+      "html": "<p>Džbán Park je odpočinková plocha na jižním břehu nádrže, kterou Praha 6 otevřela v roce 2023 jako náhradu za zavřené koupaliště. Od roku 2024 ji spravuje Wake Park, který vedle provozuje vodní vleky. V sezóně 2024 byl otevřený ve všední dny od 12 do 20 hodin a o víkendu od 10 hodin, celý den stál 20&nbsp;Kč. Provoz na další sezónu oznamuje Praha 6 obvykle na začátku léta.</p>",
+      "items": [
+        ["sun", "Lehátka a sítě", "k zapůjčení na místě"],
+        ["wave", "Paddleboardy", "půjčovna v parku"],
+        ["shower", "Toalety a sprcha", "jen pro návštěvníky parku"],
+        ["cup", "Občerstvení", "v sezóně"],
+        ["buoy", "Wake Park", "vodní vleky vedle"],
+        ["ticket", "Vstup 20 Kč", "celodenní pobyt (2024)"]
+      ]
+    },
+    {
+      "type": "html",
+      "id": "nudaplaz",
+      "nav": "Nudistická pláž",
+      "icon": "leaf",
+      "h2": "Nudistická pláž na Džbánu",
+      "html": "<p>Původní koupaliště mělo dvě části: textilní na východní straně blíž ke kempu a nudistickou směrem k Divoké Šárce. Od zavření areálu v roce 2022 nudistická pláž oficiálně nefunguje a jak to na volných březích chodí dnes, nikdo nezveřejňuje. Pokud hledáte nudapláž se zázemím, nejbližší jsou na <a href=\"/koupaliste/hostivarska-prehrada/\">Hostivařské přehradě</a> a v <a href=\"/koupaliste/koupaliste-motol/\">Motole</a>.</p>"
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi a psem",
+      "h2": "Džbán s dětmi a se psem",
+      "html": "<p>S dětmi je Džbán dnes spíš na procházku a piknik u vody než na koupání. Na volném břehu není plavčík ani mělká oddělená část a v létě často hrozí sinice. Pokud chcete s dětmi do vody, mrkněte nejdřív na poslední rozbor. Pravidla pro psy na volném břehu nikdo nezveřejňuje. Na staré koupaliště psi nesměli, kemp Džbán je naopak vítá.</p>",
+      "points": ["procházky do Divoké Šárky hned od hráze", "Džbán Park s lehátky a občerstvením v létě", "do vody jen s dospělým, bez plavčíka", "pro malé děti je lepší koupaliště s plavčíkem, třeba Motol"]
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se ke Džbánu dostat a kde zaparkovat",
+      "html": "<p>Nejjednodušší je tramvaj na zastávku Nad Džbánem v Evropské ulici, odkud vede pěší cesta k břehu a do Džbán Parku. Autem se jede přes Vokovickou a parkuje se u severovýchodního cípu nádrže.</p>",
+      "address": "Vodní nádrž Džbán, Praha 6, Vokovice",
+      "tabs": [
+        { "mode": "tram", "label": "Tramvají", "lines": ["20", "26"], "text": "Tramvajemi 20 a 26 na zastávku Nad Džbánem. Odtud je to k nádrži asi 300 m pěšky." },
+        { "mode": "tram", "label": "Metrem", "lines": ["A"], "text": "Ze stanice metra Nádraží Veleslavín dojdete ke Džbánu asi za 15 minut." },
+        { "mode": "car", "label": "Autem", "lines": [], "text": "Jeďte přes Vokovickou, ulicemi Osamocená a Ke Dvoru projet nelze. Parkoviště je u vchodu do bývalého koupaliště v severovýchodním cípu nádrže." },
+        { "mode": "walk", "label": "Pěšky", "lines": [], "text": "Džbán leží na okraji Divoké Šárky, hned za hrází začíná údolí Šáreckého potoka. Procházku se dá spojit s výletem do přírodní rezervace." }
+      ]
+    },
+    {
+      "type": "cards",
+      "id": "srovnani",
+      "nav": "Džbán, nebo Hostivař",
+      "icon": "wave",
+      "h2": "Džbán, Hostivař, nebo koupaliště Divoká Šárka?",
+      "html": "<p>Všechna tři místa se nabízejí, když hledáte v Praze koupání ve větší vodě. Každé je ale něco jiného, rozhoduje hlavně to, jestli chcete plavčíka a zázemí.</p>",
+      "cards": [
+        { "icon": "leaf", "title": "Džbán", "text": "Velká nádrž s volným břehem a Džbán Parkem, bez plavčíka.", "points": ["volný břeh zdarma", "Džbán Park za symbolické vstupné", "v létě časté sinice"] },
+        { "icon": "sun", "title": "Hostivařská přehrada", "text": "Placený areál s písčitou pláží, plavčíkem a velkým zázemím.", "points": ["vstupné 170 Kč, večer 70 Kč", "plavčík a nudistická pláž", "voda v létě také kolísá"] },
+        { "icon": "buoy", "title": "Koupaliště Divoká Šárka", "text": "Venkovní koupaliště v údolí Šárky s bazény, brouzdalištěm a skluzavkami.", "points": ["bazény s upravovanou vodou", "brouzdaliště pro malé děti", "jiný zážitek než koupání v nádrži"] }
+      ]
+    }
+  ],
+  "faq": [
+    ["Je koupaliště Džbán otevřené?", "Ne. Koupaliště na pravém břehu je zavřené od ledna 2022 kvůli havarijnímu stavu budov. Koupat se dá z volného levého břehu nádrže a v létě v Džbán Parku na jižním břehu."],
+    ["Proč je koupaliště Džbán zavřené?", "Budovy byly v havarijním stavu a odborníci areál označili za nebezpečný. Pozemky patří soukromému majiteli, v roce 2026 byly na prodej a odkup zvažuje hlavní město."],
+    ["Kolik stojí vstup na Džbán?", "Volný břeh je zdarma. V Džbán Parku stál v sezóně 2024 celodenní pobyt symbolických 20 Kč."],
+    ["Jaká je kvalita vody na Džbánu?", "V létě často špatná. Při posledním odběru byla voda ve stupni {lastQ}. V červenci 2026 dvakrát platil stupeň 5 (zákaz koupání) a za pět let vyhovělo jen {reliability} % rozborů."],
+    ["Proč jsou na Džbánu sinice?", "Litovicko-Šárecký potok přináší do nádrže živiny a znečištění z obcí za Prahou, hlavně z Hostivic a Jenče. V teplé vodě se pak sinice rychle množí."],
+    ["Jak velká a hluboká je nádrž Džbán?", "Plocha hladiny je 13 ha, nejhlubší místo má asi 7 m a hráz je vysoká 8,5 m."],
+    ["Kdy byla nádrž Džbán postavena?", "V letech 1966 až 1971 na Litovicko-Šáreckém potoce. V letech 2007 a 2008 ji vypustili a odbahnili."],
+    ["Je na Džbánu nudistická pláž?", "Původní koupaliště ji mělo směrem k Divoké Šárce. Od zavření areálu v roce 2022 oficiálně nefunguje."],
+    ["Můžu na Džbán se psem?", "Pravidla pro volný břeh nikdo nezveřejňuje. Na staré koupaliště psi nesměli, kemp Džbán je vítá."],
+    ["Jak se ke Džbánu dostanu MHD?", "Tramvajemi 20 a 26 na zastávku Nad Džbánem a odtud asi 300 m pěšky, nebo z metra Nádraží Veleslavín asi 15 minut chůze."],
+    ["Kde se dá u Džbánu zaparkovat?", "Na parkovišti u vchodu do bývalého koupaliště v severovýchodním cípu nádrže. Jeďte přes Vokovickou."],
+    ["Co je Džbán Park?", "Odpočinková plocha na jižním břehu, kterou Praha 6 otevřela v roce 2023 místo zavřeného koupaliště. Jsou tu lehátka, houpací sítě, paddleboardy, toalety, sprcha a občerstvení."]
+  ],
+  "schema": {
+    "type": ["Reservoir", "TouristAttraction"],
+    "free": true,
+    "address": { "addressLocality": "Praha 6, Vokovice", "addressRegion": "Hlavní město Praha" }
+  },
+  "sources": [
+    { "nazev": "Pražská příroda: VD Džbán", "url": "https://www.praha-priroda.cz/vodni-plochy-a-potoky/vodni-plochy-dle-katastru/liboc/vd-dzban/" },
+    { "nazev": "Hygienická stanice hl. m. Prahy", "url": "https://www.hygpraha.cz/koupaliste-dzban/" },
+    { "nazev": "Praha 6: Džbán Park nabízí možnost koupání i relax", "url": "https://www.praha6.cz/zpravodajstvi/dzban-park-nabizi-moznost-koupani-i-relax_69486.html" },
+    { "nazev": "Kudy z nudy", "url": "https://www.kudyznudy.cz/aktivity/vodni-nadrz-dzban-v-divoke-sarce" },
+    { "nazev": "Camp Džbán: relax a koupání", "url": "https://www.campdzban.eu/cs/aktivity/relax-koupani/" }
+  ]
+}
