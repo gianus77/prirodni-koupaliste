@@ -60,7 +60,7 @@
       "nav": "Vstup a pravidla",
       "icon": "list",
       "h2": "Vstupné a pravidla: co se na Miladě smí a nesmí",
-      "html": "<p>Vstupné se na Miladě neplatí a do území jezera můžete pěšky nebo na kole kdykoli během roku. Pravidla stanoví návštěvní řád státního podniku DIAMO, který území spravuje a má tu i ostrahu.</p>",
+      "html": "<p>Vstupné se na Miladě neplatí a do území jezera můžete pěšky nebo na kole kdykoli během roku. Pravidla stanovuje návštěvní řád státního podniku DIAMO, který území spravuje a má tu i ostrahu.</p>",
       "cards": [
         { "icon": "check", "title": "Co se smí", "text": "Volný pohyb pěšky, na kole i na bruslích po celém území.", "points": ["koupání na plážích a z mol zdarma", "šlapadla, paddleboardy a nemotorové lodě", "kolo a brusle po asfaltových okruzích", "tábořit a grilovat na vyhrazených místech"] },
         { "icon": "cross", "title": "Co se nesmí", "text": "Za porušení návštěvního řádu může zasáhnout ostraha.", "negative": true, "points": ["vjíždět autem či motorkou bez povolenky", "skákat do vody, pod hladinou jsou kamenné vlnolamy", "koupat se mimo pláže a mola", "rybařit a jezdit na motorových člunech", "vstupovat na ekomola pro ptáky"] }
