@@ -564,11 +564,11 @@
   "1047853": {
     "displayName": "Koupaliště Šeberák",
     "overeno": true,
-    "overenoDatum": "2026-11-19",
-    "photoAlt": "Rybník Šeberák s písčitou pláží a dětským hřištěm na břehu, přírodní koupaliště v Praze Kunraticích",
-    "seoTitle": "Šeberák: koupání, kvalita vody a sinice (Kunratice)",
-    "seoDescription": "Rybník Šeberák v Kunraticích: pláž 200 m, půjčovna loděk a hřiště. V létě 2026 platil kvůli sinicím zákaz koupání. Podívejte se na rozbory vody.",
-    "description": "Šeberák je rybník o rozloze 7,5 ha v Kunraticích na okraji Kunratického lesa. Má 200 metrů dlouhou písčitou a travnatou pláž, u hráze hloubku až 6 m. Voda je bohatá na živiny, proto se v ní v létě pravidelně množí sinice.",
+    "overenoDatum": "2026-11-23",
+    "photoAlt": "Rybník Šeberák s pláží a dětským hřištěm na břehu, přírodní koupaliště v Praze Kunraticích",
+    "seoTitle": "Rybník Šeberák: koupání, vstupné a kdy kvetou sinice",
+    "seoDescription": "Chystáte se na Šeberák? Poradíme, kolik stojí vstup na pláž, kdy je otevřeno, jak dojet MHD a kdy v létě začínají sinice. Rozbory hygieniků od roku 2006.",
+    "description": "Šeberák je rybník o rozloze 9,6 ha v Kunraticích na jižním okraji Prahy. Má 200 metrů dlouhou písčitou a travnatou pláž, u hráze hloubku až 6 m. Voda je bohatá na živiny, proto se v ní v létě pravidelně množí sinice.",
     "depth": "u hráze až 6 m",
     "bottom": "písčitá a travnatá pláž, délka 200 m",
     "amenities": [
@@ -579,7 +579,7 @@
       "detske"
     ],
     "web": "https://www.seberak.cz/",
-    "note": "Šatny nejsou, je tu jen převlékárna a venkovní sprcha. Vstupné provozovatel na webu neuvádí.",
+    "note": "Šatny nejsou, je tu jen převlékárna a venkovní sprcha. Vstup na pláž 120 Kč (sezóna 2026).",
     "sources": [
       {
         "nazev": "Profil vod ke koupání Šeberák (MZe)",
@@ -590,7 +590,11 @@
         "url": "https://prague.eu/cs/objevujte/restaurace-a-sportovni-areal-seberak/"
       }
     ],
-    "nameLoc": "na Šeberáku"
+    "nameLoc": "na Šeberáku",
+    "slug": "seberak",
+    "oldSlugs": [
+      "koupaliste-seberak-plaz-u-mola"
+    ]
   },
   "1109057": {
     "overeno": false,

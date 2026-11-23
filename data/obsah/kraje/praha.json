@@ -46,10 +46,10 @@
           "text": "Dlouhá pláž na jihovýchodě Prahy má písčitý pozvolný vstup do vody, sprchy, hřiště a půjčovnu šlapadel i paddleboardů. Nudistická pláž je od hlavní oddělená. Psi mají do areálu zákaz a vstupné se platí jen v hotovosti."
         },
         {
-          "slug": "koupaliste-seberak-plaz-u-mola",
+          "slug": "seberak",
           "title": "Šeberák",
-          "fee": "na webu neuvedeno",
-          "text": "Rybník v Kunraticích s 200 metrů dlouhou písčitou a travnatou pláží, půjčovnou loděk a dětským hřištěm. Voda je bohatá na živiny, proto se tu v létě často množí sinice. V srpnu 2026 platil zákaz koupání."
+          "fee": "120 Kč",
+          "text": "Rybník v Kunraticích s 200 metrů dlouhou písčitou a travnatou pláží, půjčovnou katamaránů a dětským hřištěm. Voda je bohatá na živiny, proto se tu v létě často množí sinice. V srpnu 2026 platil zákaz koupání."
         },
         {
           "slug": "dzban",
@@ -91,7 +91,7 @@
             "hostivarska-prehrada",
             "Hostivař"
           ],
-          "koupaliste-seberak-plaz-u-mola",
+          "seberak",
           "dzban"
         ]
       },
@@ -121,7 +121,7 @@
             "často levnější nebo zdarma",
             "v horkém létě riziko sinic"
           ],
-          "examples": "<a href=\"/koupaliste/koupaliste-seberak-plaz-u-mola/\">Šeberák</a>, <a href=\"/koupaliste/hostivarska-prehrada/\">Hostivař</a>, <a href=\"/koupaliste/koupaliste-motol/\">Motol</a> a <a href=\"/koupaliste/dzban/\">Džbán</a>"
+          "examples": "<a href=\"/koupaliste/seberak/\">Šeberák</a>, <a href=\"/koupaliste/hostivarska-prehrada/\">Hostivař</a>, <a href=\"/koupaliste/koupaliste-motol/\">Motol</a> a <a href=\"/koupaliste/dzban/\">Džbán</a>"
         }
       ]
     },

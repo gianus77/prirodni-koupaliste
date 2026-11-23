@@ -1,0 +1,196 @@
+{
+  "id": 1047853,
+  "h1": "Rybník Šeberák: koupání na pláži v Kunraticích",
+  "eyebrow": "Rybník · Praha 4, Kunratice",
+  "weatherWhere": "na Šeberáku",
+  "faqName": "Šeberáku",
+  "nearbyH2": "Další koupání v okolí Šeberáku",
+  "lead": "Šeberák je rybník v Kunraticích na jižním okraji Prahy a jedno z největších pražských přírodních koupališť. Má 200 metrů dlouhou písčitou a travnatou pláž, v létě se na ni platí vstup 120 Kč. Voda bývá v červnu výborná, od konce července ale přicházejí sinice: v srpnu 2026 platil dvakrát zákaz koupání.",
+  "updated": "2026-11-23",
+  "keywords": {
+    "primary": "rybník Šeberák",
+    "secondary": ["koupaliště Šeberák", "Šeberák koupání", "Šeberák vstupné", "Šeberák kvalita vody", "koupaliště Šeberák otevírací doba", "přírodní koupaliště Šeberák", "koupaliště Šeberák ceník", "Šeberák koupání se psem", "Šeberák Praha", "Šeberák sinice", "nudapláž Šeberák", "restaurace Šeberák"]
+  },
+  "kpis": [
+    { "kind": "lastq" },
+    { "kind": "quality" },
+    { "icon": "ticket", "value": "120", "unit": "Kč", "label": "pláž na celý den, od 17 hodin 80 Kč", "href": "#vstupne" },
+    { "icon": "wave", "value": "9,6", "unit": "ha", "label": "plocha rybníka", "href": "#historie" },
+    { "icon": "depth", "value": "6", "pre": "až", "unit": "m", "label": "hloubka u hráze, u pláže pozvolný vstup", "href": "#deti" }
+  ],
+  "status": {
+    "pool": [
+      { "from": "2026-06-01", "to": "2026-06-30", "days": { "1": ["10:00", "20:00"], "2": ["10:00", "20:00"], "3": ["10:00", "20:00"], "4": ["10:00", "20:00"], "5": ["10:00", "20:00"], "6": ["09:00", "21:00"], "0": ["09:00", "21:00"] } },
+      { "from": "2026-07-01", "to": "2026-08-31", "open": "09:00", "close": "21:00" },
+      { "from": "2026-09-01", "to": "2026-09-30", "days": { "1": ["10:00", "20:00"], "2": ["10:00", "20:00"], "3": ["10:00", "20:00"], "4": ["10:00", "20:00"], "5": ["10:00", "20:00"], "6": ["09:00", "20:00"], "0": ["09:00", "20:00"] } }
+    ],
+    "poolSeasonEnd": "2026-09-30",
+    "offText": "Placená pláž funguje od června do září. Restaurace Šeberák má otevřeno celý rok, denně od 11 hodin."
+  },
+  "links": [
+    { "icon": "flask", "label": "Rozbory vody", "sub": "Hygienická stanice hl. m. Prahy", "url": "https://www.hygpraha.cz/koupaliste-seberak/" },
+    { "icon": "cup", "label": "Restaurace a menu", "sub": "web provozovatele", "url": "https://www.seberak.cz/" },
+    { "icon": "list", "label": "Rybník Šeberák", "sub": "Pražská příroda, web města", "url": "https://www.praha-priroda.cz/vodni-plochy-a-potoky/vodni-plochy-dle-katastru/kunratice/seberak/" },
+    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=Rybn%C3%ADk+%C5%A0eber%C3%A1k" }
+  ],
+  "sections": [
+    {
+      "type": "prices",
+      "id": "vstupne",
+      "nav": "Vstupné",
+      "icon": "ticket",
+      "h2": "Vstupné na Šeberák: kolik zaplatíte za pláž",
+      "html": "<p>Na placenou pláž u restaurace se v sezóně platí vstupné. Dospělý zaplatí 120&nbsp;Kč, snížené vstupné stojí 80&nbsp;Kč a stejně tolik dáte za vstup od 17 hodin. Lidé s trvalým pobytem v Kunraticích platí 50&nbsp;Kč. Na pláž se smí jen v provozní době a jen s papírovou vstupenkou z pokladny.</p>",
+      "tabs": [
+        {
+          "label": "Placená pláž",
+          "cols": ["Vstupenka", "Cena"],
+          "rows": [["Základní", "120 Kč"], ["Snížená", "80 Kč"], ["Od 17 hodin", "80 Kč"], ["Občané Kunratic", "50 Kč"]],
+          "note": "Vstupenku si schovejte, platí jen v den nákupu."
+        },
+        {
+          "label": "Nudapláž",
+          "cols": ["Co", "Jak"],
+          "rows": [["Vstup", "zdarma"], ["Zázemí", "žádné, WC ani sprchy tu nejsou"], ["Kde", "jihovýchodní břeh rybníka"]]
+        }
+      ],
+      "tip": "Nejlevněji si Šeberák užijete v podvečer. Od 17 hodin stojí vstup 80 Kč a o prázdninách máte pláž až do 21 hodin.",
+      "source": "Ceny pro sezónu 2026 podle <a href=\"https://www.kudyznudy.cz/aktivity/areal-seberak\" target=\"_blank\" rel=\"noopener\">Kudy z nudy</a>. Provozovatel ceník na svém webu nezveřejňuje, aktuální cenu si ověřte na pokladně."
+    },
+    {
+      "type": "hours",
+      "id": "oteviraci-doba",
+      "nav": "Otevírací doba",
+      "h2": "Otevírací doba koupaliště Šeberák",
+      "html": "<p>Placená pláž je otevřená od června do září, o prázdninách každý den od 9 do 21 hodin. Restaurace Šeberák na jihozápadním břehu funguje celý rok a otevírá denně v 11 hodin.</p>",
+      "rows": [
+        { "label": "Červen", "time": "po až pá 10 až 20, so a ne 9 až 21 hodin", "icon": "leaf" },
+        { "label": "Červenec a srpen", "time": "denně 9 až 21 hodin", "icon": "sun" },
+        { "label": "Září", "time": "po až pá 10 až 20, so a ne 9 až 20 hodin", "icon": "leaf" },
+        { "label": "Restaurace", "time": "ne až čt 11 až 22, pá a so 11 až 23 hodin, celý rok", "icon": "cup" }
+      ],
+      "note": "Hodiny pláže platí pro sezónu 2026 podle Kudy z nudy. Při špatném počasí nebo zákazu koupání se provoz může změnit, nejjistější je zavolat do restaurace na +420 734 418 371."
+    },
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Kvalita vody na Šeberáku: v červnu čisto, v srpnu sinice",
+      "html": "<p>Hygienici odebírají vzorky na Šeberáku v sezóně každých 14 dní a každý rok se opakuje stejný příběh. {seasonVerdict} V květnu a červnu 2026 měla voda stupeň 1 až 2, v červenci se zhoršila a 10. a 24. srpna platil kvůli masovému výskytu sinic zákaz koupání. V roce 2024 přišel zákaz už 15. července, v roce 2025 dopadlo léto lépe a nejhorší byl stupeň 4 na konci srpna.</p><p>Rybník je průtočný a Kunratický potok do něj přináší živiny, ze kterých se v teplé vodě množí sinice. Nepomohlo ani odbahnění v letech 2019 a 2020. Za posledních pět sezón vyhovělo {reliability} % rozborů. Pokud jedete na Šeberák v srpnu, podívejte se nejdřív na poslední rozbor výše.</p>",
+      "temp": "<p><b>Teplotu vody</b> provozovatel ani hygienici nezveřejňují. Rybník se v létě rychle prohřeje, a právě v teplé vodě se sinicím daří nejvíc.</p>"
+    },
+    {
+      "type": "facilities",
+      "id": "areal",
+      "nav": "Areál",
+      "h2": "Co na Šeberáku najdete a co tu není",
+      "html": "<p>Pláž je dlouhá 200 metrů, kus je písčitý a kus travnatý. Zázemí je jednoduché: WC, venkovní sprcha a převlékárna, šatny ani skříňky tu nejsou. Většina lidí sem jezdí i kvůli restauraci, která má zahrádku přímo u vody.</p>",
+      "items": [
+        ["wave", "Pláž 200 m", "písčitá a travnatá, pozvolný vstup"],
+        ["shower", "WC a sprcha", "venkovní sprcha, převlékárna"],
+        ["cup", "Restaurace Šeberák", "celoročně, zahrádka u vody"],
+        ["child", "Dětské hřiště", "u pláže"],
+        ["sun", "Beach volejbal", "hřiště v areálu"],
+        ["buoy", "Katamarány a šlapadla", "půjčovna u pláže, katamarány pro dva i pro čtyři"],
+        ["shower", "Šatny a skříňky", "jen převlékárna, cennosti nechte doma", true],
+        ["buoy", "Plavčík", "u vody nehlídá, provozovatel má jen lékárničku", true]
+      ]
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi",
+      "h2": "Šeberák s dětmi: pozvolný vstup, ale u hráze až 6 m",
+      "html": "<p>Pro rodiny je Šeberák dobrý hlavně na začátku léta. Pláž má pozvolný vstup do vody a hned vedle je dětské hřiště a restaurace s dětským koutkem. Plavčík tu ale není a směrem k hrázi hloubka rychle roste až na 6 m, takže malé děti nespouštějte z očí. V srpnu si před koupáním ověřte rozbor vody, sinice dětem vadí nejvíc.</p>",
+      "depth": [["mělčina", "u pláže", 18], ["až 6 m", "u hráze", 100]],
+      "points": ["pozvolný vstup z písčité pláže", "dětské hřiště a restaurace s dětským koutkem", "bez plavčíka, děti jen pod dohledem", "na šlapadle nebo katamaránu se dá projet celý rybník"]
+    },
+    {
+      "type": "html",
+      "id": "pes-nudaplaz",
+      "nav": "Pes a nudapláž",
+      "icon": "leaf",
+      "h2": "Na Šeberák se psem a nudapláž na jihovýchodním břehu",
+      "html": "<p><b>Psi</b> na placenou pláž nesmí. Kolem rybníka se s nimi ale chodit dá a podle koupani.cz se psi mohou koupat v zadní části areálu mimo pláž. Psa mějte na vodítku, u vody bývá v létě hodně lidí.</p><p><b>Nudistická pláž</b> je na jihovýchodním břehu u Kunratické spojky a nudisté ji využívají od 80. let. Vstup je zdarma, zázemí tu ale žádné není. Na WC nebo pro občerstvení musíte do areálu u restaurace.</p>"
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se dostat na Šeberák: autobusy, auto a kolo",
+      "html": "<p>Autobusová zastávka Šeberák je přímo u rybníka a jezdí na ni tři linky z metra C. Autem se přijíždí ulicí K Šeberáku a parkuje se u restaurace.</p>",
+      "address": "K Šeberáku 1538, Praha 4, Kunratice",
+      "tabs": [
+        { "mode": "bus", "label": "Z Kačerova", "lines": ["114"], "text": "Autobus 114 jezdí na zastávku Šeberák od metra Kačerov přes Poliklinika Budějovická. Ve všední den zhruba každých 10 minut." },
+        { "mode": "bus", "label": "Z Opatova", "lines": ["154"], "text": "Linka 154 spojuje Šeberák s metrem Opatov a Háje, druhým směrem jede na Libuš." },
+        { "mode": "bus", "label": "Z Hájí", "lines": ["203"], "text": "Linka 203 jezdí z Hájí přes Chodov a na druhou stranu přes Nemocnici Krč na Polikliniku Budějovická." },
+        { "mode": "car", "label": "Autem", "lines": [], "text": "Jeďte ulicí K Šeberáku a zaparkujte u Restaurace Šeberák. Kapacitu ani cenu parkoviště provozovatel nezveřejňuje, o horkých víkendech je lepší přijet autobusem." },
+        { "mode": "bike", "label": "Na kole", "lines": [], "text": "Přes Šeberov vede cyklotrasa A21, která spojuje Jižní Město s Libuší a Modřany. Od Šeberova se dá k rybníku dojít i po zelené turistické značce." }
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Šeberák, nebo Hostivař",
+      "icon": "wave",
+      "h2": "Šeberák, nebo Hostivařská přehrada?",
+      "html": "<p>Obě místa leží na jihovýchodě Prahy a obě nabízejí koupání v přírodní vodě s placenou pláží. Hostivař je mnohem větší, má plavčíka a víc zázemí. Šeberák je menší a klidnější, s restaurací přímo u vody a levnějším vstupem.</p>",
+      "other": "30238",
+      "rows": [
+        ["Vstup na celý den", "120 Kč", "170 Kč"],
+        ["Večerní vstup", "od 17 hodin 80 Kč", "od 18 hodin 70 Kč"],
+        ["Plocha", "9,6 ha", "43,8 ha"],
+        ["Plavčík", "ne", "ano"],
+        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
+        ["Nudapláž", "zdarma, bez zázemí", "ano, samostatná"],
+        ["Psi", "na pláž ne", "do areálu ne"],
+        ["Doprava", "busy 114, 154, 203", "busy na Košík a Jižní Město"]
+      ]
+    },
+    {
+      "type": "story",
+      "id": "historie",
+      "nav": "Historie",
+      "icon": "calendar",
+      "h2": "Rybník Šeberák: historie a fakta",
+      "html": "<p>Šeberák je největší z kunratických rybníků. Při běžné hladině má plochu 9,6&nbsp;ha a zadržuje skoro 195&nbsp;000&nbsp;m³ vody. Patří hlavnímu městu, stará se o něj organizace Lesy hl. m. Prahy a každý podzim tu probíhá výlov. Jménem odkazuje spíš na sousední Šeberov, i když leží v Kunraticích. V zimě, když rybník zamrzne, se z něj stává velké kluziště.</p>",
+      "items": [
+        ["1602", "První písemná zmínka o rybníku."],
+        ["1933", "Majitel velkostatku Karel Krob tu zřídil koupaliště."],
+        ["1937 až 50. léta", "V hrázi stála ledárna a z rybníka se v zimě těžil led."],
+        ["80. léta", "Na jihovýchodním břehu vzniká nudistická pláž."],
+        ["2017", "Rybník spolu se sousedním Olšanským koupilo hlavní město."],
+        ["2019 a 2020", "Odbahnění, odvezli asi 35 000 m³ sedimentu, nový požerák, bezpečnostní přeliv a dva ptačí ostrůvky."],
+        ["2020", "Rybník se rozdělil na zónu u hráze, rekreační zónu u pláže a klidovou zónu."]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kolik stojí vstup na Šeberák?", "Na placenou pláž stojí základní vstupné 120 Kč, snížené 80 Kč a od 17 hodin také 80 Kč. Občané Kunratic platí 50 Kč. Nudistická pláž na jihovýchodním břehu je zdarma. Ceny platí pro sezónu 2026, provozovatel je na webu nezveřejňuje."],
+    ["Jaká je kvalita vody na Šeberáku a jsou tam sinice?", "Na začátku léta bývá voda výborná, od konce července se ale množí sinice. Při posledním odběru měla voda stupeň {lastQ}, v srpnu 2026 platil dvakrát zákaz koupání. Za pět let vyhovělo {reliability} % rozborů."],
+    ["Jaká je otevírací doba koupaliště Šeberák?", "Pláž je otevřená od června do září. V červenci a srpnu denně od 9 do 21 hodin, v červnu a září ve všední dny od 10 do 20 hodin. Restaurace má otevřeno celý rok od 11 hodin."],
+    ["Můžu na Šeberák se psem?", "Na placenou pláž psi nesmí. Kolem rybníka se s nimi chodit dá, psa ale mějte na vodítku."],
+    ["Je Šeberák vhodný pro malé děti?", "Na začátku léta ano. Pláž má pozvolný vstup, u ní je dětské hřiště a restaurace s dětským koutkem. Plavčík tu ale není a u hráze je hloubka až 6 m."],
+    ["Kde je na Šeberáku nudapláž a platí se tam vstup?", "Na jihovýchodním břehu u Kunratické spojky. Vstup je zdarma, zázemí ale žádné není."],
+    ["Jak hluboký je Šeberák?", "U pláže je pozvolný vstup do vody, směrem k hrázi hloubka roste až na 6 m. Rybník má při běžné hladině plochu 9,6 ha."],
+    ["Jak se dostanu na Šeberák MHD?", "Autobusem na zastávku Šeberák přímo u rybníka. Jezdí sem linka 114 od metra Kačerov, 154 od metra Opatov a 203 od metra Háje."],
+    ["Dá se u Šeberáku parkovat?", "Ano, u Restaurace Šeberák, kam se přijíždí ulicí K Šeberáku. Kapacitu parkoviště provozovatel nezveřejňuje, v létě je pohodlnější autobus."],
+    ["Dá se na Šeberáku bruslit?", "Ano, když v zimě rybník zamrzne, slouží jako velké kluziště. Na led ale vstupujte až tehdy, když je dost silný."]
+  ],
+  "schema": {
+    "address": { "streetAddress": "K Šeberáku 1538", "postalCode": "148 00", "addressLocality": "Praha 4, Kunratice", "addressRegion": "Hlavní město Praha" },
+    "telephone": "+420 734 418 371",
+    "email": "info@seberak.cz",
+    "sameAs": ["https://www.seberak.cz/", "https://www.facebook.com/restseberak", "https://www.instagram.com/restauraceseberak"],
+    "priceRange": "50 až 120 Kč"
+  },
+  "sources": [
+    { "nazev": "Restaurace a sportovní areál Šeberák", "url": "https://www.seberak.cz/" },
+    { "nazev": "Pražská příroda: Šeberák", "url": "https://www.praha-priroda.cz/vodni-plochy-a-potoky/vodni-plochy-dle-katastru/kunratice/seberak/" },
+    { "nazev": "Hygienická stanice hl. m. Prahy", "url": "https://www.hygpraha.cz/koupaliste-seberak/" },
+    { "nazev": "Profil vod ke koupání Šeberák (MZe)", "url": "https://mze.gov.cz/public/portal/mze/-q356833---Oqbccoop/koupaliste-seberak" },
+    { "nazev": "Kudy z nudy", "url": "https://www.kudyznudy.cz/aktivity/areal-seberak" },
+    { "nazev": "Koupani.cz", "url": "https://koupani.cz/koupaliste-bazeny/seberak-praha" },
+    { "nazev": "IDOS: odjezdy ze zastávky Šeberák", "url": "https://idos.cz/pid/odjezdy/" }
+  ]
+}
