@@ -138,14 +138,35 @@
         "items": [
           "jezero-milada",
           "jezero-most",
-          ["zbytkova-jama-dolu-barbora", "Barbora"],
-          ["zbytkova-jama-dolu-benedikt", "Benedikt"],
+          [
+            "zbytkova-jama-dolu-barbora",
+            "Barbora"
+          ],
+          [
+            "zbytkova-jama-dolu-benedikt",
+            "Benedikt"
+          ],
           "kamencove-jezero",
-          ["vn-vrbensky-kemp-matylda", "Matylda"],
-          ["prirodni-koupaliste-osek", "Osek"],
-          ["vn-nechranice-tusimice", "Nechranice"],
-          ["rybnik-chmelar-hlavni-plaz", "Chmelař"],
-          ["zbytkova-jama-dolu-varvazov", "Varvažov"]
+          [
+            "vn-vrbensky-kemp-matylda",
+            "Matylda"
+          ],
+          [
+            "prirodni-koupaliste-osek",
+            "Osek"
+          ],
+          [
+            "vn-nechranice-tusimice",
+            "Nechranice"
+          ],
+          [
+            "rybnik-chmelar-hlavni-plaz",
+            "Chmelař"
+          ],
+          [
+            "zbytkova-jama-dolu-varvazov",
+            "Varvažov"
+          ]
         ]
       },
       "html": "<p>Vodu odebírá v sezóně Krajská hygienická stanice Ústeckého kraje, obvykle jednou za dva týdny. Výsledek se hodnotí na stupnici 1 až 5, kde 1 a 2 znamenají vodu vhodnou ke koupání.</p><ul><li><strong>Jezera po dolech:</strong> Milada, Most, Barbora, Benedikt i Matylda měly v létě 2026 při všech odběrech stupeň 1 a za pět let jim vyhověly všechny rozbory. Jsou hluboká a nepřitéká do nich voda plná živin z polí, ze kterých se jinde množí sinice.</li><li><strong>Kamencové jezero:</strong> sinice tu nemají šanci kvůli kamenci ve vodě. Za pět let vyhovělo 100 % rozborů.</li><li><strong>Nechranice:</strong> většinu léta stupeň 1, na konci srpna 2026 se voda u Tušimic zhoršila na stupeň 3.</li><li><strong>Chmelař a Varvažov:</strong> slabší místa kraje. V roce 2026 měla voda převážně stupeň 2 a několikrát 3, za pět let vyhovělo jen 69 a 68 % rozborů.</li></ul><p>U Velkého Lučního rybníka v Chabařovicích a Žernoseckého jezera úřední rozbory nejsou. Víc o stupních kvality najdete v <a href=\"/kvalita-vody/\">průvodci kvalitou vody</a>.</p>"
@@ -162,8 +183,7 @@
             "hluboká a dlouhodobě čistá voda",
             "velké plochy, často zdarma",
             "voda se v létě prohřívá pomaleji"
-          ],
-          "examples": "<a href=\"/koupaliste/jezero-milada/\">Milada</a>, <a href=\"/koupaliste/jezero-most/\">Most</a>, <a href=\"/koupaliste/zbytkova-jama-dolu-barbora/\">Barbora</a> a <a href=\"/koupaliste/zbytkova-jama-dolu-varvazov/\">Varvažov</a>"
+          ]
         },
         {
           "icon": "leaf",
@@ -173,8 +193,7 @@
             "mělčí a v létě teplejší voda",
             "pláže u kempů a vesnic",
             "v horkém srpnu riziko zhoršení"
-          ],
-          "examples": "<a href=\"/koupaliste/vn-nechranice-tusimice/\">Nechranice</a>, <a href=\"/koupaliste/rybnik-chmelar-hlavni-plaz/\">Chmelař</a>, <a href=\"/koupaliste/chlumecky-rybnik/\">Chlumecký rybník</a> a <a href=\"/koupaliste/prirodni-koupaliste-osek/\">Osek</a>"
+          ]
         }
       ]
     },
@@ -185,10 +204,22 @@
       "visual": {
         "kind": "tickets",
         "items": [
-          ["jezero-most", "Most, pláže i pro psy"],
-          ["jezero-milada", "u Ústí nad Labem"],
-          ["vn-vrbensky-kemp-matylda", "u autodromu Most"],
-          ["vn-nechranice-tusimice", "pláž 4,7 km"]
+          [
+            "jezero-most",
+            "Most, pláže i pro psy"
+          ],
+          [
+            "jezero-milada",
+            "u Ústí nad Labem"
+          ],
+          [
+            "vn-vrbensky-kemp-matylda",
+            "u autodromu Most"
+          ],
+          [
+            "vn-nechranice-tusimice",
+            "pláž 4,7 km"
+          ]
         ]
       },
       "html": "<p>Bez vstupného se v Ústeckém kraji koupe hlavně na velkých jezerech po těžbě. Jezero Most a Milada jsou volně přístupné, Matylda u Mostu je otevřená zdarma celý rok. Zdarma je i dlouhá pláž u Tušimic na Nechranické přehradě.</p><p>Plavčík na volných plážích není a na Miladu se nesmí autem, počítejte tedy s cestou pěšky nebo na kole od parkoviště.</p>"
@@ -202,10 +233,26 @@
         "icon": "child",
         "title": "Kam s malými dětmi",
         "items": [
-          ["kamencove-jezero", "teplá voda bez sinic a zoopark vedle", "sun"],
-          ["jezero-most", "dlouhé pláže a autobus až k vodě", "wave"],
-          ["rybnik-chmelar-hlavni-plaz", "písčitá pláž, loďky a minigolf", "boat"],
-          ["zbytkova-jama-dolu-varvazov", "pozvolný vstup z písčité pláže", "leaf"]
+          [
+            "kamencove-jezero",
+            "teplá voda bez sinic a zoopark vedle",
+            "sun"
+          ],
+          [
+            "jezero-most",
+            "dlouhé pláže a autobus až k vodě",
+            "wave"
+          ],
+          [
+            "rybnik-chmelar-hlavni-plaz",
+            "písčitá pláž, loďky a minigolf",
+            "boat"
+          ],
+          [
+            "zbytkova-jama-dolu-varvazov",
+            "pozvolný vstup z písčité pláže",
+            "leaf"
+          ]
         ]
       },
       "html": "<p>S malými dětmi se nejvíc vyplatí Kamencové jezero v Chomutově. Voda se rychle prohřeje, nejsou v ní sinice a po koupání můžete do zooparku hned vedle.</p><p>Na jezeře Most jsou dlouhé pláže a městský autobus vás doveze až k vodě. Chmelař u Úštěku má písčitou pláž, půjčovnu loděk a minigolf. Plavčíka ale většina míst v kraji nemá, děti proto nespouštějte z očí.</p>"
@@ -219,10 +266,26 @@
         "icon": "paw",
         "title": "Místa, kam smí pes",
         "items": [
-          ["jezero-most", "vlastní pláže pro pejskaře", "paw"],
-          ["zbytkova-jama-dolu-barbora", "samostatná psí pláž", "paw"],
-          ["rybnik-chmelar-hlavni-plaz", "druhá pláž pro psy", "paw"],
-          ["jezero-milada", "jen mimo hlavní, Trmickou a Roudnickou pláž", "paw"]
+          [
+            "jezero-most",
+            "vlastní pláže pro pejskaře",
+            "paw"
+          ],
+          [
+            "zbytkova-jama-dolu-barbora",
+            "samostatná psí pláž",
+            "paw"
+          ],
+          [
+            "rybnik-chmelar-hlavni-plaz",
+            "druhá pláž pro psy",
+            "paw"
+          ],
+          [
+            "jezero-milada",
+            "jen mimo hlavní, Trmickou a Roudnickou pláž",
+            "paw"
+          ]
         ]
       },
       "html": "<p>Se psem se v Ústeckém kraji vykoupete líp než v Praze. Jezero Most má pro pejskaře vlastní pláže a na Barboře i Chmelaři najdete pláž, kam psi smějí.</p><p>Na Miladě platí na hlavní, Trmické a Roudnické pláži zákaz psů, výjimku mají jen asistenční psi. Do areálu Kamencového jezera psi nesmějí. Pravidla se mohou změnit, proto si je před cestou ověřte u provozovatele.</p>"
@@ -235,7 +298,9 @@
           "slug": "jezero-most",
           "title": "Jezero Most",
           "mode": "bus",
-          "lines": ["16"],
+          "lines": [
+            "16"
+          ],
           "text": "Městská linka 16 jezdí od roku 2021 až k plážím jezera."
         },
         {
@@ -263,13 +328,34 @@
       },
       "html": "<p>Z Ústí nad Labem to máte k vodě blízko. Nejbližší jsou Milada a Chlumecký rybník, kde za pět let vyhověly všechny rozbory.</p>",
       "items": [
-        ["jezero-milada", "Chabařovice a Trmice"],
-        ["chlumecky-rybnik", "Chlumec"],
-        ["velky-lucni-rybnik-chabarovice", "Chabařovice"],
-        ["zbytkova-jama-dolu-varvazov", "Telnice"],
-        ["zernosecke-jezero", "Píšťany u Lovosic"],
-        ["zbytkova-jama-dolu-barbora", "Oldřichov u Teplic"],
-        ["prirodni-koupaliste-osek", "Osek u Teplic"]
+        [
+          "jezero-milada",
+          "Chabařovice a Trmice"
+        ],
+        [
+          "chlumecky-rybnik",
+          "Chlumec"
+        ],
+        [
+          "velky-lucni-rybnik-chabarovice",
+          "Chabařovice"
+        ],
+        [
+          "zbytkova-jama-dolu-varvazov",
+          "Telnice"
+        ],
+        [
+          "zernosecke-jezero",
+          "Píšťany u Lovosic"
+        ],
+        [
+          "zbytkova-jama-dolu-barbora",
+          "Oldřichov u Teplic"
+        ],
+        [
+          "prirodni-koupaliste-osek",
+          "Osek u Teplic"
+        ]
       ],
       "note": "Vzdálenost vzdušnou čarou od centra Ústí nad Labem."
     }
