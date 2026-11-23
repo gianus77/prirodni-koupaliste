@@ -34,10 +34,10 @@
           "text": "Biotop v Praze 4 má koupací jezero o rozloze 5 570 m², plaveckou část hlubokou až 3,25 m a neplaveckou do 1 m. Pro nejmenší je tu brouzdaliště. Na Lhotku se jezdí autobusem, parkovacích míst je u areálu málo."
         },
         {
-          "slug": "koupaliste-ve-volne-prirode-motol-molo",
+          "slug": "koupaliste-motol",
           "title": "Přírodní koupaliště Motol",
           "fee": "zdarma",
-          "text": "Rybník pod Motolskou nemocnicí má písečné dno, u hráze hloubku asi 3 metry a plavčíka. V sezóně 2026 byl vstup zdarma, protože se stavělo nové zázemí."
+          "text": "Rybník pod Motolskou nemocnicí má písčité dno, u hráze hloubku asi 2,5 metru a plavčíka. V sezóně 2026 byl vstup zdarma, protože se stavělo nové zázemí."
         },
         {
           "slug": "hostivarska-prehrada",
@@ -85,7 +85,7 @@
         "caption": "Podíl rozborů ve stupni 1 nebo 2",
         "items": [
           "biotop-radotin",
-          "koupaliste-ve-volne-prirode-motol-molo",
+          "koupaliste-motol",
           "koupaliste-lhotka",
           [
             "hostivarska-prehrada",
@@ -121,7 +121,7 @@
             "často levnější nebo zdarma",
             "v horkém létě riziko sinic"
           ],
-          "examples": "<a href=\"/koupaliste/koupaliste-seberak-plaz-u-mola/\">Šeberák</a>, <a href=\"/koupaliste/hostivarska-prehrada/\">Hostivař</a>, <a href=\"/koupaliste/koupaliste-ve-volne-prirode-motol-molo/\">Motol</a> a <a href=\"/koupaliste/koupaliste-dzban/\">Džbán</a>"
+          "examples": "<a href=\"/koupaliste/koupaliste-seberak-plaz-u-mola/\">Šeberák</a>, <a href=\"/koupaliste/hostivarska-prehrada/\">Hostivař</a>, <a href=\"/koupaliste/koupaliste-motol/\">Motol</a> a <a href=\"/koupaliste/koupaliste-dzban/\">Džbán</a>"
         }
       ]
     },
@@ -141,7 +141,7 @@
             "Vltava, Braník"
           ],
           [
-            "koupaliste-ve-volne-prirode-motol-molo",
+            "koupaliste-motol",
             "zdarma v sezóně 2026"
           ]
         ]
@@ -168,7 +168,7 @@
             "drop"
           ],
           [
-            "koupaliste-ve-volne-prirode-motol-molo",
+            "koupaliste-motol",
             "plavčík, dětský koutek a písečné dno",
             "buoy"
           ],

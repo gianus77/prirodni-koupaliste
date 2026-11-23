@@ -168,7 +168,7 @@ export function renderPlace(s, P, h) {
       <p class="pl-chip" data-live-chip><span class="pl-live-dot"></span><span data-live-chiptext>Zjišťuji, jestli je otevřeno</span></p>
       <div class="d-actions">
         ${ext(h.gmaps, `${icon('nav')}Navigovat`, 'btn btn-accent')}
-        ${P.schema?.sameAs?.[0] ? ext(P.schema.sameAs[0], `${icon('map')}Web provozovatele`, 'btn btn-glass') : ''}
+        ${P.schema?.sameAs?.[0] ? ext(P.schema.sameAs[0], /facebook\.com/.test(P.schema.sameAs[0]) ? `${icon('share')}Facebook koupaliště` : `${icon('map')}Web provozovatele`, 'btn btn-glass') : ''}
         <button class="btn btn-glass" type="button" data-fav="${s.slug}">${icon('heart')}<span>Uložit</span></button>
         <button class="btn btn-glass" type="button" data-share>${icon('share')}Sdílet</button>
       </div>

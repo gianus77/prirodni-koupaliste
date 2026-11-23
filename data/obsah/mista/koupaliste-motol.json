@@ -1,0 +1,173 @@
+{
+  "id": 84084,
+  "h1": "Koupaliště Motol",
+  "eyebrow": "Přírodní koupaliště · Praha 5, Motol",
+  "weatherWhere": "v Motole",
+  "faqName": "koupališti Motol",
+  "nearbyH2": "Další koupání v okolí Motola",
+  "lead": "Koupaliště Motol je přírodní koupaliště na prostředním z Motolských rybníků, schované v zeleni pod Fakultní nemocnicí v Motole. Rybník napájí Motolský potok, má písčité dno a hloubku do 2,5 m a voda tu patří dlouhodobě k nejčistším v Praze. Areál se právě přestavuje, přesto v létě 2026 fungoval a vstup byl zdarma.",
+  "updated": "2026-11-23",
+  "keywords": {
+    "primary": "koupaliště Motol",
+    "secondary": ["přírodní koupaliště Motol", "koupaliště Motol rekonstrukce", "koupaliště Motol 2026", "koupaliště Motol vstupné", "koupaliště Motol ceník", "koupaliště Motol otevírací doba", "koupaliště Motol kvalita vody", "koupaliště Motol parkování", "koupaliště Motol aktuálně", "koupaliště Motol recenze", "koupaliště Motol fotky"]
+  },
+  "kpis": [
+    { "kind": "quality" },
+    { "icon": "ticket", "value": "0", "unit": "Kč", "label": "vstup v sezóně 2026 během stavby", "href": "#vstupne" },
+    { "icon": "depth", "value": "2,5", "unit": "m", "label": "největší hloubka u hráze, písčité dno", "href": "#rybnik" },
+    { "icon": "wave", "value": "15 000", "unit": "m²", "label": "plocha rybníka", "href": "#rybnik" },
+    { "icon": "buoy", "value": "ano", "unit": "", "label": "u vody hlídá plavčík", "href": "#deti" }
+  ],
+  "status": {
+    "pool": [],
+    "offTitle": "Mimo sezónu, areál se přestavuje",
+    "offText": "Koupaliště je otevřené v létě, zhruba od května do září. Termín sezóny 2027 zatím není oznámený."
+  },
+  "links": [
+    { "icon": "list", "label": "Projekt rekonstrukce", "sub": "Pražská příroda, web města", "url": "https://www.praha-priroda.cz/vodni-plochy-a-potoky/vodni-plochy-dle-katastru/motol/motolsky-rybnik-r2/koupaliste-motol/" },
+    { "icon": "flask", "label": "Rozbory vody", "sub": "Hygienická stanice hl. m. Prahy", "url": "https://www.hygpraha.cz/rybnik-motol/" },
+    { "icon": "share", "label": "Facebook koupaliště", "sub": "aktuality provozovatele", "url": "https://www.facebook.com/people/P%C5%99%C3%ADrodn%C3%AD-koupalist%C4%9B-Motol/100066720653725/" },
+    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=P%C5%99%C3%ADrodn%C3%AD+koupali%C5%A1t%C4%9B+Motol" }
+  ],
+  "sections": [
+    {
+      "type": "cards",
+      "id": "rekonstrukce",
+      "nav": "Rekonstrukce",
+      "icon": "calendar",
+      "h2": "Rekonstrukce koupaliště Motol: co se staví a co přinese",
+      "html": "<p>Šedesát let staré budovy koupaliště dosloužily, a tak město jako vlastník areálu nechává postavit nové zázemí. Stavební povolení bylo vydané v roce 2023, staré objekty se měly bourat na podzim 2024 a stavba pokračovala i během sezóny 2026. Koupaliště přitom zůstalo otevřené. Plán s celoročním wellness vzbudil u části veřejnosti kritiku, město slibuje, že přírodní ráz rybníka zůstane zachovaný.</p>",
+      "cards": [
+        { "icon": "check", "title": "Co nové zázemí přinese", "text": "Jedna budova zasazená do svahu pod Zahradníčkovou ulicí nahradí všechny staré objekty.", "points": ["toalety, převlékárny, sprchy a ošetřovna", "občerstvení s jídelnou", "v patře celoroční kavárna a wellness se saunami", "parkoviště pro 20 aut u vchodu"] },
+        { "icon": "child", "title": "Co se změní u vody", "text": "Areál zůstane travnatý a stinný, přibydou prvky hlavně pro rodiny s dětmi.", "points": ["suché hřiště s pískovištěm a mokré hřiště s vodními prvky", "nové dřevěné molo se zábradlím", "širší pozvolný vstup do vody", "nudistická část oddělená živými ploty"] }
+      ]
+    },
+    {
+      "type": "prices",
+      "id": "vstupne",
+      "nav": "Vstupné",
+      "h2": "Vstupné: v sezóně 2026 zdarma",
+      "html": "<p>Během stavby nového zázemí byl v sezóně 2026 vstup na koupaliště zdarma. K dispozici byly toalety a od června i občerstvení. Jaké bude vstupné po rekonstrukci, zatím nikdo neoznámil. Město jako investor jen slibuje, že vstupné nebude neúměrně vysoké.</p>",
+      "tabs": [
+        {
+          "label": "Sezóna 2026",
+          "cols": ["Kdo", "Cena"],
+          "rows": [["Dospělí", "zdarma"], ["Děti", "zdarma"]],
+          "note": "Vstup zdarma platil po dobu stavby. Na sezónu 2027 vstupné zatím oznámené není."
+        },
+        {
+          "label": "Ceník do roku 2025",
+          "cols": ["Kdo", "Cena"],
+          "rows": [["Dospělý", "140 Kč"], ["Děti", "80 Kč"], ["Vstup od 17 hodin", "70 Kč"]],
+          "note": "Orientační ceny z let před rekonstrukcí, pro představu."
+        }
+      ],
+      "source": "Pražská příroda, <a href=\"https://www.praha-priroda.cz/vodni-plochy-a-potoky/vodni-plochy-dle-katastru/motol/motolsky-rybnik-r2/koupaliste-motol/\" target=\"_blank\" rel=\"noopener\">Zůstane koupaliště v sezóně 2026 v provozu?</a>"
+    },
+    {
+      "type": "hours",
+      "id": "oteviraci-doba",
+      "nav": "Otevírací doba",
+      "h2": "Otevírací doba koupaliště Motol",
+      "html": "<p>Koupaliště je otevřené v létě, obvykle od května do září, denně od 9.30 do 20 hodin. Po rekonstrukci má část areálu, kavárna a wellness se saunami, fungovat celoročně.</p>",
+      "rows": [
+        { "label": "Koupací sezóna", "time": "denně 9.30 až 20 hodin", "icon": "sun" },
+        { "label": "Mimo sezónu", "time": "koupaliště zavřené, probíhá stavba", "icon": "temp" }
+      ],
+      "note": "Otevírací doba a začátek sezóny 2027 zatím nejsou oznámené. Aktuality zveřejňuje provozovatel na Facebooku."
+    },
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Kvalita vody na koupališti Motol: dlouhodobě čistá, srpen 2026 výjimka",
+      "html": "<p>Motol má jednu z nejčistších vod v Praze. Rybník napájí Motolský potok a celé jeho povodí patří městu, takže sem nepřitéká znečištění z obcí za Prahou, jak se to stává jinde. Za posledních pět sezón vyhovělo {reliability} % rozborů, v letech 2021 a 2024 měla voda pokaždé stupeň 1 nebo 2.</p><p>Konec léta 2026 byl ale výjimkou. {seasonVerdict} Při odběru 10. srpna hygienici hodnotili vodu stupněm 4, tedy nevhodná ke koupání, a 1. září stupněm 3. Starší texty o tom, že tu byla „nejkvalitnější voda v Praze“, proto berte s rezervou a před koupáním se podívejte na poslední odběr výše.</p>",
+      "temp": "<p><b>Teplotu vody</b> nikdo nezveřejňuje. Rybník je mělký a do 2,5 m, takže se v létě prohřeje rychleji než hluboké nádrže.</p>"
+    },
+    {
+      "type": "cards",
+      "id": "rybnik",
+      "nav": "Rybník a pláž",
+      "icon": "wave",
+      "h2": "Rybník, pláž a stín: co vás v Motole čeká",
+      "html": "<p>Koupaliště je schované v údolí za keři a stromy, kousek od sídliště Homolka. Přes ruch kolem nemocnice tu působí skoro jako na vesnici.</p>",
+      "stats": [["15 000 m²", "plocha rybníka"], ["2,5 m", "u hráze"], ["písčité", "dno"], ["14 dní", "interval rozborů"]],
+      "cards": [
+        { "icon": "drop", "title": "Rybník", "text": "Prostřední ze tří Motolských rybníků. Dno je písčité a pozvolna klesá od severozápadního břehu k hrázi na východě.", "points": ["voda protéká z Motolského potoka", "pozvolný vstup do vody", "nejhlubší místo u hráze asi 2,5 m"] },
+        { "icon": "sun", "title": "Pláž a zázemí", "text": "Travnatá pláž obklopená vzrostlou zelení, takže stín najdete i v poledne.", "points": ["venkovní sprchy s pitnou vodou", "převlékací kabiny a WC", "občerstvení, stolní tenis a volejbal", "plavčík u vody"] }
+      ]
+    },
+    {
+      "type": "html",
+      "id": "nudaplaz",
+      "nav": "Nudistická pláž",
+      "icon": "leaf",
+      "h2": "Nudistická pláž v Motole",
+      "html": "<p>Pravá část travnaté pláže je vyhrazená nudistům a vstupuje se do ní stejně jako na hlavní pláž, stačí běžná vstupenka. Po rekonstrukci má být nudistická část oddělená živými ploty a novými dřevěnými lávkami, aby měla víc soukromí. Další nudistickou pláž v Praze najdete na <a href=\"/koupaliste/hostivarska-prehrada/\">Hostivařské přehradě</a>.</p>"
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi a psem",
+      "h2": "Koupaliště Motol s dětmi a se psem",
+      "html": "<p>Motol je pro malé děti jedno z nejvhodnějších koupališť v Praze. Voda je mělká, dno písčité s pozvolným vstupem a u vody hlídá plavčík. Po rekonstrukci přibude suché hřiště s pískovištěm a mokré hřiště s vodními prvky. Pravidla pro psy provozovatel ani město nikde neuvádějí, před návštěvou se proto raději zeptejte přímo na místě.</p>",
+      "points": ["mělká voda a písčité dno", "plavčík u vody", "v sezóně 2026 vstup zdarma i pro děti", "stín pod stromy"]
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se na koupaliště Motol dostat a kde zaparkovat",
+      "html": "<p>Jediný vstup do areálu je z ulice Zahradníčkova, na západním konci Fakultní nemocnice v Motole. Autobusová zastávka je hned u vchodu.</p>",
+      "address": "Zahradníčkova, 150 00 Praha 5, Motol",
+      "tabs": [
+        { "mode": "bus", "label": "Autobusem", "lines": [], "text": "Autobus staví přímo u vchodu ze Zahradníčkovy ulice. Nejrychlejší spojení z vaší zastávky najdete v aplikaci PID Lítačka nebo na IDOS." },
+        { "mode": "car", "label": "Autem", "lines": [], "text": "Vjezd do areálu je jen pro služební a záchranná vozidla. Po rekonstrukci má u vchodu vzniknout parkoviště pro 20 aut. Do té doby počítejte s parkováním v okolních ulicích u sídliště Homolka." },
+        { "mode": "bike", "label": "Pěšky", "lines": [], "text": "Navigujte na vchod ze Zahradníčkovy ulice u sídliště Homolka. Do areálu se vchází jen tudy, vjezd je vyhrazený služebním vozům." }
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Motol, nebo Radotín",
+      "icon": "wave",
+      "h2": "Koupaliště Motol, nebo Biotop Radotín?",
+      "html": "<p>Obě místa mají v Praze pověst čisté vody a obě se hodí pro rodiny. Motol je přírodní rybník napájený potokem, ve stínu stromů a s nudistickou pláží, Radotín je biotop s vodou čištěnou rostlinami, větším zázemím a parkovištěm.</p>",
+      "other": "312893",
+      "rows": [
+        ["Vstupné", "2026 zdarma", "200 Kč celý den"],
+        ["Voda", "rybník napájený potokem", "biotop čištěný rostlinami"],
+        ["Hloubka", "do 2,5 m, písčité dno", "0,4 až 3,25 m"],
+        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
+        ["Nudistická pláž", "ano", "ne"],
+        ["Parkování", "zatím v okolních ulicích", "55 míst u areálu"],
+        ["V zimě", "po rekonstrukci kavárna a sauny", "sauna a vířivka"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kolik stojí vstup na koupaliště Motol?", "V sezóně 2026 byl vstup zdarma, protože se v areálu staví nové zázemí. Dřív stál vstup pro dospělé 140 Kč. Vstupné po rekonstrukci zatím není oznámené."],
+    ["Probíhá na koupališti Motol rekonstrukce?", "Ano. Město staví novou budovu s toaletami, převlékárnami, občerstvením a v patře s celoroční kavárnou a wellness se saunami. Koupaliště během stavby v létě 2026 fungovalo."],
+    ["Bude koupaliště Motol otevřené v roce 2027?", "Termín sezóny 2027 zatím nikdo neoznámil. Sledujte Facebook koupaliště nebo stránku projektu na webu Pražská příroda."],
+    ["Jaká je kvalita vody na koupališti Motol?", "Dlouhodobě jedna z nejlepších v Praze, za pět let vyhovělo {reliability} % rozborů. V srpnu 2026 ale hygienici hodnotili vodu stupněm 4 (nevhodná ke koupání) a 1. září stupněm 3."],
+    ["Jakou otevírací dobu má koupaliště Motol?", "V létě denně od 9.30 do 20 hodin, sezóna obvykle trvá od května do září."],
+    ["Jak hluboký je rybník v Motole?", "Nejhlubší je u hráze, asi 2,5 m. Dno je písčité a pozvolna se svažuje, takže je u břehu mělko."],
+    ["Je na koupališti Motol nudistická pláž?", "Ano, pravá část travnaté pláže je vyhrazená nudistům a platí pro ni stejná vstupenka."],
+    ["Je koupaliště Motol vhodné pro malé děti?", "Ano. Voda je mělká, dno písčité s pozvolným vstupem a u vody hlídá plavčík. Po rekonstrukci přibudou dětská hřiště."],
+    ["Můžu na koupaliště Motol se psem?", "Pravidla pro psy provozovatel ani město nezveřejňují. Než psa vezmete, zeptejte se raději přímo u vchodu."],
+    ["Kde se dá u koupaliště Motol zaparkovat?", "Zatím v okolních ulicích u sídliště Homolka, vjezd do areálu je jen pro služební vozy. Po rekonstrukci má u vchodu vzniknout parkoviště pro 20 aut."],
+    ["Jak se na koupaliště Motol dostanu MHD?", "Autobusem, zastávka je přímo u vchodu ze Zahradníčkovy ulice na západním konci nemocnice Motol. Spojení najdete v aplikaci PID Lítačka."],
+    ["Má koupaliště Motol oficiální web?", "Aktuality zveřejňuje provozovatel na Facebooku a informace o rekonstrukci město na webu Pražská příroda. Dříve uváděná doména koupalistemotol.cz dnes přesměrovává na cizí stránku, nedoporučujeme ji otevírat."]
+  ],
+  "schema": {
+    "address": { "streetAddress": "Zahradníčkova", "postalCode": "150 00", "addressLocality": "Praha 5, Motol", "addressRegion": "Hlavní město Praha" },
+    "sameAs": ["https://www.facebook.com/people/P%C5%99%C3%ADrodn%C3%AD-koupalist%C4%9B-Motol/100066720653725/"]
+  },
+  "sources": [
+    { "nazev": "Pražská příroda: Koupaliště Motol", "url": "https://www.praha-priroda.cz/vodni-plochy-a-potoky/vodni-plochy-dle-katastru/motol/motolsky-rybnik-r2/koupaliste-motol/" },
+    { "nazev": "Hygienická stanice hl. m. Prahy", "url": "https://www.hygpraha.cz/rybnik-motol/" },
+    { "nazev": "Prague City Tourism", "url": "https://prague.eu/cs/objevujte/prirodni-koupaliste-motol/" },
+    { "nazev": "Kudy z nudy", "url": "https://www.kudyznudy.cz/aktivity/prirodni-koupaliste-motol-v-praze" },
+    { "nazev": "Wikipedie: Koupaliště Motol", "url": "https://cs.wikipedia.org/wiki/Koupali%C5%A1t%C4%9B_Motol" }
+  ]
+}

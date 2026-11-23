@@ -333,19 +333,23 @@
     "parking": "Velké placené parkoviště u vstupu"
   },
   "84084": {
-    "displayName": "Přírodní koupaliště Motol",
+    "displayName": "Koupaliště Motol",
+    "slug": "koupaliste-motol",
+    "oldSlugs": [
+      "koupaliste-ve-volne-prirode-motol-molo"
+    ],
     "overeno": true,
-    "overenoDatum": "2026-11-19",
+    "overenoDatum": "2026-11-23",
     "photo": "File:Rybník Motol, koupaliště.jpg",
     "photoAlt": "Travnatá pláž svažující se k rybníku na přírodním koupališti Motol v Praze 5",
-    "seoTitle": "Motol koupaliště: vstup zdarma, plavčík a kvalita vody",
-    "seoDescription": "Přírodní koupaliště Motol v Praze 5: v sezóně 2026 vstup zdarma, písečné dno, plavčík a dětský koutek. Podívejte se na rozbory vody za 5 let.",
-    "description": "Přírodní koupaliště Motol leží v údolí pod Motolskou nemocnicí v Praze 5. Rybník má plochu 4 100 m², písečné dno a u hráze hloubku asi 3 m. Na bezpečnost dohlíží plavčík a pravá část travnaté pláže slouží nudistům.",
+    "seoTitle": "Koupaliště Motol: rekonstrukce, vstup zdarma a kvalita vody",
+    "seoDescription": "Jedete na koupaliště Motol? Co přinese rekonstrukce, vstupné a otevírací doba, rozbory vody, nudistická pláž, plavčík a jak se k rybníku dostat.",
+    "description": "Koupaliště Motol je přírodní koupaliště na prostředním z Motolských rybníků pod nemocnicí v Praze 5. Rybník má plochu asi 15 000 m², písčité dno a hloubku do 2,5 m. Areál se přestavuje, v sezóně 2026 byl vstup zdarma.",
     "fee": "V sezóně 2026 zdarma, dříve 140 Kč",
     "feeDetail": "Vstup byl zdarma kvůli stavbě nového zázemí se saunami. V předchozích letech stálo vstupné 140 Kč, děti 80 Kč, od 17 hodin 70 Kč.",
     "hours": "Květen až září denně od 9.30 do 20 hodin",
-    "depth": "u hráze asi 3 m",
-    "bottom": "písečné dno, plocha 4 100 m²",
+    "depth": "u hráze asi 2,5 m",
+    "bottom": "písčité dno, plocha asi 15 000 m²",
     "amenities": [
       "wc",
       "sprchy",
@@ -355,6 +359,10 @@
       "nudi"
     ],
     "sources": [
+      {
+        "nazev": "Pražská příroda: Koupaliště Motol",
+        "url": "https://www.praha-priroda.cz/vodni-plochy-a-potoky/vodni-plochy-dle-katastru/motol/motolsky-rybnik-r2/koupaliste-motol/"
+      },
       {
         "nazev": "Prague City Tourism (prague.eu)",
         "url": "https://prague.eu/cs/objevujte/prirodni-koupaliste-motol/"
