@@ -67,8 +67,9 @@
         {
           "slug": "chlumecky-rybnik",
           "title": "Chlumecký rybník",
-          "fee": "na webu neuvedeno",
-          "text": "Rybník o rozloze kolem 32 ha u Chlumce nedaleko Ústí nad Labem s písčitou pláží. Za posledních pět let tu vyhověly všechny rozbory vody."
+          "fee": "zdarma",
+          "text": "Nový rybník na okraji Chlumce, asi 5 km od Ústí nad Labem, vznikl zatopením bývalého hnědouhelného lomu. Má písčitou i travnatou pláž a od roku 2013 tu voda nebyla horší než stupeň 2.",
+          "typeLabel": "rybník po těžbě"
         },
         {
           "slug": "vn-nechranice-tusimice",

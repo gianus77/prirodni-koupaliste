@@ -1,0 +1,152 @@
+{
+  "id": 164866,
+  "h1": "Chlumecký rybník: koupaliště v Chlumci u Ústí nad Labem",
+  "eyebrow": "Rybník po těžbě uhlí · Chlumec, okres Ústí nad Labem",
+  "weatherWhere": "v Chlumci",
+  "faqName": "Chlumeckém rybníku",
+  "nearbyH2": "Další koupání v okolí Chlumce a Ústí nad Labem",
+  "lead": "Chlumecký rybník je koupání zdarma na východním okraji Chlumce, asi 5 km od Ústí nad Labem. Koupe se v Novém rybníku, který vznikl zatopením bývalého hnědouhelného lomu. Má písčitou i travnatou pláž s pozvolným vstupem a jednu z nejstálejších vod v kraji: od roku 2013 tu hygienici nenaměřili nic horšího než stupeň 2.",
+  "updated": "2026-11-23",
+  "keywords": {
+    "primary": "Chlumecký rybník",
+    "secondary": ["chlumec koupaliště", "koupaliště Chlumec", "Chlumec u Ústí nad Labem koupání", "Nový rybník Chlumec", "Chlumecký rybník kvalita vody", "koupání u Ústí nad Labem"]
+  },
+  "kpis": [
+    { "kind": "lastq" },
+    { "kind": "quality" },
+    { "icon": "ticket", "value": "0", "unit": "Kč", "label": "volný přístup celý rok", "href": "#plaz" },
+    { "icon": "wave", "value": "11", "pre": "asi", "unit": "ha", "label": "plocha Nového rybníka", "href": "#historie" },
+    { "icon": "bus", "value": "81", "unit": "bus", "label": "MHD z Hlavního nádraží v Ústí", "href": "#doprava" }
+  ],
+  "status": {
+    "pool": [],
+    "alwaysOpen": true,
+    "offTitle": "Volný břeh, přístupný celý rok",
+    "offText": "Hygienici vodu sledují v koupací sezóně, zhruba od poloviny května do konce srpna."
+  },
+  "bar": { "href": "#kvalita-vody", "icon": "drop", "label": "Stav vody" },
+  "links": [
+    { "icon": "flask", "label": "Rozbory vody", "sub": "Krajská hygienická stanice Ústeckého kraje", "url": "https://www.khsusti.cz/" },
+    { "icon": "bus", "label": "Odjezdy z Chlumce", "sub": "MHD Ústí nad Labem na IDOS", "url": "https://idos.cz/ustinadlabem/odjezdy/" },
+    { "icon": "map", "label": "Chlumecký rybník na Mapy.com", "sub": "mapa a hodnocení", "url": "https://mapy.com/cs/?q=Chlumeck%C3%BD%20rybn%C3%ADk" },
+    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=Chlumeck%C3%BD+rybn%C3%ADk+Chlumec" }
+  ],
+  "sections": [
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Kvalita vody: od roku 2013 bez jediného horšího rozboru",
+      "html": "<p>Krajská hygienická stanice odebírá vzorky z Chlumeckého rybníka v sezóně každých 14 dní, sleduje ho od roku {firstYear}. {seasonVerdict} V létě 2026 dostala voda sedmkrát nejlepší stupeň 1 a jednou, 29. června, stupeň 2. Za posledních pět sezón vyhovělo {reliability} % rozborů a od roku 2013 tu voda nikdy nespadla pod stupeň 2.</p><p>Rybník vznikl zatopením bývalého lomu a patří k nejstálejším koupacím vodám v kraji. Na konci léta se ale voda občas zakalí a dostane stupeň 2, tedy vhodná ke koupání se zhoršenými vlastnostmi.</p>",
+      "temp": "<p><b>Teplotu vody</b> u Chlumeckého rybníka nikdo neměří ani nezveřejňuje. Rybník se v létě prohřívá podobně jako ostatní stojaté vody v okolí Ústí.</p>"
+    },
+    {
+      "type": "cards",
+      "id": "plaz",
+      "nav": "Pláž a vstup",
+      "icon": "wave",
+      "h2": "Pláž a vstup: co u Chlumeckého rybníka najdete",
+      "html": "<p>Koupe se z volného břehu bez provozovatele, takže žádné vstupné ani otevírací doba. Pláž je zčásti písčitá a zčásti travnatá a do vody se vchází pozvolna. Zázemí tu ale žádné není, počítejte s vlastním pitím a odpadky si odneste.</p>",
+      "cards": [
+        { "icon": "check", "title": "Co tu je", "text": "Klidný rybník s volným přístupem na okraji města.", "points": ["písčitá i travnatá pláž", "pozvolný vstup do vody", "vstup zdarma, kdykoli", "restaurace s parkovištěm u příjezdové cesty"] },
+        { "icon": "cross", "title": "Co tu není", "text": "Počítejte s tím při plánování.", "negative": true, "points": ["WC a sprchy", "převlékárny", "plavčík", "půjčovna loděk"] }
+      ]
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se do Chlumce k rybníku dostat",
+      "html": "<p>Chlumec leží asi 5 km severozápadně od Ústí nad Labem a jezdí sem městská doprava. Rybník je na východním okraji města, u příjezdové cesty je restaurace s parkovištěm.</p>",
+      "address": "Nový rybník, Chlumec, okres Ústí nad Labem",
+      "tabs": [
+        { "mode": "bus", "label": "Autobusem", "lines": ["81"], "text": "Linka 81 MHD Ústí nad Labem jezdí z Hlavního nádraží a Divadla do Chlumce, ve všední den zhruba každých 15 až 30 minut. Ze zastávek v Chlumci dojdete k rybníku pěšky." },
+        { "mode": "car", "label": "Autem", "lines": [], "text": "Z Ústí nad Labem je to do Chlumce asi 5 km. Zaparkovat můžete u restaurace u příjezdové cesty k rybníku, kapacitu parkoviště nikdo nezveřejňuje." },
+        { "mode": "walk", "label": "Pěšky", "lines": [], "text": "Koupání se dá spojit s procházkou po žluté turistické značce, která obchází místa bitvy u Chlumce a pomníky z roku 1813." }
+      ]
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi a psem",
+      "h2": "Chlumecký rybník s dětmi a se psem",
+      "html": "<p>Pozvolný vstup z písčité pláže se dětem líbí, plavčík tu ale není a hloubku rybníka nikdo nezveřejňuje. Malé děti proto nespouštějte z očí. Zákaz psů tu nikdo nezveřejnil a podle starších zpráv se tu psi v létě chladí, na pláži ale mějte psa u sebe a ohleduplně k ostatním.</p>",
+      "points": ["pozvolný vstup z písčité pláže", "od roku 2013 voda vždy ve stupni 1 nebo 2", "bez plavčíka, děti jen pod dohledem", "žádný zveřejněný zákaz psů"]
+    },
+    {
+      "type": "story",
+      "id": "historie",
+      "nav": "Historie",
+      "icon": "calendar",
+      "h2": "Odkud se Chlumecký rybník vzal",
+      "html": "<p>Na východním okraji Chlumce se dřív těžilo hnědé uhlí. Po rekultivaci starých lomů tu vznikly dva rybníky: Zámecký a Nový. Zámecký rybník je soukromý rybářský revír, koupe se v Novém rybníku, který má podle mapy plochu zhruba 11 ha. V létě se o něj rybáři dělí s rekreanty.</p>",
+      "items": [
+        ["1126", "U Chlumce porazil kníže Soběslav I. vojsko německého krále Lothara III."],
+        ["1690 až 1691", "Na vrchu Horka vznikla barokní kaple Nejsvětější Trojice."],
+        ["1813", "Bitva u Chlumce: spojenecká vojska porazila Francouze generála Vandamma."],
+        ["19. století", "Rod Westphalenů tu těžil hnědé uhlí, kvůli dolům zanikly některé vesnice."],
+        ["po těžbě", "Rekultivací lomů vznikly Zámecký a Nový rybník."],
+        ["2008", "Hygienici začali vodu v Chlumeckém rybníku pravidelně sledovat."],
+        ["2013 až 2026", "Ani jeden rozbor horší než stupeň 2."]
+      ]
+    },
+    {
+      "type": "cards",
+      "id": "vylet",
+      "nav": "Výlet",
+      "icon": "pin",
+      "h2": "Výlet po koupání: bitva u Chlumce a kaple na Horce",
+      "html": "<p>Chlumec je známý hlavně bitvou z roku 1813, na kterou tu dodnes upomínají pomníky. Když vás koupání omrzí, je kam se projít.</p>",
+      "cards": [
+        { "icon": "pin", "title": "Jubilejní pomník bitvy", "text": "Pomník ke stému výročí bitvy u Chlumce z roku 1913 stojí na východním okraji města.", "points": ["další pomníky v Přestanově, Žandově a Stradově", "žlutá značka spojuje místa bitvy"] },
+        { "icon": "sun", "title": "Kaple na Horce", "text": "Barokní kaple Nejsvětější Trojice z let 1690 a 1691 na vrchu nad městem, vede k ní křížová cesta.", "points": ["stavba z konce 17. století", "pod kaplí je hrobka Westphalenů"] }
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Chlumec, nebo Milada",
+      "icon": "wave",
+      "h2": "Chlumecký rybník, nebo jezero Milada?",
+      "html": "<p>Obě místa leží pár kilometrů od Ústí nad Labem, obě jsou zdarma a obě mají dlouhodobě výbornou vodu. Chlumec je malý klidný rybník s parkováním u cesty. Milada je obří jezero s dlouhými plážemi, kam se ale nesmí autem.</p>",
+      "other": "1001444",
+      "rows": [
+        ["Vstup", "zdarma", "zdarma"],
+        ["Plocha", "asi 11 ha", "252 ha"],
+        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
+        ["Pláž", "písčitá i travnatá", "hlavní pláž 400 m"],
+        ["Autem", "parkoviště u restaurace", "do areálu se nesmí"],
+        ["MHD z Ústí", "autobus 81", "autobusy do Chabařovic"]
+      ]
+    },
+    {
+      "type": "html",
+      "id": "chlumec-nad-cidlinou",
+      "nav": "Chlumec nad Cidlinou",
+      "icon": "alert",
+      "h2": "Hledáte koupaliště Chlumec nad Cidlinou?",
+      "html": "<p>To je jiné místo. Chlumec nad Cidlinou leží v Královéhradeckém kraji a jeho městské koupaliště s kempem je bazén s upravovanou vodou, ne přírodní koupání. Ceník a otevírací dobu najdete na <a href=\"https://www.chlumecnc.cz/koupaliste-a-kemp\" target=\"_blank\" rel=\"noopener\">webu města Chlumec nad Cidlinou</a>. Tahle stránka je o Chlumeckém rybníku v Chlumci u Ústí nad Labem.</p>"
+    }
+  ],
+  "faq": [
+    ["Kde je Chlumecký rybník?", "Na východním okraji města Chlumec v okrese Ústí nad Labem, asi 5 km severozápadně od Ústí. Koupe se v Novém rybníku, sousední Zámecký rybník je soukromý rybářský revír."],
+    ["Platí se na Chlumeckém rybníku vstup?", "Ne. Jde o volný břeh bez provozovatele, koupat se můžete zdarma a kdykoli."],
+    ["Jaká je kvalita vody v Chlumeckém rybníku?", "Dlouhodobě výborná. Při posledním odběru měla voda stupeň {lastQ}, za pět let vyhovělo {reliability} % rozborů a od roku 2013 tu hygienici nenaměřili nic horšího než stupeň 2."],
+    ["Je u Chlumeckého rybníka WC nebo občerstvení?", "WC, sprchy ani převlékárny tu nejsou. U příjezdové cesty k rybníku je restaurace s parkovištěm."],
+    ["Můžu se na Chlumeckém rybníku koupat se psem?", "Zákaz psů tu nikdo nezveřejnil a psi se tu podle starších zpráv koupou. Na pláži mějte psa u sebe a ohleduplně k ostatním."],
+    ["Jak se do Chlumce dostanu z Ústí nad Labem?", "Linkou 81 MHD Ústí nad Labem z Hlavního nádraží nebo od Divadla, autem je to asi 5 km. Parkovat se dá u restaurace u příjezdové cesty."],
+    ["Je to koupaliště Chlumec nad Cidlinou?", "Ne. Chlumec nad Cidlinou je město v Královéhradeckém kraji s bazénovým koupalištěm. Chlumecký rybník leží v Chlumci u Ústí nad Labem."]
+  ],
+  "schema": {
+    "type": ["LakeBodyOfWater", "TouristAttraction"],
+    "free": true,
+    "address": { "addressLocality": "Chlumec", "addressRegion": "Ústecký kraj" }
+  },
+  "sources": [
+    { "nazev": "České hory: Koupaliště Chlumec", "url": "https://www.ceskehory.cz/koupaliste/koupaliste-chlumec.html" },
+    { "nazev": "E15: Rybník versus bazén (2010)", "url": "https://www.e15.cz/magazin/rybnik-versus-bazen-846401" },
+    { "nazev": "Wikipedie: Chlumec (okres Ústí nad Labem)", "url": "https://cs.wikipedia.org/wiki/Chlumec_(okres_%C3%9Ast%C3%AD_nad_Labem)" },
+    { "nazev": "IDOS: MHD Ústí nad Labem", "url": "https://idos.cz/ustinadlabem/odjezdy/" },
+    { "nazev": "OpenStreetMap: Nový rybník", "url": "https://www.openstreetmap.org/relation/4267141" }
+  ]
+}

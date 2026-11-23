@@ -392,6 +392,25 @@
     "mhd": "Autobus 15 – zastávka Chomoutov",
     "parking": "Parkoviště u jezera"
   },
+  "164866": {
+    "overeno": true,
+    "overenoDatum": "2026-11-23",
+    "seoTitle": "Chlumecký rybník: koupání zdarma v Chlumci u Ústí nad Labem",
+    "seoDescription": "Koupaliště Chlumec u Ústí nad Labem: Nový rybník s písčitou i travnatou pláží, vstup zdarma a voda, která od roku 2013 nepropadla u hygieniků.",
+    "description": "Nový rybník na východním okraji Chlumce u Ústí nad Labem vznikl zatopením bývalého hnědouhelného lomu. Má písčitou i travnatou pláž s pozvolným vstupem, koupe se zdarma a bez zázemí.",
+    "photoAlt": "Klidná hladina Chlumeckého rybníka s písčitým břehem a lesem na protějším břehu, koupání v Chlumci u Ústí nad Labem",
+    "nameLoc": "na Chlumeckém rybníku",
+    "fee": null,
+    "bottom": "písčitá a travnatá pláž, pozvolný vstup",
+    "mhd": "Autobus 81 MHD Ústí nad Labem do Chlumce",
+    "parking": "U restaurace u příjezdové cesty",
+    "sources": [
+      {
+        "nazev": "České hory: Koupaliště Chlumec",
+        "url": "https://www.ceskehory.cz/koupaliste/koupaliste-chlumec.html"
+      }
+    ]
+  },
   "166669": {
     "overeno": false,
     "description": "Pláž na levém břehu Brněnské přehrady, dostupná městskou lodní dopravou. Díky dlouhodobé sanaci je voda v posledních letech výrazně čistší.",
