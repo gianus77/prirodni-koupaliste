@@ -12,11 +12,11 @@
     "secondary": ["chlumec koupaliště", "koupaliště Chlumec", "Chlumec u Ústí nad Labem koupání", "Nový rybník Chlumec", "Chlumecký rybník kvalita vody", "koupání u Ústí nad Labem"]
   },
   "kpis": [
-    { "kind": "lastq" },
-    { "kind": "quality" },
-    { "icon": "ticket", "value": "0", "unit": "Kč", "label": "volný přístup celý rok", "href": "#plaz" },
-    { "icon": "wave", "value": "11", "pre": "asi", "unit": "ha", "label": "plocha Nového rybníka", "href": "#historie" },
-    { "icon": "bus", "value": "81", "unit": "bus", "label": "MHD z Hlavního nádraží v Ústí", "href": "#doprava" }
+    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
+    { "kind": "quality", "label": "rozborů za 5 let vyhovělo" },
+    { "icon": "ticket", "value": "0", "unit": "Kč", "label": "stojí vstup, přístup je volný celý rok", "href": "#plaz" },
+    { "icon": "wave", "value": "11", "pre": "asi", "unit": "ha", "label": "má plocha Nového rybníka", "href": "#historie" },
+    { "icon": "bus", "value": "81", "pre": "linka", "unit": "MHD", "label": "jezdí z Hlavního nádraží v Ústí", "href": "#doprava" }
   ],
   "status": {
     "pool": [],

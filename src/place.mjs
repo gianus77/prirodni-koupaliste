@@ -128,11 +128,11 @@ function kpis(P, s) {
   return `<div class="kpis pl-kpis">${P.kpis.map((k) => {
     if (k.kind === 'quality') {
       const r = s.reliability;
-      return `<a class="kpi kpi-rel" href="#kvalita-vody" style="--rc:${relColor(r)}"><span class="kpi-ring" style="--p:${r ?? 0}"><b><span data-count="${r ?? 0}">${r ?? 0}</span>&nbsp;%</b></span><span class="kpi-label">${icon('dropCheck')}čistá voda za 5 let</span></a>`;
+      return `<a class="kpi kpi-rel" href="#kvalita-vody" style="--rc:${relColor(r)}"><span class="kpi-ring" style="--p:${r ?? 0}"><b><span data-count="${r ?? 0}">${r ?? 0}</span>&nbsp;%</b></span><span class="kpi-label">${icon('dropCheck')}${k.label ? typo(esc(k.label)) : 'čistá voda za 5 let'}</span></a>`;
     }
     if (k.kind === 'lastq') {
       const Q = QUALITY[s.q];
-      return `<a class="kpi" href="#kvalita-vody"><span class="kpi-ic" style="background:color-mix(in srgb, ${Q.color} 16%, #fff);color:${Q.color}">${icon('dropCheck')}</span><span class="kpi-num">${s.q || '–'}<small> stupeň</small></span><span class="kpi-label">${esc(Q.short.toLowerCase())}, odběr ${fmtDate(s.lastDate)}</span></a>`;
+      return `<a class="kpi" href="#kvalita-vody"><span class="kpi-ic" style="background:color-mix(in srgb, ${Q.color} 16%, #fff);color:${Q.color}">${icon('dropCheck')}</span><span class="kpi-num">${s.q || '–'}<small> ${esc(k.unit || 'stupeň')}</small></span><span class="kpi-label">${k.label ? typo(esc(k.label.replace('{date}', fmtDate(s.lastDate)).replace('{q}', Q.short.toLowerCase()))) : `${esc(Q.short.toLowerCase())}, odběr ${fmtDate(s.lastDate)}`}</span></a>`;
     }
     if (k.kind === 'status') {
       return `<a class="kpi pl-kpi-status" href="#oteviraci-doba" data-live-kpi><span class="kpi-ic">${icon('calendar')}</span><span class="kpi-num kpi-num-sm" data-live-short>Otevírací doba</span><span class="kpi-label" data-live-kpi-sub>podle sezóny</span></a>`;
