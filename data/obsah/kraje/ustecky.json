@@ -1,0 +1,307 @@
+{
+  "keywords": {
+    "primary": "koupaliště Ústecký kraj",
+    "secondary": [
+      "koupání Ústecký kraj",
+      "přírodní koupaliště Ústecký kraj",
+      "přírodní koupání Ústecký kraj",
+      "jezera Ústecký kraj",
+      "venkovní koupaliště Ústecký kraj",
+      "zatopené lomy Ústecký kraj",
+      "koupání u Ústí nad Labem"
+    ]
+  },
+  "updated": "2026-11-23",
+  "title": "Koupaliště Ústecký kraj: kde se vykoupat v čistých jezerech",
+  "description": "Kde se v Ústeckém kraji vykoupat? Jezera Milada, Most a Barbora vznikla v bývalých dolech a v létě 2026 měla při každém rozboru výbornou vodu. Vyberte si.",
+  "h1": "Koupání v Ústeckém kraji: jezera, přehrady a přírodní koupaliště",
+  "intro": "<p>V Ústeckém kraji hygienici sledují 13 míst ke koupání v přírodě a dvě další přidáváme bez úředních rozborů. Nejčistší vodu mají jezera, která vznikla zatopením hnědouhelných dolů. Milada, Most, Barbora i Benedikt měly v létě 2026 při každém odběru nejlepší stupeň 1. Na jezeře Most, Miladě a Matyldě se navíc koupe zdarma. Aquaparky a bazény tu nenajdete, jde jen o koupání v přírodní vodě.</p>",
+  "sections": [
+    {
+      "type": "places",
+      "h2": "Přírodní koupaliště v Ústeckém kraji: jezera, přehrady i rybníky",
+      "html": "<p>Většina míst ke koupání na severozápadě Čech jsou jezera po těžbě uhlí, kamene nebo písku. Vedle nich se koupe na přehradě Nechranice, v nádrži Matylda u Mostu a v několika rybnících. Jezera Most a Milada jsou obrovské volně přístupné plochy, Barbora, Kamencové jezero a Chmelař mají areál se vstupným a zázemím.</p>",
+      "note": "Vstupné pro dospělého podle dostupných zdrojů. U údajů označených „asi“ pochází cena z roku 2021, ověřte ji na místě. Čistá voda: podíl rozborů ve stupni 1 nebo 2 za posledních pět let podle krajské hygienické stanice.",
+      "items": [
+        {
+          "slug": "jezero-milada",
+          "title": "Jezero Milada",
+          "fee": "zdarma",
+          "typeLabel": "jezero po dole",
+          "text": "Jezero mezi Ústím nad Labem a Chabařovicemi vzniklo zatopením dolu Chabařovice a veřejnosti se otevřelo v roce 2015. Má 252 ha, hloubku až 25 m a hlavní pláž dlouhou 400 m. Do areálu se nesmí autem."
+        },
+        {
+          "slug": "jezero-most",
+          "title": "Jezero Most",
+          "fee": "zdarma",
+          "typeLabel": "jezero po dole",
+          "text": "Jezero o rozloze 311 ha leží na místě starého Mostu, který ustoupil těžbě uhlí. Veřejnosti se otevřelo v září 2020, nejhlubší místo má 71 m. Jezdí sem městský autobus 16 a psi mají vlastní pláže."
+        },
+        {
+          "slug": "zbytkova-jama-dolu-barbora",
+          "title": "Jezero Barbora",
+          "fee": "asi 50 Kč",
+          "typeLabel": "jezero po dole",
+          "text": "Zatopený hnědouhelný důl u Oldřichova nedaleko Teplic s hlavní a Australskou pláží. U vody je kemp a parkoviště u hlavní pláže je placené a v létě se rychle plní."
+        },
+        {
+          "slug": "zbytkova-jama-dolu-benedikt",
+          "title": "Benedikt",
+          "fee": "na webu neuvedeno",
+          "typeLabel": "jezero po dole",
+          "text": "Zatopený důl v zalesněném údolí na jihovýchodním okraji Mostu. Areál provozují Technické služby města Mostu a je tu restaurace, bowling a ubytování v chatkách."
+        },
+        {
+          "slug": "kamencove-jezero",
+          "title": "Kamencové jezero",
+          "fee": "asi 50 Kč",
+          "text": "Jezero v Chomutově má vodu s vysokým obsahem kamence, takže v ní nežijí ryby ani sinice a rychle se prohřeje. Koupe se z písečné pláže, hned vedle je Podkrušnohorský zoopark. Sezóna začíná v květnu."
+        },
+        {
+          "slug": "vn-vrbensky-kemp-matylda",
+          "title": "Matylda u Mostu",
+          "fee": "zdarma",
+          "typeLabel": "vodní nádrž",
+          "text": "Nádrž u autodromu Most s kamenitou a písčitou pláží a betonovými moly. Vstup je zdarma celý rok, u vody je kemp a pumptracková dráha."
+        },
+        {
+          "slug": "chlumecky-rybnik",
+          "title": "Chlumecký rybník",
+          "fee": "na webu neuvedeno",
+          "text": "Rybník o rozloze kolem 32 ha u Chlumce nedaleko Ústí nad Labem s písčitou pláží. Za posledních pět let tu vyhověly všechny rozbory vody."
+        },
+        {
+          "slug": "vn-nechranice-tusimice",
+          "title": "Nechranice: Tušimice",
+          "fee": "zdarma",
+          "typeLabel": "přehrada",
+          "text": "Pláž na severním břehu velké přehrady na Ohři je podle úředního profilu dlouhá 4,7 km. Na konci srpna 2026 se tu voda zhoršila na stupeň 3."
+        },
+        {
+          "slug": "vn-nechranice-kemp-u-hraze",
+          "title": "Nechranice: kemp u hráze",
+          "fee": "na webu neuvedeno",
+          "typeLabel": "přehrada",
+          "text": "Koupání u kempu poblíž hráze Nechranické přehrady. Parkovat se dá u hráze a v kempech, přírodní pláže jsou i na jižním břehu u Vikletic."
+        },
+        {
+          "slug": "prirodni-koupaliste-osek",
+          "title": "Přírodní koupaliště Osek",
+          "fee": "na webu neuvedeno",
+          "text": "Koupaliště na Oseckém rybníku pod Krušnými horami, hned vedle autokempu Osek. Hygienici ho sledují od roku 2018 a v létě 2026 měla voda vždy stupeň 1."
+        },
+        {
+          "slug": "mikulasovice",
+          "title": "Mikulášovice",
+          "fee": "asi 30 Kč",
+          "text": "Přírodní koupaliště města Mikulášovice ve Šluknovském výběžku, nejsevernější místo ke koupání v kraji. Za posledních pět let tu vyhověly všechny rozbory vody."
+        },
+        {
+          "slug": "rybnik-chmelar-hlavni-plaz",
+          "title": "Rybník Chmelař",
+          "fee": "asi 30 Kč",
+          "text": "Rybník u Úštěku s písčitou pláží, kempem, půjčovnou loděk a minigolfem. Voda tu v létě 2026 měla stupeň 2 až 3, za pět let vyhovělo 69 % rozborů."
+        },
+        {
+          "slug": "zbytkova-jama-dolu-varvazov",
+          "title": "Varvažov",
+          "fee": "na webu neuvedeno",
+          "typeLabel": "zatopený lom",
+          "text": "Zatopený lom Oprám u silnice z Ústí nad Labem do Telnice s písčitou pláží a pozvolným vstupem do vody. Zázemí tu není a v červenci 2026 měla voda třikrát za sebou stupeň 3."
+        },
+        {
+          "slug": "velky-lucni-rybnik-chabarovice",
+          "title": "Velký Luční rybník",
+          "fee": "asi 20 Kč",
+          "rel": "bez úředních rozborů",
+          "text": "Přírodní koupaliště v Chabařovicích u autokempu s půjčovnou loděk a šlapadel, WC a sprchami. Kempaři se podle starších informací koupali zdarma. Hygienici vodu nesledují."
+        },
+        {
+          "slug": "zernosecke-jezero",
+          "title": "Žernosecké jezero",
+          "fee": "na webu neuvedeno",
+          "rel": "bez úředních rozborů",
+          "typeLabel": "pískovna",
+          "text": "Zatopená pískovna u Píšťan z 50. a 60. let s písčitými plážemi a marinou. Z Lovosic sem v sezóně jezdí přívoz. Hygienici vodu nesledují."
+        }
+      ]
+    },
+    {
+      "type": "zigzag",
+      "side": "left",
+      "h2": "Kvalita vody: proč mají jezera po dolech tak čistou vodu",
+      "visual": {
+        "kind": "bars",
+        "icon": "flask",
+        "title": "Čistá voda za posledních 5 let",
+        "caption": "Podíl rozborů ve stupni 1 nebo 2",
+        "items": [
+          "jezero-milada",
+          "jezero-most",
+          ["zbytkova-jama-dolu-barbora", "Barbora"],
+          ["zbytkova-jama-dolu-benedikt", "Benedikt"],
+          "kamencove-jezero",
+          ["vn-vrbensky-kemp-matylda", "Matylda"],
+          ["prirodni-koupaliste-osek", "Osek"],
+          ["vn-nechranice-tusimice", "Nechranice"],
+          ["rybnik-chmelar-hlavni-plaz", "Chmelař"],
+          ["zbytkova-jama-dolu-varvazov", "Varvažov"]
+        ]
+      },
+      "html": "<p>Vodu odebírá v sezóně Krajská hygienická stanice Ústeckého kraje, obvykle jednou za dva týdny. Výsledek se hodnotí na stupnici 1 až 5, kde 1 a 2 znamenají vodu vhodnou ke koupání.</p><ul><li><strong>Jezera po dolech:</strong> Milada, Most, Barbora, Benedikt i Matylda měly v létě 2026 při všech odběrech stupeň 1 a za pět let jim vyhověly všechny rozbory. Jsou hluboká a nepřitéká do nich voda plná živin z polí, ze kterých se jinde množí sinice.</li><li><strong>Kamencové jezero:</strong> sinice tu nemají šanci kvůli kamenci ve vodě. Za pět let vyhovělo 100 % rozborů.</li><li><strong>Nechranice:</strong> většinu léta stupeň 1, na konci srpna 2026 se voda u Tušimic zhoršila na stupeň 3.</li><li><strong>Chmelař a Varvažov:</strong> slabší místa kraje. V roce 2026 měla voda převážně stupeň 2 a několikrát 3, za pět let vyhovělo jen 69 a 68 % rozborů.</li></ul><p>U Velkého Lučního rybníka v Chabařovicích a Žernoseckého jezera úřední rozbory nejsou. Víc o stupních kvality najdete v <a href=\"/kvalita-vody/\">průvodci kvalitou vody</a>.</p>"
+    },
+    {
+      "type": "compare",
+      "h2": "Jezero po těžbě, nebo přehrada a rybník?",
+      "cols": [
+        {
+          "icon": "wave",
+          "title": "Jezero po těžbě",
+          "text": "Zatopený důl, lom nebo pískovna. Typické pro Mostecko, Teplicko a okolí Ústí nad Labem.",
+          "points": [
+            "hluboká a dlouhodobě čistá voda",
+            "velké plochy, často zdarma",
+            "voda se v létě prohřívá pomaleji"
+          ],
+          "examples": "<a href=\"/koupaliste/jezero-milada/\">Milada</a>, <a href=\"/koupaliste/jezero-most/\">Most</a>, <a href=\"/koupaliste/zbytkova-jama-dolu-barbora/\">Barbora</a> a <a href=\"/koupaliste/zbytkova-jama-dolu-varvazov/\">Varvažov</a>"
+        },
+        {
+          "icon": "leaf",
+          "title": "Přehrada a rybník",
+          "text": "Nádrž na řece nebo potoce, kam přitéká voda z okolní krajiny. Kvalita víc kolísá podle počasí.",
+          "points": [
+            "mělčí a v létě teplejší voda",
+            "pláže u kempů a vesnic",
+            "v horkém srpnu riziko zhoršení"
+          ],
+          "examples": "<a href=\"/koupaliste/vn-nechranice-tusimice/\">Nechranice</a>, <a href=\"/koupaliste/rybnik-chmelar-hlavni-plaz/\">Chmelař</a>, <a href=\"/koupaliste/chlumecky-rybnik/\">Chlumecký rybník</a> a <a href=\"/koupaliste/prirodni-koupaliste-osek/\">Osek</a>"
+        }
+      ]
+    },
+    {
+      "type": "zigzag",
+      "side": "right",
+      "h2": "Koupání v Ústeckém kraji zdarma",
+      "visual": {
+        "kind": "tickets",
+        "items": [
+          ["jezero-most", "Most, pláže i pro psy"],
+          ["jezero-milada", "u Ústí nad Labem"],
+          ["vn-vrbensky-kemp-matylda", "u autodromu Most"],
+          ["vn-nechranice-tusimice", "pláž 4,7 km"]
+        ]
+      },
+      "html": "<p>Bez vstupného se v Ústeckém kraji koupe hlavně na velkých jezerech po těžbě. Jezero Most a Milada jsou volně přístupné, Matylda u Mostu je otevřená zdarma celý rok. Zdarma je i dlouhá pláž u Tušimic na Nechranické přehradě.</p><p>Plavčík na volných plážích není a na Miladu se nesmí autem, počítejte tedy s cestou pěšky nebo na kole od parkoviště.</p>"
+    },
+    {
+      "type": "zigzag",
+      "side": "left",
+      "h2": "Přírodní koupaliště v Ústeckém kraji pro děti",
+      "visual": {
+        "kind": "features",
+        "icon": "child",
+        "title": "Kam s malými dětmi",
+        "items": [
+          ["kamencove-jezero", "teplá voda bez sinic a zoopark vedle", "sun"],
+          ["jezero-most", "dlouhé pláže a autobus až k vodě", "wave"],
+          ["rybnik-chmelar-hlavni-plaz", "písčitá pláž, loďky a minigolf", "boat"],
+          ["zbytkova-jama-dolu-varvazov", "pozvolný vstup z písčité pláže", "leaf"]
+        ]
+      },
+      "html": "<p>S malými dětmi se nejvíc vyplatí Kamencové jezero v Chomutově. Voda se rychle prohřeje, nejsou v ní sinice a po koupání můžete do zooparku hned vedle.</p><p>Na jezeře Most jsou dlouhé pláže a městský autobus vás doveze až k vodě. Chmelař u Úštěku má písčitou pláž, půjčovnu loděk a minigolf. Plavčíka ale většina míst v kraji nemá, děti proto nespouštějte z očí.</p>"
+    },
+    {
+      "type": "zigzag",
+      "side": "right",
+      "h2": "Kde se v Ústeckém kraji koupat se psem",
+      "visual": {
+        "kind": "features",
+        "icon": "paw",
+        "title": "Místa, kam smí pes",
+        "items": [
+          ["jezero-most", "vlastní pláže pro pejskaře", "paw"],
+          ["zbytkova-jama-dolu-barbora", "samostatná psí pláž", "paw"],
+          ["rybnik-chmelar-hlavni-plaz", "druhá pláž pro psy", "paw"],
+          ["jezero-milada", "jen mimo hlavní, Trmickou a Roudnickou pláž", "paw"]
+        ]
+      },
+      "html": "<p>Se psem se v Ústeckém kraji vykoupete líp než v Praze. Jezero Most má pro pejskaře vlastní pláže a na Barboře i Chmelaři najdete pláž, kam psi smějí.</p><p>Na Miladě platí na hlavní, Trmické a Roudnické pláži zákaz psů, výjimku mají jen asistenční psi. Do areálu Kamencového jezera psi nesmějí. Pravidla se mohou změnit, proto si je před cestou ověřte u provozovatele.</p>"
+    },
+    {
+      "type": "transit",
+      "h2": "Jak se k vodě dostat bez auta",
+      "items": [
+        {
+          "slug": "jezero-most",
+          "title": "Jezero Most",
+          "mode": "bus",
+          "lines": ["16"],
+          "text": "Městská linka 16 jezdí od roku 2021 až k plážím jezera."
+        },
+        {
+          "slug": "jezero-milada",
+          "title": "Jezero Milada",
+          "mode": "bus",
+          "lines": [],
+          "text": "Do areálu se autem nesmí. Autobusy jezdí do Chabařovic a Hrbovic, odkud dojdete k pláži pěšky nebo dojedete na kole po okruhu kolem jezera."
+        },
+        {
+          "slug": "zernosecke-jezero",
+          "title": "Žernosecké jezero",
+          "mode": "bike",
+          "lines": [],
+          "text": "Z Lovosic jezdí do Píšťan přívoz, v červenci a srpnu denně, v květnu, červnu a září od pátku do neděle. Kolem jezera vede cyklotrasa."
+        }
+      ]
+    },
+    {
+      "type": "nearby",
+      "h2": "Koupání u Ústí nad Labem: nejbližší místa s čistou vodou",
+      "from": {
+        "lat": 50.6607,
+        "lng": 14.0323
+      },
+      "html": "<p>Z Ústí nad Labem to máte k vodě blízko. Nejbližší jsou Milada a Chlumecký rybník, kde za pět let vyhověly všechny rozbory.</p>",
+      "items": [
+        ["jezero-milada", "Chabařovice a Trmice"],
+        ["chlumecky-rybnik", "Chlumec"],
+        ["velky-lucni-rybnik-chabarovice", "Chabařovice"],
+        ["zbytkova-jama-dolu-varvazov", "Telnice"],
+        ["zernosecke-jezero", "Píšťany u Lovosic"],
+        ["zbytkova-jama-dolu-barbora", "Oldřichov u Teplic"],
+        ["prirodni-koupaliste-osek", "Osek u Teplic"]
+      ],
+      "note": "Vzdálenost vzdušnou čarou od centra Ústí nad Labem."
+    }
+  ],
+  "faq": [
+    [
+      "Kde se v Ústeckém kraji dá koupat v přírodě?",
+      "Hygienici v kraji sledují 13 míst: jezera Milada, Most, Barbora a Benedikt, Kamencové jezero, nádrž Matylda, dvě pláže na Nechranické přehradě, Chlumecký rybník, Chmelař, Varvažov a koupaliště v Oseku a Mikulášovicích. Bez úředních rozborů se koupe i v Chabařovicích a na Žernoseckém jezeře."
+    ],
+    [
+      "Kde se v Ústeckém kraji koupat zdarma?",
+      "Na jezeře Most, na Miladě u Ústí nad Labem, na nádrži Matylda u Mostu a na pláži u Tušimic na Nechranické přehradě. Plavčík tu ale není."
+    ],
+    [
+      "Které jezero v Ústeckém kraji má nejčistší vodu?",
+      "Jezera po dolech. Milada, Most, Barbora, Benedikt a Matylda měly v létě 2026 při každém rozboru stupeň 1 a za pět let jim vyhověly všechny rozbory. Stejně dobře dopadá Kamencové jezero v Chomutově."
+    ],
+    [
+      "Kde jsou v Ústeckém kraji zatopené lomy a pískovny ke koupání?",
+      "Zatopený lom Oprám u Varvažova nedaleko Telnice a Žernosecké jezero, bývalá pískovna u Píšťan. Většina velkých jezer v kraji jsou ale zatopené hnědouhelné doly, třeba Milada, Most nebo Barbora."
+    ],
+    [
+      "Kde se v Ústeckém kraji můžu koupat se psem?",
+      "Jezero Most má pro psy vlastní pláže, psí pláž najdete i na Barboře a u Chmelaře. Na hlavní, Trmické a Roudnické pláži Milady psi nesmějí, do areálu Kamencového jezera také ne."
+    ],
+    [
+      "Je na jezeře Milada vstup zdarma?",
+      "Ano, koupání na Miladě je zdarma. Do areálu se ale nesmí autem, takže k pláži dojdete pěšky nebo dojedete na kole."
+    ],
+    [
+      "Kde najdu termální koupaliště v Ústeckém kraji?",
+      "Termální koupaliště v Brné u Ústí nad Labem a v Benešově nad Ploučnicí jsou bazény s upravovanou vodou, proto je na tomto webu nesledujeme. Pokud chcete teplou přírodní vodu, zkuste Kamencové jezero v Chomutově."
+    ]
+  ]
+}

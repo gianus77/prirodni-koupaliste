@@ -598,9 +598,9 @@
   },
   "1109057": {
     "overeno": false,
-    "description": "Rekultivované jezero na místě zaniklého starého Mostu. Moderní pláže, velmi čistá voda a bezbariérový přístup – ukázka nového života krajiny po těžbě.",
+    "description": "Rekultivované jezero na místě zaniklého starého Mostu s moderními plážemi, velmi čistou vodou a bezbariérovým přístupem. Ukázka toho, jak může vypadat krajina po těžbě.",
     "fee": null,
-    "dog": false,
+    "dog": true,
     "amenities": [
       "wc",
       "sprchy",
@@ -611,9 +611,9 @@
     ],
     "bottom": "písek",
     "entry": "pozvolný",
-    "depth": "až 75 m",
-    "season": "červen–září",
-    "mhd": "Tramvaj 4 – zastávka Jezero Most",
+    "depth": "až 71 m",
+    "season": "přístupné celý rok",
+    "mhd": "Autobus 16 (MHD Most) až k plážím",
     "parking": "Parkoviště u hlavní pláže"
   },
   "1109090": {
