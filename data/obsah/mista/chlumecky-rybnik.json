@@ -46,7 +46,7 @@
       "nav": "Pláž a vstup",
       "icon": "wave",
       "h2": "Pláž a vstup: co u Chlumeckého rybníka najdete",
-      "html": "<p>Koupe se z volného břehu bez provozovatele, takže žádné vstupné ani otevírací doba. Pláž je zčásti písčitá a zčásti travnatá a do vody se vchází pozvolna. Zázemí tu ale žádné není, počítejte s vlastním pitím a odpadky si odneste.</p>",
+      "html": "<p>Koupe se z volného břehu bez provozovatele, takže neočekávejte žádné vstupné ani oficiální otevírací dobu. Pláž je zčásti písčitá a zčásti travnatá, a do vody se vchází pozvolna. Zázemí tu ale žádné není, počítejte s vlastním pitím a odpadky si odneste s sebou.</p>",
       "cards": [
         { "icon": "check", "title": "Co tu je", "text": "Klidný rybník s volným přístupem na okraji města.", "points": ["písčitá i travnatá pláž", "pozvolný vstup do vody", "vstup zdarma, kdykoli", "restaurace s parkovištěm u příjezdové cesty"] },
         { "icon": "cross", "title": "Co tu není", "text": "Počítejte s tím při plánování.", "negative": true, "points": ["WC a sprchy", "převlékárny", "plavčík", "půjčovna loděk"] }
