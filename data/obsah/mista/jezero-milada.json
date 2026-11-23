@@ -1,0 +1,185 @@
+{
+  "id": 1001444,
+  "h1": "Jezero Milada: koupání, pláže a okruh kolem jezera",
+  "eyebrow": "Jezero po těžbě uhlí · Ústí nad Labem, Chabařovice a Trmice",
+  "weatherWhere": "na Miladě",
+  "faqName": "jezeře Milada",
+  "nearbyH2": "Další koupání v okolí Milady a Ústí nad Labem",
+  "lead": "Jezero Milada mezi Ústím nad Labem, Trmicemi a Chabařovicemi vzniklo zatopením hnědouhelného dolu Chabařovice. Má 252 ha a hloubku až 24,7 m. Koupání je zdarma na hlavní pláži, na pláži Trmice, Roudníky a na dalších místech kolem jezera. Voda patří k nejčistším v Česku a kolem celého jezera vede 10,5 km dlouhý asfaltový okruh bez aut.",
+  "updated": "2026-11-23",
+  "keywords": {
+    "primary": "jezero Milada",
+    "secondary": ["pláž jezero Milada", "jezero Milada kemp", "jezero Milada kempování", "jezero Milada mapa", "jezero Milada vstupné", "jezero Milada teplota vody", "jezero Milada ubytování", "jezero Milada koupání", "jezero Milada hloubka", "jezero Milada parkování", "jezero Milada kvalita vody", "jezero Milada se psem", "jezero Milada s dětmi", "jezero Milada okruh km"]
+  },
+  "kpis": [
+    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
+    { "kind": "quality", "label": "rozborů za 5 let vyhovělo" },
+    { "icon": "ticket", "value": "0", "unit": "Kč", "label": "stojí vstup na všechny pláže", "href": "#pravidla" },
+    { "icon": "wave", "value": "252", "unit": "ha", "label": "má plocha jezera, hloubka až 24,7 m", "href": "#historie" },
+    { "icon": "bike", "value": "10,5", "unit": "km", "label": "měří okruh kolem jezera bez aut", "href": "#okruh" }
+  ],
+  "status": {
+    "pool": [],
+    "alwaysOpen": true,
+    "offTitle": "Přístup celoročně volný",
+    "offText": "Stánky a půjčovny na plážích fungují od jara do podzimu, v sezóně 2026 se jezero slavnostně zavíralo 3. října."
+  },
+  "bar": { "href": "#plaze", "icon": "wave", "label": "Pláže" },
+  "links": [
+    { "icon": "temp", "label": "Teplota vody", "sub": "živě od DIAMO, i průhlednost", "url": "https://www.jezeromilada.cz/" },
+    { "icon": "sun", "label": "Webkamera", "sub": "živý obraz z jezera", "url": "https://www.ipcamlive.com/5eba26ec15499" },
+    { "icon": "list", "label": "Návštěvní řád a mapa", "sub": "DIAMO, správce území", "url": "https://www.diamo.cz/cs/milada-most/provozni-informace-dokumenty" },
+    { "icon": "bus", "label": "Letní autobus", "sub": "Dopravní podnik Ústí nad Labem", "url": "https://www.dpmul.cz/o-nas/aktuality/turisticka-doprava-k-jezeru-milada" },
+    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=Jezero+Milada" }
+  ],
+  "sections": [
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Kvalita vody na Miladě: z 88 rozborů jen třikrát stupeň 2",
+      "html": "<p>Krajská hygienická stanice sleduje Miladu od roku {firstYear} a vzorky odebírá v sezóně každých 14 dní. {seasonVerdict} Ze všech 88 rozborů dostala voda jen třikrát stupeň 2, jinak vždy nejlepší stupeň 1. Za posledních pět sezón vyhovělo {reliability} % rozborů.</p><p>Voda je tak čistá, že správce jezera měří i její průhlednost. Na podzim 2026 byla 8,13 m, takže na mnoha místech uvidíte až na dno. Kvůli sinicím tu hygienici zatím nikdy koupání neomezili.</p>",
+      "temp": "<p><b>Teplotu vody</b> zveřejňuje státní podnik DIAMO živě na <a href=\"https://www.jezeromilada.cz/\" target=\"_blank\" rel=\"noopener\">webu jezera</a>, a to u hladiny i v hloubce 1,5 m. Je tam i teplota vzduchu, vítr a průhlednost vody. Jezero je hluboké, takže se v létě prohřívá pomaleji než mělké rybníky.</p>"
+    },
+    {
+      "type": "cards",
+      "id": "plaze",
+      "nav": "Pláže",
+      "icon": "wave",
+      "h2": "Pláže na jezeře Milada: hlavní, Trmice a Roudníky",
+      "html": "<p>Kolem Milady je několik pláží s pozvolným vstupem do vody. Největší zázemí má hlavní pláž, kam jezdí i letní autobus. Koupat se smí jen na plážích a z mol, jinde je vstup do vody zakázaný.</p>",
+      "cards": [
+        { "icon": "sun", "title": "Hlavní pláž", "text": "Největší pláž s kompletním zázemím. Funguje tu Paradise Beachbar s dvěma stánky a terasou pro 170 lidí.", "points": ["veřejné toalety a sprchy", "lehátka a slunečníky zdarma", "30 šlapadel a 20 paddleboardů k zapůjčení", "v létě otevřeno denně 10 až 22 hodin", "vyhrazená část pro psy"] },
+        { "icon": "wave", "title": "Pláž Trmice", "text": "Pláž na straně u Trmic, blíž k Ústí nad Labem. Zastavuje u ní letní autobus z Divadla.", "points": ["v sezóně stánek s občerstvením", "mobilní toalety", "půjčovna sportovního vybavení"] },
+        { "icon": "leaf", "title": "Pláž Roudníky", "text": "Třetí pláž se sezónním zázemím, dojdete nebo dojedete k ní po okruhu kolem jezera.", "points": ["v sezóně stánek s občerstvením", "mobilní toalety", "na kole po Tuchomyšlském okruhu"] }
+      ]
+    },
+    {
+      "type": "cards",
+      "id": "pravidla",
+      "nav": "Vstup a pravidla",
+      "icon": "list",
+      "h2": "Vstupné a pravidla: co se na Miladě smí a nesmí",
+      "html": "<p>Vstupné se na Miladě neplatí a do území jezera můžete pěšky nebo na kole kdykoli během roku. Pravidla stanoví návštěvní řád státního podniku DIAMO, který území spravuje a má tu i ostrahu.</p>",
+      "cards": [
+        { "icon": "check", "title": "Co se smí", "text": "Volný pohyb pěšky, na kole i na bruslích po celém území.", "points": ["koupání na plážích a z mol zdarma", "šlapadla, paddleboardy a nemotorové lodě", "kolo a brusle po asfaltových okruzích", "tábořit a grilovat na vyhrazených místech"] },
+        { "icon": "cross", "title": "Co se nesmí", "text": "Za porušení návštěvního řádu může zasáhnout ostraha.", "negative": true, "points": ["vjíždět autem či motorkou bez povolenky", "skákat do vody, pod hladinou jsou kamenné vlnolamy", "koupat se mimo pláže a mola", "rybařit a jezdit na motorových člunech", "vstupovat na ekomola pro ptáky"] }
+      ]
+    },
+    {
+      "type": "html",
+      "id": "pes",
+      "nav": "Se psem",
+      "icon": "paw",
+      "h2": "Jezero Milada se psem",
+      "html": "<p>Se psem se na Miladu chodit dá, na pláže ale psi nesmějí. Výjimkou je část hlavní pláže, která je pro psy vyhrazená. Pes musí být pod kontrolou, na vodítku nebo s náhubkem, a to i na cestách kolem jezera.</p><p>Na jaře a v létě správce jezera upozorňuje, že volně pobíhající psi ruší hnízdící ptáky a mláďata. Psa proto v tomto období nepouštějte z vodítka.</p>"
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi",
+      "h2": "Jezero Milada s dětmi",
+      "html": "<p>Pro rodiny je nejlepší hlavní pláž. Má pozvolný vstup do vody, toalety, sprchy, občerstvení a půjčovnu šlapadel. Do vody se ale nesmí skákat, protože pod hladinou jsou kamenné vlnolamy, a plavčíka správce jezera neuvádí. Děti proto mějte ve vodě pořád na očích.</p>",
+      "points": ["pozvolný vstup do vody na plážích", "šlapadla a paddleboardy na hlavní pláži", "okruh bez aut pro kola, odrážedla i brusle", "skákat do vody je zakázané"]
+    },
+    {
+      "type": "cards",
+      "id": "okruh",
+      "nav": "Okruh",
+      "icon": "bike",
+      "h2": "Okruh kolem jezera Milada: 10,5 km na kole i na bruslích",
+      "html": "<p>Kolem jezera vede asfaltový Tuchomyšlský okruh dlouhý zhruba 10,5 km s převýšením asi 90 m. Auta tu nejezdí, takže je oblíbený u cyklistů, bruslařů i rodin s dětmi. Pěšky ho obejdete zhruba za 2,5 až 3 hodiny (náš odhad podle délky). Na jižním svahu u Chabařovic je krátký štěrkový úsek, kde je lepší brusle sundat.</p>",
+      "stats": [["10,5 km", "Tuchomyšlský okruh"], ["90 m", "převýšení"], ["přes 30 km", "tras kolem jezera"], ["3,5 km", "naučná stezka"]],
+      "cards": [
+        { "icon": "bike", "title": "Okruhy pro kola", "text": "Na hlavní okruh navazují Vyklický a Otovický okruh, pojmenované po zaniklých obcích.", "points": ["kilometrovník, informační tabule a přístřešky", "cyklotrasa 3009 z Krušných hor", "napojení na trasy do Ústí, Dubic a Teplic"] },
+        { "icon": "leaf", "title": "Naučná stezka", "text": "Stezka z Husova náměstí v Chabařovicích vypráví o těžbě uhlí a zaniklých vesnicích.", "points": ["asi 3,5 km tam i zpět", "vyhlídka u zasypané jámy Černá Mára", "otevřená od podzimu 2013"] }
+      ]
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se dostat na Miladu a kde parkovat",
+      "html": "<p>Do území jezera se autem nesmí, vjezd je jen s povolenkou od správce. Auto proto nechte na parkovišti u vjezdu a dál pokračujte pěšky nebo na kole. Z Ústí nad Labem se dá dojet i městskou dopravou.</p>",
+      "address": "Jezero Milada, Ústí nad Labem, Trmice a Chabařovice",
+      "tabs": [
+        { "mode": "bus", "label": "Letní bus", "lines": ["zdarma"], "text": "V létě 2026 jezdil od 27. června do 30. srpna v pátek, o víkendu a o svátcích bezplatný autobus ze zastávky Divadlo v Ústí k pláži Trmice a k hlavní pláži. Jízdní řád zveřejňuje Dopravní podnik města Ústí nad Labem." },
+        { "mode": "bus", "label": "MHD Ústí", "lines": ["77", "89", "73"], "text": "Autobusy 77 a 89 a trolejbus 73 jezdí na zastávku Jezero Milada v Trmicích. Odtud vede cesta přes železniční přejezd do území jezera." },
+        { "mode": "car", "label": "Autem", "lines": [], "text": "Z Ústí jeďte směrem na Chabařovice a za nadjezdem dálnice odbočte vlevo k parkovišti. Další parkoviště je u vjezdu od Hrbovic. Parkovat se smí jen na vyhrazených plochách." },
+        { "mode": "bike", "label": "Na kole", "lines": [], "text": "K jezeru vede cyklotrasa 3009 z Krušných hor, z Ústí přes Trmice se dá dojet po trase 3090. U pláží jsou uzamykatelné cykloboxy." }
+      ]
+    },
+    {
+      "type": "html",
+      "id": "kemp",
+      "nav": "Kemp",
+      "icon": "tent",
+      "h2": "Kemp a ubytování u jezera Milada",
+      "html": "<p>Přímo u Milady se kempovat volně nedá. Návštěvní řád povoluje táboření, stanování a rozdělávání ohně jen na vyhrazených místech. Nejbližší kemp je autokemp v Chabařovicích u <a href=\"/koupaliste/velky-lucni-rybnik-chabarovice/\">Velkého Lučního rybníka</a>, kousek od hlavní pláže. Ubytování v pensionech a hotelech najdete v Chabařovicích, Trmicích a v Ústí nad Labem.</p>"
+    },
+    {
+      "type": "story",
+      "id": "historie",
+      "nav": "Historie",
+      "icon": "calendar",
+      "h2": "Od dolu Chabařovice k jezeru Milada",
+      "html": "<p>Na místě jezera se ještě v 90. letech těžilo hnědé uhlí. Kvůli dolu zanikly vesnice jako Tuchomyšl, Vyklice nebo Otovice, po kterých dnes nesou jména okruhy kolem jezera. Napouštění trvalo devět let a dnes má jezero 252,2 ha, objem 35,6 milionu m³ a hladinu ve výšce 145,7 m nad mořem.</p>",
+      "items": [
+        ["19. století", "V okolí Chabařovic se těží uhlí v mnoha malých dolech."],
+        ["1997", "Těžba v lomu Chabařovice končí."],
+        ["15. 6. 2001", "Začíná napouštění zbytkové jámy vodou z nádrže Kateřina."],
+        ["8. 8. 2010", "Hladina dosáhla plánované výšky 145,7 m, napouštění skončilo."],
+        ["2013", "Otevírá se naučná stezka jezero Milada."],
+        ["2015", "Jezero se otevírá veřejnosti."],
+        ["2016", "Hygienici začínají pravidelně sledovat kvalitu vody."],
+        ["2025", "Město Ústí a kraj podpořily projekt Divoká Milada."]
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Milada, nebo Most",
+      "icon": "wave",
+      "h2": "Jezero Milada, nebo jezero Most?",
+      "html": "<p>Obě jezera vznikla zatopením hnědouhelných dolů, obě jsou zdarma a obě mají výbornou vodu. Milada je o něco menší a mělčí, má víc zázemí na hlavní pláži a delší historii. Most je hlubší, novější a psi tam mají vlastní pláže.</p>",
+      "other": "1109057",
+      "rows": [
+        ["Vstup", "zdarma", "zdarma"],
+        ["Plocha", "252 ha", "311 ha"],
+        ["Největší hloubka", "24,7 m", "71 m"],
+        ["Otevřeno veřejnosti", "od roku 2015", "od roku 2020"],
+        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
+        ["Psi", "jen vyhrazená část hlavní pláže", "vlastní psí pláže"],
+        ["MHD", "letní bus, linky 77, 89, 73", "linka 16"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Platí se na jezeře Milada vstupné?", "Ne. Přístup do území jezera je celoročně volný a koupání na plážích je zdarma. Platí se jen půjčovny a občerstvení."],
+    ["Jak dlouho se napouštělo jezero Milada?", "Devět let. Napouštění začalo 15. června 2001 a skončilo 8. srpna 2010, když hladina dosáhla plánované výšky 145,7 m nad mořem."],
+    ["Kolik stupňů má voda v jezeře Milada?", "Aktuální teplotu vody u hladiny i v hloubce 1,5 m zveřejňuje živě státní podnik DIAMO na webu jezeromilada.cz. Jezero je hluboké, takže se v létě prohřívá pomaleji než mělké rybníky."],
+    ["Jak hluboké je jezero Milada?", "Největší hloubka je 24,7 m, průměrná kolem 15,5 m. U pláží je ale vstup do vody pozvolný."],
+    ["Kolik km má okruh kolem Milady a jak dlouho trvá ho obejít?", "Asfaltový Tuchomyšlský okruh měří zhruba 10,5 km. Pěšky ho obejdete asi za 2,5 až 3 hodiny, na kole zhruba za hodinu (náš odhad)."],
+    ["Jaká je kvalita vody v jezeře Milada?", "Výborná. Při posledním odběru měla voda stupeň {lastQ} a ze všech 88 rozborů od roku 2016 dostala jen třikrát stupeň 2."],
+    ["Můžu na Miladu se psem?", "Ano, ale na pláže psi nesmějí, s výjimkou vyhrazené části hlavní pláže. Pes musí být na vodítku nebo mít náhubek."],
+    ["Kde se dá u Milady zaparkovat?", "Na vyhrazených parkovištích u vjezdů, například za nadjezdem dálnice na cestě z Ústí do Chabařovic nebo u vjezdu od Hrbovic. Do území jezera se autem bez povolenky nesmí."],
+    ["Dá se u jezera Milada kempovat?", "Jen na vyhrazených místech. Nejbližší kemp je autokemp v Chabařovicích u Velkého Lučního rybníka."],
+    ["Jak se na Miladu dostanu MHD?", "Autobusy 77 a 89 a trolejbusem 73 na zastávku Jezero Milada v Trmicích. V létě jezdí o víkendech bezplatný autobus z Divadla v Ústí přímo k plážím."]
+  ],
+  "schema": {
+    "type": ["LakeBodyOfWater", "TouristAttraction"],
+    "free": true,
+    "address": { "addressLocality": "Ústí nad Labem, Chabařovice a Trmice", "addressRegion": "Ústecký kraj" },
+    "telephone": "+420 475 271 697",
+    "sameAs": ["https://www.jezeromilada.cz/", "https://cs.wikipedia.org/wiki/Milada_(jezero)"]
+  },
+  "sources": [
+    { "nazev": "Jezero Milada, dobrovolný svazek obcí", "url": "https://www.jezeromilada.cz/" },
+    { "nazev": "DIAMO: návštěvní řád území jezera Milada", "url": "https://www.diamo.cz/cs/milada-most/provozni-informace-dokumenty" },
+    { "nazev": "DIAMO: jezera Milada a Most", "url": "https://www.diamo.cz/cs/milada-most/jezera" },
+    { "nazev": "DPMUL: turistická doprava k jezeru Milada", "url": "https://www.dpmul.cz/o-nas/aktuality/turisticka-doprava-k-jezeru-milada" },
+    { "nazev": "Statutární město Ústí nad Labem", "url": "https://www.usti.cz/cz/volny-cas/turistum/turisticke-zajimavosti-cile/prirodni-zajimavosti/jezero-milada.html" },
+    { "nazev": "Wikipedie: Milada (jezero)", "url": "https://cs.wikipedia.org/wiki/Milada_(jezero)" },
+    { "nazev": "Kudy z nudy", "url": "https://www.kudyznudy.cz/aktivity/jezero-milada-treti-nejvetsi-jezero-v-ceske-repu" }
+  ]
+}

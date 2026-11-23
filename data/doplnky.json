@@ -495,6 +495,40 @@
     "mhd": "Tramvaj 12 – Komárovské nábřeží",
     "parking": "Parkoviště u areálu"
   },
+  "1001444": {
+    "overeno": true,
+    "overenoDatum": "2026-11-23",
+    "seoTitle": "Jezero Milada: pláže, koupání zdarma a aktuální teplota vody",
+    "seoDescription": "Jezero Milada u Ústí nad Labem: 252 ha čisté vody, pláže zdarma, okruh 10,5 km pro kola i brusle. Kde parkovat, kam se psem a jak dojet busem.",
+    "description": "Jezero Milada vzniklo zatopením hnědouhelného dolu Chabařovice a veřejnosti se otevřelo v roce 2015. Má 252 ha, hloubku až 24,7 m, pláže zdarma a 10,5 km dlouhý okruh bez aut.",
+    "photo": "File:Jezero Milada.jpg",
+    "photoAlt": "Jezero Milada s travnatým břehem a vrcholy Českého středohoří v pozadí, koupání u Ústí nad Labem",
+    "nameLoc": "na jezeře Milada",
+    "fee": null,
+    "dog": true,
+    "depth": "až 24,7 m",
+    "bottom": "pláže s pozvolným vstupem",
+    "amenities": [
+      "wc",
+      "sprchy",
+      "obcerstveni",
+      "pujcovna",
+      "parkovani"
+    ],
+    "mhd": "Autobusy 77, 89 a trolejbus 73 na zastávku Jezero Milada, v létě bezplatný bus z Divadla",
+    "parking": "Na vyhrazených parkovištích u vjezdů, do území jen s povolenkou",
+    "web": "https://www.jezeromilada.cz/",
+    "sources": [
+      {
+        "nazev": "Jezero Milada",
+        "url": "https://www.jezeromilada.cz/"
+      },
+      {
+        "nazev": "DIAMO: návštěvní řád",
+        "url": "https://www.diamo.cz/cs/milada-most/provozni-informace-dokumenty"
+      }
+    ]
+  },
   "1003618": {
     "overeno": false,
     "description": "Přírodní koupací biotop, kde vodu čistí rostliny místo chemie. Oddělená zóna pro plavce i děti, travnatá pláž a klidné prostředí.",
