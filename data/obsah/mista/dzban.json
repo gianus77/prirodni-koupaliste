@@ -117,7 +117,7 @@
       "id": "doprava",
       "nav": "Doprava",
       "h2": "Jak se ke Džbánu dostat a kde zaparkovat",
-      "html": "<p>Nejjednodušší je tramvaj na zastávku Nad Džbánem v Evropské ulici, odkud vede pěší cesta k břehu a do Džbán Parku. Autem se jede přes Vokovickou a parkuje se u severovýchodního cípu nádrže.</p>",
+      "html": "<p>Nejjednodušší je jet tramvají na zastávku Nad Džbánem v Evropské ulici, odkud vede pěší cesta k břehu a do Džbán Parku. Autem se jede přes Vokovickou a parkuje se u severovýchodního cípu nádrže.</p>",
       "address": "Vodní nádrž Džbán, Praha 6, Vokovice",
       "tabs": [
         { "mode": "tram", "label": "Tramvají", "lines": ["20", "26"], "text": "Tramvajemi 20 a 26 na zastávku Nad Džbánem. Odtud je to k nádrži asi 300 m pěšky." },
