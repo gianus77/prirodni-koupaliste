@@ -118,14 +118,6 @@
         ["Autem", "parkoviště u restaurace", "do areálu se nesmí"],
         ["MHD z Ústí", "autobus 81", "autobusy do Chabařovic"]
       ]
-    },
-    {
-      "type": "html",
-      "id": "chlumec-nad-cidlinou",
-      "nav": "Chlumec nad Cidlinou",
-      "icon": "alert",
-      "h2": "Hledáte koupaliště Chlumec nad Cidlinou?",
-      "html": "<p>To je jiné místo. Chlumec nad Cidlinou leží v Královéhradeckém kraji a jeho městské koupaliště s kempem je bazén s upravovanou vodou, ne přírodní koupání. Ceník a otevírací dobu najdete na <a href=\"https://www.chlumecnc.cz/koupaliste-a-kemp\" target=\"_blank\" rel=\"noopener\">webu města Chlumec nad Cidlinou</a>. Tahle stránka je o Chlumeckém rybníku v Chlumci u Ústí nad Labem.</p>"
     }
   ],
   "faq": [
