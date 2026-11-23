@@ -123,7 +123,7 @@
       "tabs": [
         { "mode": "bus", "label": "Autobusem", "lines": [], "text": "Autobus staví přímo u vchodu ze Zahradníčkovy ulice. Nejrychlejší spojení z vaší zastávky najdete v aplikaci PID Lítačka nebo na IDOS." },
         { "mode": "car", "label": "Autem", "lines": [], "text": "Vjezd do areálu je jen pro služební a záchranná vozidla. Po rekonstrukci má u vchodu vzniknout parkoviště pro 20 aut. Do té doby počítejte s parkováním v okolních ulicích u sídliště Homolka." },
-        { "mode": "bike", "label": "Pěšky", "lines": [], "text": "Navigujte na vchod ze Zahradníčkovy ulice u sídliště Homolka. Do areálu se vchází jen tudy, vjezd je vyhrazený služebním vozům." }
+        { "mode": "walk", "label": "Pěšky", "lines": [], "text": "Navigujte na vchod ze Zahradníčkovy ulice u sídliště Homolka. Do areálu se vchází jen tudy, vjezd je vyhrazený služebním vozům." }
       ]
     },
     {

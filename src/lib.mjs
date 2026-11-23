@@ -65,6 +65,7 @@ const ICONS = {
   check: '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
   cross: '<path d="m7 7 10 10M17 7 7 17"/>',
   tram: '<rect x="6" y="4" width="12" height="13" rx="3"/><path d="M6 11h12M9.5 21l1-4M14.5 21l-1-4M10 4l2-2 2 2"/><circle cx="9.5" cy="14" r=".6"/><circle cx="14.5" cy="14" r=".6"/>',
+  walk: '<circle cx="13" cy="4" r="2"/><path d="m9 21 2.5-6.5L14 17v4M11.5 14.5 12.5 8l-3.5 2-1 3.5M12.5 8l2.5 3 3 1"/>',
   bike: '<circle cx="6" cy="16" r="3.5"/><circle cx="18" cy="16" r="3.5"/><path d="m6 16 4-7h5l3 7M9 9h3M12 16l3-7"/>',
   dropCheck: '<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11Z"/><path d="m9.3 14.2 1.9 1.9 3.6-3.9"/>',
   dropX: '<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11Z"/><path d="m10 12.5 4 4M14 12.5l-4 4"/>',

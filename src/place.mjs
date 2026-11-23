@@ -6,7 +6,7 @@ import { typo } from './components.mjs';
 const relColor = (r) => (r == null ? '#8a9499' : r >= 85 ? '#1f9d55' : r >= 65 ? '#d99a0b' : '#e0612b');
 const h2 = (sec) => `<h2 class="pl-h2"><span class="pl-h2-ic">${icon(sec.icon || 'drop')}</span>${esc(sec.h2)}</h2>`;
 const ICONS = { vstupne: 'ticket', cenik: 'ticket', pribeh: 'calendar', 'oteviraci-doba': 'calendar', obsazenost: 'sun', 'kvalita-vody': 'dropCheck', 'jak-funguje': 'leaf', sauna: 'temp', areal: 'list', deti: 'child', doprava: 'nav', srovnani: 'wave' };
-const MODE_IC = { train: 'tram', bus: 'bus', car: 'car', bike: 'bike' };
+const MODE_IC = { train: 'tram', bus: 'bus', car: 'car', bike: 'bike', walk: 'walk' };
 const ext = (url, html, cls = '') => `<a${cls ? ` class="${cls}"` : ''} href="${url}" target="_blank" rel="noopener">${html}</a>`;
 
 // ---------- jednotlivé sekce ----------
