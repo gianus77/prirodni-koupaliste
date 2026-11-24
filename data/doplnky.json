@@ -650,24 +650,37 @@
     ]
   },
   "1109057": {
-    "overeno": false,
-    "description": "Rekultivované jezero na místě zaniklého starého Mostu s moderními plážemi, velmi čistou vodou a bezbariérovým přístupem. Ukázka toho, jak může vypadat krajina po těžbě.",
+    "overeno": true,
+    "description": "Jezero Most vzniklo zatopením hnědouhelného lomu na místě zbořeného starého Mostu a veřejnosti se otevřelo v roce 2020. Má 309 ha, hloubku až 71 m, oblázkovou hlavní pláž a tři pláže pro psy.",
     "fee": null,
     "dog": true,
     "amenities": [
       "wc",
-      "sprchy",
       "obcerstveni",
       "parkovani",
-      "detske",
-      "bezbarier"
+      "pujcovna"
     ],
-    "bottom": "písek",
-    "entry": "pozvolný",
+    "bottom": "oblázková pláž s moly",
+    "entry": "po molech a oblázcích",
     "depth": "až 71 m",
-    "season": "přístupné celý rok",
-    "mhd": "Autobus 16 (MHD Most) až k plážím",
-    "parking": "Parkoviště u hlavní pláže"
+    "mhd": "Autobus 16 MHD Most a Litvínov, zastávka Jezero Most",
+    "parking": "Parkoviště zdarma u hlavní pláže, asi 200 míst",
+    "overenoDatum": "2026-11-24",
+    "seoTitle": "Jezero Most (Mostecké jezero): koupání, pláže a hloubka",
+    "seoDescription": "Mostecké jezero má od roku 2021 při všech rozborech výbornou vodu. Koupání i parkování je zdarma, psi mají tři pláže a kolem vede okruh 9 km.",
+    "photoAlt": "Jezero Most s vrchem Hněvín a hradem v pozadí, upravené okolí hlavní pláže v Mostě",
+    "nameLoc": "na jezeře Most",
+    "web": "https://mosteckejezero.com/",
+    "sources": [
+      {
+        "nazev": "DIAMO: jezero Most",
+        "url": "https://www.diamo.cz/cs/milada-most/jezero/most"
+      },
+      {
+        "nazev": "Mostecké jezero",
+        "url": "https://mosteckejezero.com/poznej-jezero-most/"
+      }
+    ]
   },
   "1109090": {
     "overeno": false,

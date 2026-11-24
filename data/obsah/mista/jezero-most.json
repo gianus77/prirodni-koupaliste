@@ -1,0 +1,191 @@
+{
+  "id": 1109057,
+  "h1": "Jezero Most: koupání v Mosteckém jezeře pod Hněvínem",
+  "eyebrow": "Jezero po těžbě uhlí · Most, Ústecký kraj",
+  "weatherWhere": "u jezera Most",
+  "faqName": "jezeře Most",
+  "nearbyH2": "Další koupání v okolí Mostu",
+  "lead": "Jezero Most, kterému se říká také Mostecké jezero, vzniklo zatopením hnědouhelného lomu na místě zbořeného starého Mostu. Má 309 ha, hloubku až 71 m a veřejnosti se otevřelo v září 2020. Koupání i parkování je zdarma, psi mají tři vlastní pláže a kolem jezera vede okruh zhruba 9 km. Voda tu má od začátku měření při každém rozboru nejlepší stupeň 1.",
+  "updated": "2026-11-24",
+  "keywords": {
+    "primary": "jezero Most",
+    "secondary": ["Mostecké jezero", "most jezero", "jezero Most hloubka", "jezero Most koupání", "jezero Most parkování", "jezero Most kvalita vody", "jezero Most okruh", "jezero Most vstupné", "koupání jezero Most", "jezero Most pláž", "jezero Most teplota vody"]
+  },
+  "kpis": [
+    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
+    { "kind": "quality", "label": "rozborů za 5 let vyhovělo" },
+    { "icon": "ticket", "value": "0", "unit": "Kč", "label": "stojí vstup i parkování", "href": "#pravidla" },
+    { "icon": "depth", "value": "71", "pre": "až", "unit": "m", "label": "je jezero hluboké, plocha 309 ha", "href": "#historie" },
+    { "icon": "paw", "value": "3", "unit": "pláže", "label": "mají k dispozici psi", "href": "#pes" }
+  ],
+  "status": {
+    "pool": [],
+    "alwaysOpen": true,
+    "offTitle": "Přístup celoročně volný",
+    "offText": "Kiosky na hlavní pláži fungují celý rok, půjčovna lodiček a paddleboardů hlavně v létě."
+  },
+  "bar": { "href": "#plaze", "icon": "wave", "label": "Pláže" },
+  "links": [
+    { "icon": "temp", "label": "Teplota vody", "sub": "živě od DIAMO", "url": "https://www.diamo.cz/cs/milada-most/jezera" },
+    { "icon": "sun", "label": "Webkamera", "sub": "živý obraz z jezera", "url": "https://www.ipcamlive.com/5ebb8fa6c018e" },
+    { "icon": "list", "label": "Návštěvní řád", "sub": "DIAMO, správce území", "url": "https://www.diamo.cz/cs/milada-most/provozni-informace-dokumenty" },
+    { "icon": "map", "label": "Poznej jezero Most", "sub": "průvodce od místních", "url": "https://mosteckejezero.com/poznej-jezero-most/" },
+    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=Jezero+Most" }
+  ],
+  "sections": [
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Kvalita vody v jezeře Most: všech 96 rozborů ve stupni 1",
+      "html": "<p>Hygienici sledují jezero Most od roku {firstYear} na dvou místech, u levé a pravé pláže, a v sezóně odebírají vzorky každých 14 dní. {seasonVerdict} Za celou dobu měření dostala voda při všech 96 rozborech nejlepší stupeň 1. Průhlednost byla 25. srpna 2026 podle správce jezera 9,2 m.</p><p>Čistotu vody tu hlídají záměrně. Jezero nemá přítok ani odtok, proto jsou zakázané motorové lodě. Rybařit se nesmí, protože vysazení dravci jako štika a sumec drží na uzdě kaprovité ryby, které by jinak kalily vodu a podporovaly růst řas.</p>",
+      "temp": "<p><b>Teplotu vody</b> zveřejňuje státní podnik DIAMO živě na <a href=\"https://www.diamo.cz/cs/milada-most/jezera\" target=\"_blank\" rel=\"noopener\">svém webu</a>, kde je i webkamera a průhlednost vody. Jezero je hluboké, takže se v létě u hladiny prohřeje, ale v hloubce zůstává studené.</p>"
+    },
+    {
+      "type": "cards",
+      "id": "plaze",
+      "nav": "Pláže",
+      "icon": "wave",
+      "h2": "Pláže u jezera Most: hlavní pláž a tři pláže pro psy",
+      "html": "<p>Hlavní pláž je terasovitá a oblázková, do vody vedou přístupová mola. Po olympijském festivalu v roce 2024 na ni přibyl písek a jemnější kamínky. Psi na hlavní pláž nesmějí, mají ale vlastní tři pláže.</p>",
+      "cards": [
+        { "icon": "sun", "title": "Hlavní pláž", "text": "Oblázková pláž s moly a zázemím, kousek od parkoviště.", "points": ["lehátka a slunečníky ze slámy zdarma", "převlékárny a pítka", "toalety zdarma u kiosků", "skříňky 20 Kč na 4 hodiny, jen kartou", "nabíjení elektrokol"] },
+        { "icon": "paw", "title": "Jižní psí pláž", "text": "Největší a nejnavštěvovanější pláž pro pejskaře.", "points": ["v létě kiosek s občerstvením", "parkoviště asi 250 m od vody"] },
+        { "icon": "leaf", "title": "Severní psí pláže", "text": "Dvě klidnější pláže na severní straně jezera.", "points": ["méně lidí než na jihu", "strmější přístup do vody", "bez občerstvení"] }
+      ]
+    },
+    {
+      "type": "cards",
+      "id": "obcerstveni",
+      "nav": "Občerstvení",
+      "icon": "cup",
+      "h2": "Občerstvení a půjčovny na jezeře Most",
+      "html": "<p>Na hlavní pláži je několik stálých kiosků, které podle místních fungují celý rok, a v létě k nim přibývají food trucky. Všude zaplatíte kartou.</p>",
+      "cards": [
+        { "icon": "cup", "title": "Kiosky na hlavní pláži", "text": "Od kávy a zmrzliny po burgery a tacos.", "points": ["Stánek Lagarto: káva, točená zmrzlina, buchty", "Bistro Plzeňský: pivo a párky v rohlíku", "Bonmomo: burgery a churros", "Michael's Bistro a TrdloBar"] },
+        { "icon": "buoy", "title": "Půjčovna na vodu", "text": "Denně od 10 do 18 hodin, platí se i kartou.", "points": ["paddleboard nebo kajak 250 Kč za hodinu", "šlapadlo 300 Kč za hodinu", "motorové čluny a vodní skútry jsou zakázané"] }
+      ]
+    },
+    {
+      "type": "cards",
+      "id": "pravidla",
+      "nav": "Vstup a pravidla",
+      "icon": "list",
+      "h2": "Vstup a pravidla: co se u jezera Most smí a nesmí",
+      "html": "<p>Vstupné ani parkovné se tu neplatí a k jezeru můžete celý rok. Pravidla stanovuje návštěvní řád státního podniku DIAMO, který jezero spravuje. Plavčíci tu nejsou, koupe se na vlastní nebezpečí.</p>",
+      "cards": [
+        { "icon": "check", "title": "Co se smí", "text": "Koupání, sport a procházky po celý rok.", "points": ["koupání zdarma na plážích", "paddleboard, kajak, šlapadla, plachetnice", "potápění na vlastní nebezpečí", "kolo a běh po okruhu kolem jezera"] },
+        { "icon": "cross", "title": "Co se nesmí", "text": "Kvůli čistotě vody a bezpečnosti.", "negative": true, "points": ["rybařit", "jezdit na motorových člunech a skútrech", "vjíždět autem na cestu kolem jezera", "kempovat, parkovat karavany a rozdělávat oheň", "brát psy na hlavní pláž"] }
+      ]
+    },
+    {
+      "type": "html",
+      "id": "pes",
+      "nav": "Se psem",
+      "icon": "paw",
+      "h2": "Jezero Most se psem",
+      "html": "<p>Jezero Most patří k místům, kde se se psem vykoupete bez starostí. Na hlavní pláž psi nesmějí, mají ale tři vlastní pláže. Největší je jižní psí pláž, kde je v létě i kiosek a parkoviště asi 250 m od vody. Dvě severní psí pláže jsou klidnější, ale s prudším vstupem do vody a bez občerstvení.</p>"
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi",
+      "h2": "Jezero Most s dětmi",
+      "html": "<p>Pro rodiny je nejlepší hlavní pláž: kousek od parkoviště, s toaletami, občerstvením, lehátky a moly do vody. Pláž je oblázková, malým dětem se proto hodí boty do vody. Plavčík tu není a jezero je hluboké, děti proto mějte pořád na očích.</p>",
+      "points": ["toalety, pítka a občerstvení na hlavní pláži", "šlapadla k zapůjčení", "parkoviště zdarma asi 150 m od vody", "oblázková pláž, hodí se boty do vody"]
+    },
+    {
+      "type": "cards",
+      "id": "okruh",
+      "nav": "Okruh",
+      "icon": "bike",
+      "h2": "Okruh kolem jezera Most: zhruba 9 km",
+      "html": "<p>Kolem jezera vede okruh dlouhý zhruba 9 km, zpevněný asfaltovým recyklátem. Pěšky ho obejdete asi za 2 hodiny (náš odhad podle délky), na kole zhruba za půl hodiny. Cesta je ale úzká a v létě rušná, na brusle se proto víc hodí okruh u nedaleké <a href=\"/koupaliste/vn-vrbensky-kemp-matylda/\">Matyldy</a>.</p>",
+      "stats": [["9 km", "okruh kolem jezera"], ["2,5 km", "naučná stezka"], ["399 m", "vrch Hněvín nad jezerem"], ["251 ha", "ptačí park"]],
+      "cards": [
+        { "icon": "leaf", "title": "Naučná stezka", "text": "Stezka na jižních svazích ukazuje, jak se jezero napouštělo.", "points": ["délka 2,5 km", "výhled na jezero a Hněvín"] },
+        { "icon": "sun", "title": "Ptačí park Střimická výsypka", "text": "Na východním okraji jezera je od června 2025 největší ptačí park v Česku.", "points": ["251 ha, spravuje Česká společnost ornitologická", "v zimě tu bývají tisíce vodních ptáků"] }
+      ]
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se k jezeru Most dostat a kde zaparkovat",
+      "html": "<p>K jezeru jezdí městský autobus a u hlavní pláže je velké parkoviště zdarma. Na cestu kolem jezera se ale autem nesmí.</p>",
+      "address": "Jezero Most, Most",
+      "tabs": [
+        { "mode": "bus", "label": "Autobusem", "lines": ["16"], "text": "Linka 16 MHD Most a Litvínov jezdí na zastávku Jezero Most přes 1. náměstí a obchodní dům Prior. Ve všední den mimo sezónu zhruba jednou za hodinu." },
+        { "mode": "car", "label": "Autem", "lines": [], "text": "U hlavní pláže je parkoviště zdarma pro zhruba 200 aut, asi 150 m od vody, a další místa na nezpevněné ploše. K jižní psí pláži patří vlastní parkoviště asi 250 m od vody." },
+        { "mode": "walk", "label": "Pěšky", "lines": [], "text": "Od přesunutého kostela Nanebevzetí Panny Marie je to k jezeru asi 1,5 km, tedy zhruba 20 minut chůze." },
+        { "mode": "bike", "label": "Na kole", "lines": [], "text": "Kolem jezera vede okruh zhruba 9 km a přes Střimickou výsypku cyklotrasa 3113 z Mostu do Braňan. U pláže jsou nabíječky elektrokol." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "historie",
+      "nav": "Historie",
+      "icon": "calendar",
+      "h2": "Jak vzniklo jezero Most",
+      "html": "<p>Jezero leží na místě, kde stávalo staré královské město Most. Kvůli uhlí pod ním ho zbořili a těžilo se tu až do roku 1999. Napouštění vodou z Ohře trvalo šest let a dnes má jezero 309 ha, objem asi 70 milionů m³ a hladinu ve výšce 199 m nad mořem, zhruba 30 m pod okolním terénem.</p>",
+      "items": [
+        ["1965 až 1987", "Staré město Most je postupně zbořeno kvůli těžbě uhlí."],
+        ["1975", "Gotický kostel Nanebevzetí Panny Marie přesunuli po kolejích o 841 m."],
+        ["1999", "Těžba v lomu Ležáky končí 31. srpna."],
+        ["2008", "24. října začíná napouštění vodou z řeky Ohře."],
+        ["2012 a 2013", "Napouštění je dva roky přerušené."],
+        ["2014", "V září hladina dosáhla provozní výšky 199 m."],
+        ["2020", "Jezero se 12. září otevírá veřejnosti."],
+        ["2021", "Jezdí sem městský autobus a hygienici začínají sledovat vodu."],
+        ["2025", "Na východním okraji se otevírá ptačí park Střimická výsypka."]
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Most, nebo Milada",
+      "icon": "wave",
+      "h2": "Jezero Most, nebo jezero Milada?",
+      "html": "<p>Obě jezera vznikla zatopením hnědouhelných dolů, obě jsou zdarma a obě mají výbornou vodu. Most je větší, hlubší a se psem tu máte víc možností. Milada má asfaltový okruh vhodný i pro brusle a v létě bezplatný autobus z Ústí.</p>",
+      "other": "1001444",
+      "rows": [
+        ["Vstup", "zdarma", "zdarma"],
+        ["Plocha", "309 ha", "252 ha"],
+        ["Největší hloubka", "71 m", "24,7 m"],
+        ["Otevřeno veřejnosti", "od roku 2020", "od roku 2015"],
+        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
+        ["Psi", "tři vlastní pláže", "jen vyhrazená část hlavní pláže"],
+        ["Okruh", "zhruba 9 km", "10,5 km, i na brusle"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Jak dlouho trvá obejít jezero Most?", "Okruh kolem jezera měří zhruba 9 km, pěšky ho obejdete asi za 2 hodiny. Na kole to zvládnete zhruba za půl hodiny."],
+    ["Jak hluboké je jezero Most?", "Nejhlubší místo má 71 m, průměrná hloubka je kolem 22 m. U pláží se do vody vstupuje po molech a oblázcích."],
+    ["Jak dlouho se napouštělo jezero Most?", "Šest let. Napouštění vodou z Ohře začalo 24. října 2008, v letech 2012 a 2013 bylo přerušené a hladina dosáhla provozní výšky v září 2014."],
+    ["Kolik stupňů má Mostecké jezero?", "Aktuální teplotu vody zveřejňuje živě státní podnik DIAMO na svém webu. Jezero je hluboké, takže se v létě u hladiny prohřeje, ale v hloubce zůstává studené."],
+    ["Jaká je rozloha jezera Most?", "Podle správce DIAMO má jezero 309 ha, je dlouhé zhruba 2,5 až 3 km a široké 1,5 km. Je tak o něco větší než Máchovo jezero."],
+    ["Kde zaparkovat u jezera Most?", "Na parkovišti zdarma u hlavní pláže pro zhruba 200 aut, asi 150 m od vody. K jižní psí pláži patří vlastní parkoviště. Na cestu kolem jezera se autem nesmí."],
+    ["Jaká je kvalita vody v jezeře Most?", "Výborná. Při posledním odběru měla voda stupeň {lastQ} a od začátku měření v roce 2021 dostala při všech 96 rozborech nejlepší stupeň 1."],
+    ["Jak vzniklo jezero Most?", "Zatopením hnědouhelného lomu Ležáky na místě zbořeného starého Mostu. Těžba skončila v roce 1999, napouštění vodou z Ohře trvalo od roku 2008 do roku 2014 a veřejnosti se jezero otevřelo 12. září 2020."],
+    ["Kolik km má okruh kolem jezera Most?", "Zhruba 9 km. Správce uvádí délku břehu 8,6 km, cesta kolem jezera je o kus delší."],
+    ["Jaká je teplota vody v jezeře Most?", "Živě ji měří a zveřejňuje státní podnik DIAMO spolu s průhledností vody a webkamerou. V létě se voda u hladiny ohřeje na koupání, v hloubce zůstává studená."],
+    ["Platí se u jezera Most vstupné?", "Ne. Koupání i parkování je zdarma a k jezeru můžete celý rok. Platí se jen občerstvení, půjčovna a skříňky."]
+  ],
+  "schema": {
+    "type": ["LakeBodyOfWater", "TouristAttraction"],
+    "free": true,
+    "pets": true,
+    "address": { "addressLocality": "Most", "addressRegion": "Ústecký kraj" },
+    "sameAs": ["https://www.diamo.cz/cs/milada-most/jezero/most", "https://mosteckejezero.com/", "https://cs.wikipedia.org/wiki/Jezero_Most"]
+  },
+  "sources": [
+    { "nazev": "DIAMO: jezera Milada a Most", "url": "https://www.diamo.cz/cs/milada-most/jezera" },
+    { "nazev": "DIAMO: jezero Most", "url": "https://www.diamo.cz/cs/milada-most/jezero/most" },
+    { "nazev": "DIAMO: časté dotazy k návštěvnímu řádu jezera Most", "url": "https://www.diamo.cz/cs/milada-most/provozni-informace-dokumenty" },
+    { "nazev": "Mostecké jezero: Poznej jezero Most", "url": "https://mosteckejezero.com/poznej-jezero-most/" },
+    { "nazev": "Wikipedie: Jezero Most", "url": "https://cs.wikipedia.org/wiki/Jezero_Most" },
+    { "nazev": "Kudy z nudy", "url": "https://www.kudyznudy.cz/aktivity/jezero-most" },
+    { "nazev": "IDOS: MHD Most a Litvínov", "url": "https://idos.cz/most/odjezdy/" }
+  ]
+}
