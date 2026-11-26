@@ -1,0 +1,162 @@
+{
+  "id": 30225,
+  "h1": "Jezero Chmelař u Úštěku: koupání, kemp a pirátské bitvy",
+  "eyebrow": "Rybník Chmelař · Úštěk, okres Litoměřice",
+  "weatherWhere": "u jezera Chmelař",
+  "faqName": "jezeře Chmelař",
+  "nearbyH2": "Další koupání v okolí Litoměřic",
+  "lead": "Jezero Chmelař u Úštěku je oblíbené letní místo s písčitou pláží, kempem a spoustou zábavy u vody. Rozlévá se na 67 ha a v létě se tu koupe z velké písčité pláže s pozvolným vstupem. Dospělý zaplatí za den 40 Kč, druhá pláž je zdarma a v červenci sem každý rok připlouvají piráti.",
+  "updated": "2026-11-26",
+  "keywords": {
+    "primary": "jezero Chmelař",
+    "secondary": ["jezero Chmelař Úštěk", "Chmelař Úštěk", "kemp Úštěk", "jezero Chmelař kvalita vody", "jezero Chmelař akce", "jezero Chmelař recenze", "rybník Chmelař"]
+  },
+  "kpis": [
+    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
+    { "kind": "quality", "label": "rozborů za 5 let vyhovělo" },
+    { "icon": "ticket", "value": "40", "unit": "Kč", "label": "zaplatí dospělý za den, druhá pláž zdarma", "href": "#vstupne" },
+    { "icon": "wave", "value": "67", "unit": "ha", "label": "má rekreační vodní plocha", "href": "#historie" },
+    { "icon": "tent", "value": "600", "pre": "od", "unit": "Kč", "label": "stojí noc v chatce v kempu Úštěk", "href": "#kemp" }
+  ],
+  "status": {
+    "pool": [
+      { "from": "2026-06-15", "to": "2026-09-15", "open": "10:00", "close": "17:00" }
+    ],
+    "poolSeasonEnd": "2026-09-15",
+    "offText": "Hlavní pláž je otevřená zhruba od poloviny června do poloviny září."
+  },
+  "links": [
+    { "icon": "ticket", "label": "Vstupné a parkovné", "sub": "Kemp Úštěk u jezera Chmelař", "url": "https://www.kempustek.cz/vstupne-a-parkovne" },
+    { "icon": "tent", "label": "Ceník chatek", "sub": "kemp města Úštěk", "url": "https://www.kempustek.cz/cenik" },
+    { "icon": "list", "label": "Provozní řády", "sub": "hlavní a druhá pláž", "url": "https://www.kempustek.cz/provozni-rady" },
+    { "icon": "flask", "label": "Rozbory vody", "sub": "KHS Ústeckého kraje", "url": "https://old.khsusti.cz/php/koupani/kv.php?k=4" }
+  ],
+  "sections": [
+    {
+      "type": "prices",
+      "id": "vstupne",
+      "nav": "Vstupné",
+      "icon": "ticket",
+      "h2": "Vstupné na jezero Chmelař",
+      "html": "<p>Na hlavní pláž zaplatí dospělý 40 Kč za den, děti, senioři a lidé s průkazem ZTP 20 Kč. Za auto se platí 50 Kč. Platí se jen hotově, kartu si proto nechte doma. Hosté kempu mají vstup na pláž v ceně ubytování, s výjimkou dnů s kulturní akcí.</p>",
+      "tabs": [
+        { "label": "Vstupné", "cols": ["Kdo", "Cena za den"], "rows": [["Dospělý", "40 Kč"], ["Dítě", "20 Kč"], ["Senior, ZTP", "20 Kč"], ["Druhá pláž", "zdarma"]] },
+        { "label": "Parkovné", "cols": ["Vozidlo", "Cena za den"], "rows": [["Auto", "50 Kč"], ["Motorka", "30 Kč"], ["Karavan", "150 Kč"], ["Obytné auto", "200 Kč"], ["Autobus", "100 Kč"]] }
+      ],
+      "source": "Ceník podle <a href=\"https://www.kempustek.cz/vstupne-a-parkovne\" target=\"_blank\" rel=\"noopener\">webu Kempu Úštěk</a>. Platí se jen v hotovosti."
+    },
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Jezero Chmelař a kvalita vody",
+      "html": "<p>Hygienici sledují Chmelař od roku {firstYear}. {seasonVerdict} Voda tu nejčastěji dostává stupeň 2, tedy vhodná ke koupání se zhoršenými vlastnostmi, bývá trochu zakalená a méně průhledná. V létě 2026 měla několikrát stupeň 3. Za posledních pět sezón vyhovělo {reliability} % rozborů, horší výsledky přišly hlavně v letech 2022 a 2023.</p><p>Chmelař je rybník, ne hluboké jezero po těžbě, a voda v něm proto bývá méně průhledná. V horkém létě se vyplatí podívat na poslední rozbor.</p>",
+      "temp": "<p><b>Teplotu vody</b> provozovatel nezveřejňuje. Rybník se v létě rychle prohřeje, voda bývá příjemně teplá už v červnu.</p>"
+    },
+    {
+      "type": "cards",
+      "id": "plaze",
+      "nav": "Pláže",
+      "icon": "wave",
+      "h2": "Pláže u jezera Chmelař",
+      "html": "<p>U Chmelaře najdete dvě velké písčité pláže. Hlavní pláž spravuje město Úštěk a je na ní všechno, co k pohodovému dni u vody patří. Druhá pláž je zdarma a klidnější. Neplavci se mají držet v mělčině, první pomoc najdete na recepci a v půjčovně loděk.</p>",
+      "cards": [
+        { "icon": "sun", "title": "Hlavní pláž", "text": "Písčitá i travnatá pláž s pozvolným vstupem do vody.", "points": ["WC zdarma, sprcha 20 Kč", "restaurace Koliba a stánky", "dětské hřiště a plážový volejbal", "půjčovna loděk, šlapadel a paddleboardů"] },
+        { "icon": "leaf", "title": "Druhá pláž", "text": "Vstup zdarma, otevřená od června do září.", "points": ["klidnější než hlavní pláž", "psi se smějí koupat u hráze a u mostku", "bez stálého zázemí"] }
+      ]
+    },
+    {
+      "type": "prices",
+      "id": "pujcovna",
+      "nav": "Půjčovna",
+      "icon": "buoy",
+      "h2": "Půjčovna loděk a šlapadel na Chmelaři",
+      "html": "<p>Projet se po jezeře si můžete na lodičce, šlapadle nebo kajaku. Na pláži se dají půjčit i lehátka a slunečníky a v kempu stolní tenis nebo kulečník. Platí se hotově.</p>",
+      "tabs": [
+        { "label": "Půjčovna", "cols": ["Co", "Cena"], "rows": [["Lodička", "60 Kč"], ["Kajak", "80 Kč"], ["Šlapadlo pro 4", "100 Kč"], ["Lehátko nebo slunečník", "150 Kč za den"], ["Set 2 lehátka a slunečník", "400 Kč za den"], ["Stolní tenis, kulečník", "50 Kč"]] }
+      ],
+      "source": "Podle <a href=\"https://www.kempustek.cz/pujcovne\" target=\"_blank\" rel=\"noopener\">webu Kempu Úštěk</a>. Časovou jednotku u loděk web neuvádí."
+    },
+    {
+      "type": "prices",
+      "id": "kemp",
+      "nav": "Kemp",
+      "icon": "tent",
+      "h2": "Kemp Úštěk u jezera Chmelař",
+      "html": "<p>Kemp provozuje město Úštěk a má tři části s chatkami různých velikostí, od jednoduchých áček po nové srubové chaty. Hlavní sezóna 2027 poběží od 18. června do 5. září, rezervace se otevírají 25. ledna 2027. Za týdenní pobyt dostanete slevu 10 %.</p>",
+      "tabs": [
+        { "label": "Chatky 2027", "cols": ["Chatka", "Cena za noc"], "rows": [["Áčko, 2 lůžka", "600 Kč"], ["Srub, 4 lůžka", "900 Kč"], ["Chatka, 4 lůžka", "1 350 Kč"], ["Novostavba, 4 lůžka", "1 350 Kč"], ["Novostavba, 6 lůžek", "1 750 Kč"]], "note": "Lidé nad 18 let platí poplatek z pobytu 25 Kč za den. Ceny místa pro stan a karavan jsou v ceníku na webu kempu." }
+      ],
+      "source": "Ceník 2027 podle <a href=\"https://www.kempustek.cz/cenik\" target=\"_blank\" rel=\"noopener\">webu Kempu Úštěk</a>. Recepce: 736 754 828."
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi a psem",
+      "h2": "Chmelař Úštěk s dětmi a se psem",
+      "html": "<p>Pro rodiny je Chmelař výborné místo. Pláž má pozvolný vstup a mělčinu, děti platí jen 20 Kč a u vody je hřiště i půjčovna šlapadel. Se psem ale na hlavní pláž nechoďte, psi tam nesmějí ani na trávník vedle ní. Na druhé pláži se mohou koupat u hráze a u mostku, jinde musí být na vodítku.</p>",
+      "points": ["pozvolný vstup a mělčina pro neplavce", "děti za 20 Kč", "dětské hřiště a šlapadla", "psi jen na druhé pláži u hráze a mostku"]
+    },
+    {
+      "type": "html",
+      "id": "akce",
+      "nav": "Akce",
+      "icon": "calendar",
+      "h2": "Akce na jezeře Chmelař",
+      "html": "<p>Největší akcí roku jsou pirátské bitvy. Každý červenec na Chmelař „připlouvají“ piráti, Španělé i kanibalové a přijde se na ně podívat několik tisíc lidí. V roce 2027 se konají 17. července. Sezónu tradičně otevírá akce Zahájení sezóny na Chmelaři, v roce 2027 12. června.</p>"
+    },
+    {
+      "type": "story",
+      "id": "historie",
+      "nav": "Historie",
+      "icon": "calendar",
+      "h2": "Rybník Chmelař: jak vznikl",
+      "html": "<p>Chmelař vznikl na počátku 60. let na místě bývalého středověkého Velkého rybníka. Drží ho 400 m dlouhá hráz a pod hladinou zmizela osada Zelená vesnice. Dnes je to rekreační vodní plocha o rozloze 67 ha s dvěma pískovými plážemi a sportovním areálem.</p>",
+      "items": [
+        ["středověk", "Na místě stojí Velký rybník."],
+        ["začátek 60. let", "Vzniká jezero Chmelař s hrází dlouhou 400 m."],
+        ["2007", "Hygienici začínají pravidelně sledovat kvalitu vody."],
+        ["dnes", "Kemp a koupaliště provozuje město Úštěk."]
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Chmelař, nebo Žernosecké",
+      "icon": "wave",
+      "h2": "Chmelař, nebo Žernosecké jezero?",
+      "html": "<p>Obě místa leží na Litoměřicku a obě mají písčité břehy. Chmelař nabízí víc zázemí, kemp s chatkami a akce pro rodiny. Žernosecké jezero je velká zatopená pískovna u Labe, kam se dá doplout i přívozem z Lovosic.</p>",
+      "other": "X-US-ZERNOSEKY",
+      "rows": [
+        ["Vstup", "40 Kč, druhá pláž zdarma", "volně přístupné"],
+        ["Plocha", "67 ha", "asi 90 ha"],
+        ["Kvalita vody", "rozbory hygieniků", "hygienici nesledují"],
+        ["Ubytování", "kemp města Úštěk", "Marina Labe a kemp Píšťany"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kolik stojí vstup na jezero Chmelař?", "Dospělý zaplatí na hlavní pláži 40 Kč za den, děti, senioři a ZTP 20 Kč. Parkování auta stojí 50 Kč. Druhá pláž je zdarma."],
+    ["Jaká je kvalita vody v jezeře Chmelař?", "Voda nejčastěji dostává stupeň 2, tedy vhodná ke koupání se zhoršenými vlastnostmi. Při posledním odběru měla stupeň {lastQ}, za pět let vyhovělo {reliability} % rozborů."],
+    ["Můžu na Chmelař se psem?", "Na hlavní pláž psi nesmějí. Na druhé pláži se mohou koupat u hráze a u mostku a jinde musí být na vodítku."],
+    ["Kdy je otevřená pláž na Chmelaři?", "Hlavní pláž je podle provozního řádu otevřená od 15. června do 15. září, denně od 10 do 17 hodin, za příznivého počasí."],
+    ["Kolik stojí chatka v kempu Úštěk?", "V sezóně 2027 stojí áčko pro dva 600 Kč za noc a čtyřlůžková chatka od 900 do 1 750 Kč podle typu. Za týden je sleva 10 %."],
+    ["Kdy jsou pirátské bitvy na Chmelaři?", "Každý rok v červenci. V roce 2027 se konají 17. července."],
+    ["Dá se na Chmelaři půjčit loďka?", "Ano, na hlavní pláži je půjčovna loděk, kajaků, šlapadel i paddleboardů. Lodička stojí 60 Kč, šlapadlo pro čtyři 100 Kč."],
+    ["Kdo provozuje jezero Chmelař?", "Koupaliště i kemp provozuje město Úštěk. Recepce kempu má telefon 736 754 828."]
+  ],
+  "schema": {
+    "address": { "streetAddress": "Levínská 136", "postalCode": "411 45", "addressLocality": "Úštěk", "addressRegion": "Ústecký kraj" },
+    "telephone": "+420 736 754 828",
+    "email": "hnojilkova@mesto-ustek.cz",
+    "sameAs": ["https://www.kempustek.cz/"],
+    "priceRange": "20 až 40 Kč",
+    "operator": "Město Úštěk"
+  },
+  "sources": [
+    { "nazev": "Kemp Úštěk u jezera Chmelař", "url": "https://www.kempustek.cz/" },
+    { "nazev": "Kemp Úštěk: vstupné a parkovné", "url": "https://www.kempustek.cz/vstupne-a-parkovne" },
+    { "nazev": "Kemp Úštěk: provozní řády", "url": "https://www.kempustek.cz/provozni-rady" },
+    { "nazev": "České středohoří: jezero Chmelař", "url": "https://stredohori.cz/en/detail/lake-chmelar-ustek" }
+  ]
+}

@@ -76,6 +76,9 @@ export function loadSites() {
   for (let i = 0; i < nat.length; i++) for (let j = i + 1; j < nat.length; j++) {
     if (nat[i].district === nat[j].district && haversine(nat[i], nat[j]) < GROUP_KM) parent[find(i)] = find(j);
   }
+  // ruční sloučení: doplněk { mergeInto: ID } připojí bod k jinému místu (jedna stránka pro víc pláží jedné nádrže)
+  const idxById = new Map(nat.map((p, i) => [p.id, i]));
+  nat.forEach((p, i) => { const t = extras[p.id]?.mergeInto; if (t && idxById.has(+t)) parent[find(i)] = find(idxById.get(+t)); });
   const groups = new Map();
   nat.forEach((p, i) => { const r = find(i); if (!groups.has(r)) groups.set(r, []); groups.get(r).push(p); });
 
@@ -143,7 +146,7 @@ export function loadSites() {
     if (dup) { console.warn(`  ! ${m.name} je duplicitní s „${dup.name}“ – přeskočeno`); continue; }
     const extra = extras[m.id] || null;
     const name = extra?.name || m.name;
-    let slug = slugify(name);
+    let slug = extra?.slug || slugify(name);
     if (usedSlugs.has(slug)) slug += '-' + slugify(m.okres);
     usedSlugs.add(slug);
     sites.push({

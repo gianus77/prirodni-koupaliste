@@ -153,6 +153,25 @@
     "fee": "80 Kč",
     "depth": "až 60 m"
   },
+  "30121": {
+    "overeno": true,
+    "overenoDatum": "2026-11-26",
+    "slug": "vodni-nadrz-nechranice",
+    "oldSlugs": [
+      "vn-nechranice-kemp-u-hraze",
+      "vn-nechranice-tusimice"
+    ],
+    "displayName": "Vodní nádrž Nechranice",
+    "type": "prehrada",
+    "seoTitle": "Vodní nádrž Nechranice: koupání, kempy a pláže zdarma",
+    "seoDescription": "Kemp Nechranice u hráze, pláže zdarma a vodní dílo s nejdelší sypanou hrází ve střední Evropě. Poradíme, kde se na přehradě Nechranice koupat.",
+    "description": "Vodní nádrž Nechranice je obří přehrada na Ohři mezi Kadaní, Chomutovem a Žatcem. Koupe se zdarma z přírodních břehů u hráze, u Tušimic i u Vikletic, kde stojí kempy a jachtklub.",
+    "photo": "File:Nechranice-Č.středohoří.JPG",
+    "photoAlt": "Hladina vodní nádrže Nechranice s vrcholy Českého středohoří na obzoru",
+    "nameLoc": "na Nechranicích",
+    "fee": null,
+    "depth": "až 46 m"
+  },
   "30122": {
     "overeno": true,
     "overenoDatum": "2026-11-26",
@@ -186,6 +205,20 @@
     "fee": null,
     "depth": "do 4 m",
     "web": "https://www.matyldamost.cz/"
+  },
+  "30124": {
+    "overeno": true,
+    "overenoDatum": "2026-11-26",
+    "slug": "opram-varvazov",
+    "oldSlugs": [
+      "zbytkova-jama-dolu-varvazov"
+    ],
+    "displayName": "Lom Oprám u Varvažova",
+    "seoTitle": "Oprám Varvažov: koupání v zatopeném lomu zdarma u Ústí",
+    "seoDescription": "Zatopený lom Oprám u Varvažova láká písčitou pláží v zeleni a vstupem zdarma. Jaká je kvalita vody, kde zaparkovat a co si vzít s sebou? Poradíme.",
+    "description": "Lom Oprám u Varvažova je zatopený lom s písčitou pláží a pozvolným vstupem u silnice z Ústí do Telnice. Vstup je zdarma, zázemí ani plavčík tu nejsou.",
+    "nameLoc": "v lomu Oprám",
+    "fee": null
   },
   "30140": {
     "overeno": false,
@@ -314,6 +347,22 @@
     "mhd": "Autobus z Ostravy do Hlučína",
     "parking": "Placené parkoviště u areálu"
   },
+  "30215": {
+    "overeno": true,
+    "overenoDatum": "2026-11-26",
+    "slug": "prirodni-koupaliste-mikulasovice",
+    "oldSlugs": [
+      "mikulasovice"
+    ],
+    "displayName": "Přírodní koupaliště Mikulášovice",
+    "seoTitle": "Přírodní koupaliště Mikulášovice: koupání v lese za 30 Kč",
+    "seoDescription": "Koupaliště Mikulášovice láká čistou vodou, skokanskou věží a brouzdalištěm. Vstup stojí jen 30 Kč, chatky přímo u vody. Mrkněte na ceník a fotky.",
+    "description": "Přírodní koupaliště Mikulášovice leží v lese u Českého Švýcarska. Má rybníčky pro plavce i neplavce, skokanskou věž, brouzdaliště a chatky. Vstup stojí 30 Kč.",
+    "photo": "File:Koupaliště Mikulášovice 3042u.jpg",
+    "photoAlt": "Přírodní koupaliště Mikulášovice s travnatým břehem a lesem kolem vody",
+    "nameLoc": "na koupališti Mikulášovice",
+    "fee": "30 Kč"
+  },
   "30219": {
     "overeno": true,
     "overenoDatum": "2026-11-26",
@@ -326,6 +375,23 @@
     "dog": false,
     "depth": "do 4 m",
     "web": "https://kamencovejezero.cz/"
+  },
+  "30225": {
+    "overeno": true,
+    "overenoDatum": "2026-11-26",
+    "slug": "jezero-chmelar",
+    "oldSlugs": [
+      "rybnik-chmelar-hlavni-plaz"
+    ],
+    "displayName": "Jezero Chmelař",
+    "seoTitle": "Jezero Chmelař: písčitá pláž, kemp u vody a pirátské bitvy",
+    "seoDescription": "Chmelař Úštěk vás čeká s písčitou pláží za 40 Kč, kempem s chatkami a půjčovnou šlapadel. Jaká je tu kvalita vody a kdy jsou akce? Poradíme vám.",
+    "description": "Jezero Chmelař u Úštěku má velkou písčitou pláž s pozvolným vstupem, kemp města Úštěk s chatkami a půjčovnu loděk. Dospělý zaplatí 40 Kč, druhá pláž je zdarma.",
+    "photoAlt": "Jezero Chmelař u Úštěku s pláží a lesem na břehu",
+    "nameLoc": "na jezeře Chmelař",
+    "fee": "40 Kč",
+    "dog": false,
+    "web": "https://www.kempustek.cz/"
   },
   "30238": {
     "displayName": "Hostivařská přehrada",
@@ -455,6 +521,11 @@
     "season": "červen–srpen",
     "mhd": "Autobus 15 – zastávka Chomoutov",
     "parking": "Parkoviště u jezera"
+  },
+  "110464": {
+    "overeno": true,
+    "overenoDatum": "2026-11-26",
+    "mergeInto": 30121
   },
   "164866": {
     "overeno": true,
@@ -873,5 +944,31 @@
     "photo": "File:Most Inteligence 2022 05.jpg",
     "photoAlt": "Vltava u Braníku z Mostu Inteligence v létě, zelené břehy a zalesněné stráně nad řekou"
   },
-  "_navod": "Redakční doplňky k oficiálním datům. Klíč = oficiální ID odběrového bodu MZ ČR. Pole: name (přepíše název), type (rybnik|lom|prehrada|biotop|piskovna|jezero|reka|koupaliste), description, fee (text, null = zdarma), dog (true/false), amenities [wc, sprchy, obcerstveni, parkovani, pujcovna, plavcik, detske, nudi, bezbarier, kemp, molo], bottom, entry, depth, season, mhd, parking, overeno (true až po ověření)."
+  "_navod": "Redakční doplňky k oficiálním datům. Klíč = oficiální ID odběrového bodu MZ ČR. Pole: name (přepíše název), type (rybnik|lom|prehrada|biotop|piskovna|jezero|reka|koupaliste), description, fee (text, null = zdarma), dog (true/false), amenities [wc, sprchy, obcerstveni, parkovani, pujcovna, plavcik, detske, nudi, bezbarier, kemp, molo], bottom, entry, depth, season, mhd, parking, overeno (true až po ověření).",
+  "X-US-CHABAROVICE": {
+    "overeno": true,
+    "overenoDatum": "2026-11-26",
+    "slug": "koupaliste-chabarovice",
+    "oldSlugs": [
+      "velky-lucni-rybnik-chabarovice"
+    ],
+    "displayName": "Přírodní koupaliště Chabařovice",
+    "seoTitle": "Koupaliště Chabařovice: rybník u kempu, kousek od Milady",
+    "seoDescription": "Autokemp Chabařovice stojí přímo u přírodního rybníka a k jezeru Milada je to necelé 2 km. Chatky od 750 Kč, sezóna od května do září. Mrkněte.",
+    "description": "Přírodní koupaliště Chabařovice je rybník u autokempu s chatovou osadou, necelé 2 km od jezera Milada. Kemp je otevřený od května do září.",
+    "nameLoc": "na koupališti Chabařovice",
+    "dog": true,
+    "web": "https://www.autokemp-chabarovice.cz/"
+  },
+  "X-US-ZERNOSEKY": {
+    "overeno": true,
+    "overenoDatum": "2026-11-26",
+    "slug": "zernosecke-jezero",
+    "seoTitle": "Žernosecké jezero: písčité břehy a přívoz z Lovosic",
+    "seoDescription": "Píšťanské jezero u Labe láká písčitými břehy jako u moře, kempem u mariny a přívozem z Lovosic. Jak se tam dostat a jaká je tu voda? Poradíme.",
+    "description": "Žernosecké neboli Píšťanské jezero je zatopená pískovna o rozloze asi 90 ha u Labe pod Radobýlem. Má písčité břehy, marinu s kempem a přívoz z Lovosic.",
+    "photo": "File:Žernosecké jezero, píšťanská pláž.jpg",
+    "photoAlt": "Píšťanská pláž u Žernoseckého jezera s vrchem Radobýl v pozadí",
+    "nameLoc": "na Žernoseckém jezeře"
+  }
 }

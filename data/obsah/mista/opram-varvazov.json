@@ -1,0 +1,127 @@
+{
+  "id": 30124,
+  "h1": "Lom Oprám u Varvažova: koupání v zatopeném lomu u Ústí",
+  "eyebrow": "Zatopený lom · Varvažov u Telnice, okres Ústí nad Labem",
+  "weatherWhere": "u Varvažova",
+  "faqName": "lomu Oprám",
+  "nearbyH2": "Další koupání v okolí Ústí nad Labem",
+  "lead": "Lom Oprám u Varvažova je zatopený lom s písčitou pláží v zeleni, jen kousek od silnice z Ústí nad Labem do Telnice. Vstup je zdarma, do vody se vchází pozvolna a v sezóně od května do září si sem místní jezdí odpočinout od města. Zázemí ani plavčík tu nejsou, stánek s občerstvením a parkoviště najdete asi 100 m od vody.",
+  "updated": "2026-11-26",
+  "keywords": {
+    "primary": "Oprám Varvažov",
+    "secondary": ["lom Oprám", "lom Oprám u Varvažova", "zatopený lom Oprám", "lom Varvažov", "Oprám Varvažov kvalita vody", "Oprám Varvažov recenze", "přírodní koupaliště Varvažov"]
+  },
+  "kpis": [
+    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
+    { "kind": "quality", "label": "rozborů za 5 let vyhovělo" },
+    { "icon": "ticket", "value": "0", "unit": "Kč", "label": "stojí koupání v lomu", "href": "#plaz" },
+    { "icon": "parking", "value": "100", "pre": "asi", "unit": "m", "label": "je to od parkoviště k vodě", "href": "#doprava" },
+    { "icon": "buoy", "value": "bez", "unit": "plavčíka", "label": "koupání na vlastní nebezpečí", "href": "#plaz" }
+  ],
+  "status": {
+    "pool": [],
+    "alwaysOpen": true,
+    "offTitle": "Volně přístupný lom",
+    "offText": "Koupací sezóna podle obce Telnice trvá od května do září."
+  },
+  "bar": { "href": "#kvalita-vody", "icon": "drop", "label": "Stav vody" },
+  "links": [
+    { "icon": "list", "label": "Kudy z nudy", "sub": "přírodní koupaliště Varvažov", "url": "https://www.kudyznudy.cz/aktivity/prirodni-koupaliste-varvazov-zatopeny-lom-opram" },
+    { "icon": "pin", "label": "Obec Telnice", "sub": "správce koupaliště", "url": "https://www.obec-telnice.cz/" },
+    { "icon": "map", "label": "Lom Oprám na Mapy.com", "sub": "mapa a hodnocení", "url": "https://mapy.com/cs/?q=Pl%C3%A1%C5%BE%20rybn%C3%ADk%20Opr%C3%A1m%20Varva%C5%BEov" }
+  ],
+  "sections": [
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Oprám Varvažov a kvalita vody",
+      "html": "<p>Krajská hygienická stanice sleduje lom u Varvažova od roku {firstYear}. {seasonVerdict} Voda tu nejčastěji dostává stupeň 2, tedy vhodná ke koupání se zhoršenými vlastnostmi. V létě se ale umí zhoršit: v červenci 2026 měla třikrát za sebou stupeň 3 a v létě 2024 dokonce jednou stupeň 5, tedy zákaz koupání. Za posledních pět sezón vyhovělo {reliability} % rozborů.</p><p>Než do lomu v horkém létě skočíte, mrkněte na poslední rozbor nahoře na stránce.</p>",
+      "temp": "<p><b>Teplotu vody</b> nikdo nezveřejňuje. Před koupáním se podívejte na průhlednost a barvu vody.</p>"
+    },
+    {
+      "type": "cards",
+      "id": "plaz",
+      "nav": "Pláž",
+      "icon": "wave",
+      "h2": "Zatopený lom Oprám: pláž a co tu čekat",
+      "html": "<p>Lom Oprám láká hlavně přírodou. Písečná a travnatá pláž je obklopená zelení a do vody se vchází pozvolna, takže se tu dobře koupe i méně zdatným plavcům. Zázemí je ale opravdu skromné, počítejte s vlastním pitím a odpadky si odneste s sebou.</p>",
+      "cards": [
+        { "icon": "check", "title": "Co tu je", "text": "Klidné koupání v přírodě zdarma.", "points": ["písečná a travnatá pláž", "pozvolný vstup do vody", "stánek s občerstvením asi 100 m od vody", "parkoviště asi 100 m od vody"] },
+        { "icon": "cross", "title": "Co tu není", "text": "Počítejte s tím při plánování.", "negative": true, "points": ["WC, sprchy a převlékárny", "plavčík ani zdravotník", "půjčovna"] }
+      ]
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi",
+      "h2": "Lom Oprám u Varvažova s dětmi",
+      "html": "<p>Pozvolný vstup z písčité pláže se dětem líbí, plavčík tu ale není a hloubku lomu nikdo nezveřejňuje. Malé děti proto mějte pořád na očích. Kvůli chybějícím toaletám je lom lepší na kratší výlet než na celý den s malými dětmi. Pravidla pro psy obec nezveřejňuje.</p>",
+      "points": ["pozvolný vstup z písčité pláže", "vstup zdarma", "bez plavčíka a bez toalet", "občerstvení asi 100 m od pláže"]
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se dostat k lomu Oprám u Varvažova",
+      "html": "<p>Lom leží u silnice číslo 13 mezi Chlumcem a Telnicí, cestou z Ústí nad Labem. Nejpohodlněji sem dojedete autem, parkoviště je asi 100 m od vody.</p>",
+      "address": "Lom Oprám, Varvažov, 403 38 Telnice",
+      "tabs": [
+        { "mode": "car", "label": "Autem", "lines": [], "text": "Jeďte po silnici číslo 13 z Ústí nad Labem směrem na Telnici, lom leží mezi Chlumcem a Telnicí. Parkoviště je asi 100 m od pláže." },
+        { "mode": "bike", "label": "Na výlet", "lines": [], "text": "V okolí vedou cyklotrasy a turistické stezky, třeba Po stopách bitvy u Chlumce s pomníky z napoleonských válek." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "historie",
+      "nav": "Historie",
+      "icon": "calendar",
+      "h2": "Lom Varvažov: jak vznikl",
+      "html": "<p>Oprám je hornické označení pro zatopené místo po těžbě. Hygienici ho vedou jako zbytkovou jámu dolu Varvažov. Co se tu přesně těžilo, zdroje neuvádějí. Dnes lom spravuje obec Telnice a slouží jako přírodní koupaliště.</p>",
+      "items": [
+        ["dříve", "V lomu u Varvažova se těží, po skončení těžby ho zaplaví voda."],
+        ["2006", "Hygienici začínají pravidelně sledovat kvalitu vody."],
+        ["2024", "Při jednom odběru v létě vyhlásili zákaz koupání (stupeň 5)."],
+        ["dnes", "Přírodní koupaliště obce Telnice, vstup zdarma."]
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Oprám, nebo Milada",
+      "icon": "wave",
+      "h2": "Lom Oprám, nebo jezero Milada?",
+      "html": "<p>Obě místa leží kousek od Ústí nad Labem a obě jsou zdarma. Lom Oprám je malý a klidný, s pláží v zeleni a parkováním kousek od vody. Jezero Milada je obří, má mnohem čistší vodu a zázemí na hlavní pláži, autem se ale do areálu nesmí.</p>",
+      "other": "1001444",
+      "rows": [
+        ["Vstup", "zdarma", "zdarma"],
+        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
+        ["Zázemí", "žádné, stánek 100 m", "WC, sprchy, občerstvení"],
+        ["Autem", "parkoviště 100 m od vody", "do areálu se nesmí"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kde přesně leží lom Oprám?", "U silnice číslo 13 mezi Chlumcem a Telnicí, cestou z Ústí nad Labem. Patří k Varvažovu, části obce Telnice."],
+    ["Je v lomu Oprám povoleno koupání?", "Ano, lom je přírodní koupaliště obce Telnice a hygienici tu měří kvalitu vody. Sezóna trvá od května do září, koupe se na vlastní nebezpečí."],
+    ["Jaká je kvalita vody v lomu Oprám?", "Nejčastěji stupeň 2. Při posledním odběru měla voda stupeň {lastQ}, za pět let vyhovělo {reliability} % rozborů. V létě 2024 platil jednou zákaz koupání."],
+    ["Platí se v lomu Oprám vstupné?", "Ne, koupání je zdarma."],
+    ["Kde se u lomu Oprám parkuje?", "Na parkovišti asi 100 m od vody."],
+    ["Je u lomu Oprám občerstvení?", "Přímo u vody ne, stánek s občerstvením je asi 100 m od pláže. Toalety ani sprchy tu nejsou."],
+    ["Je to stejný Oprám jako u Litvínova?", "Ne. Oprám je hornický název pro zatopené místo po těžbě a jmenuje se tak víc míst. Tahle stránka je o lomu u Varvažova u Ústí nad Labem."],
+    ["Můžu k lomu Oprám se psem?", "Pravidla pro psy obec Telnice nezveřejňuje. Na pláži buďte ohleduplní k ostatním."]
+  ],
+  "schema": {
+    "type": ["LakeBodyOfWater", "TouristAttraction"],
+    "free": true,
+    "address": { "addressLocality": "Telnice, Varvažov", "postalCode": "403 38", "addressRegion": "Ústecký kraj" },
+    "telephone": "+420 472 744 923",
+    "email": "podatelna@obec-telnice.cz",
+    "operator": "Obec Telnice"
+  },
+  "sources": [
+    { "nazev": "Kudy z nudy: Přírodní koupaliště Varvažov", "url": "https://www.kudyznudy.cz/aktivity/prirodni-koupaliste-varvazov-zatopeny-lom-opram" },
+    { "nazev": "Obec Telnice", "url": "https://www.obec-telnice.cz/" },
+    { "nazev": "cKlub: 6 tipů na přírodní koupaliště v Ústeckém kraji", "url": "https://www.cklub.cz/blog/koupaliste/6-tipu-na-prirodni-koupaliste-v-usteckem-kraji" }
+  ]
+}

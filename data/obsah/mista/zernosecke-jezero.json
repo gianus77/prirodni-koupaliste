@@ -1,0 +1,138 @@
+{
+  "id": "X-US-ZERNOSEKY",
+  "h1": "Žernosecké jezero: koupání u Labe pod Radobýlem",
+  "eyebrow": "Zatopená pískovna · Píšťany u Lovosic, okres Litoměřice",
+  "weatherWhere": "u Žernoseckého jezera",
+  "faqName": "Žernoseckém jezeře",
+  "nearbyH2": "Další koupání v okolí Litoměřic",
+  "lead": "Žernosecké jezero, kterému se říká také Píšťanské, je zatopená pískovna o rozloze asi 90 ha na pravém břehu Labe pod vrchem Radobýl. Písčité břehy připomínají mořskou pláž a z Lovosic sem v létě jezdí přívoz. Na jezeře se koupe, jezdí na windsurfu, plachtí i rybaří, a u vody je marina s restaurací a kempem.",
+  "updated": "2026-11-26",
+  "keywords": {
+    "primary": "Žernosecké jezero",
+    "secondary": ["Píšťanské jezero", "Žernosecké jezero koupání", "Žernosecké jezero kvalita vody", "Žernosecké jezero kemp", "Žernosecké jezero rybaření", "Žernosecké jezero vstupné", "Velké Žernoseky jezero", "Píšťany koupání", "Žernosecké jezero hloubka"]
+  },
+  "kpis": [
+    { "icon": "wave", "value": "90", "pre": "asi", "unit": "ha", "label": "má plocha jezera", "href": "#historie" },
+    { "icon": "ticket", "value": "30", "unit": "Kč", "label": "stojí přívoz z Lovosic pro dospělého", "href": "#doprava" },
+    { "icon": "calendar", "value": "1952", "pre": "od", "unit": "", "label": "se tu těžil písek, do roku 1977", "href": "#historie" },
+    { "icon": "flask", "value": "bez", "unit": "rozborů", "label": "hygienici vodu oficiálně nesledují", "href": "#voda" }
+  ],
+  "status": {
+    "pool": [],
+    "alwaysOpen": true,
+    "offTitle": "Volně přístupné jezero",
+    "offText": "Přívoz z Lovosic jezdí od května do září, v červenci a srpnu každý den."
+  },
+  "bar": { "href": "#doprava", "icon": "boat", "label": "Přívoz" },
+  "links": [
+    { "icon": "boat", "label": "Přívoz Lovosice až Píšťany", "sub": "jízdní řád a ceny", "url": "https://www.kudyznudy.cz/aktivity/privoz-lovosice-pistany" },
+    { "icon": "cup", "label": "Marina Labe", "sub": "restaurace, hotel a kemp", "url": "https://www.marinalabe.cz/" },
+    { "icon": "list", "label": "Lovosice: Píšťanské jezero", "sub": "informace města", "url": "https://www.mestolovosice.cz/volny-cas/p%C3%AD%C5%A1%C5%A5ansk%C3%A9-jezero" }
+  ],
+  "sections": [
+    {
+      "type": "html",
+      "id": "voda",
+      "nav": "Kvalita vody",
+      "icon": "drop",
+      "h2": "Žernosecké jezero a kvalita vody",
+      "html": "<p>Žernosecké jezero hygienici oficiálně nesledují, a proto pro něj nemáme úřední rozbory. Město Lovosice vodu popisuje jako čistou, jezero se ale napouští průsakem z Labe a se severní částí řeky ho spojuje asi 300 m dlouhý kanál. Před koupáním se podívejte na průhlednost a barvu vody, hlavně po velkých deštích.</p>"
+    },
+    {
+      "type": "cards",
+      "id": "koupani",
+      "nav": "Koupání",
+      "icon": "wave",
+      "h2": "Žernosecké jezero koupání: kde se vykoupat",
+      "html": "<p>Písčité břehy a dno Žernoseckého jezera vypadají jako mořská pláž, jen s výhledem na Radobýl. Koupe se z volných břehů, oficiální vstupné žádný zdroj neuvádí. Plavčík tu není a koupe se na vlastní nebezpečí.</p>",
+      "cards": [
+        { "icon": "sun", "title": "Píšťanská pláž", "text": "Písčitý břeh u Píšťan, nejsnáz dostupný z přívozu.", "points": ["písčité břehy i dno", "výhled na Radobýl", "u mariny restaurace a parkoviště"] },
+        { "icon": "buoy", "title": "Vodní sporty", "text": "Na jezeře je dost místa pro plachty.", "points": ["windsurfing a plachtění", "marina pro motorové lodě i plachetnice", "rybaření"] }
+      ]
+    },
+    {
+      "type": "cards",
+      "id": "kemp",
+      "nav": "Kemp",
+      "icon": "tent",
+      "h2": "Žernosecké jezero kemp a ubytování",
+      "html": "<p>Největší zázemí u jezera má resort Marina Labe v Píšťanech. Najdete tu restauraci s terasou a výhledem na jezero, hotel s 26 lůžky, ubytování na hausbótech i Kemp Píšťany. Restaurace v sezóně 2026 otevřela 12. května po zimní přestávce.</p>",
+      "cards": [
+        { "icon": "cup", "title": "Marina Labe", "text": "Restaurace, hotel a hausbóty u vody.", "points": ["recepce +420 774 510 477", "restaurace +420 732 637 850", "půjčení lodě s kapitánem"] },
+        { "icon": "tent", "title": "Kemp Píšťany", "text": "Kemp přímo u jezera.", "points": ["recepce kempu +420 777 136 643", "ceny kemp na webu neuvádí"] }
+      ]
+    },
+    {
+      "type": "html",
+      "id": "rybareni",
+      "nav": "Rybaření",
+      "icon": "leaf",
+      "h2": "Žernosecké jezero a rybaření",
+      "html": "<p>Žernosecké jezero je oblíbené i mezi rybáři, rybaření tu zmiňuje město Lovosice i Kudy z nudy. Pravidla a povolenky ověřte u místní organizace Českého rybářského svazu.</p>"
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se dostat k Žernoseckému jezeru",
+      "html": "<p>Nejhezčí cesta vede z Lovosic přes Labe přívozem. Jezero leží přímo u cyklostezky podél Labe, takže sem snadno dojedete i na kole.</p>",
+      "address": "Píšťany 3, 411 01 Píšťany",
+      "tabs": [
+        { "mode": "bus", "label": "Přívoz", "lines": [], "text": "Přívoz Lovosice až Píšťany jezdí v květnu, červnu a září od pátku do neděle a v červenci a srpnu každý den, vždy od 9 do 19 hodin po půl hodině. Dospělý zaplatí 30 Kč, děti od 6 do 15 let a senioři 20 Kč, děti do 6 let jedou zdarma a kolo stojí 10 Kč." },
+        { "mode": "bike", "label": "Na kole", "lines": [], "text": "Jezero leží přímo u cyklostezky podél Labe mezi Litoměřicemi a Ústím nad Labem." },
+        { "mode": "car", "label": "Autem", "lines": [], "text": "U jezera je parkoviště, kapacitu ani cenu nikdo nezveřejňuje. Nejbližší vlaková zastávka jsou Velké Žernoseky." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "historie",
+      "nav": "Historie",
+      "icon": "calendar",
+      "h2": "Jak vzniklo Žernosecké jezero",
+      "html": "<p>Žernosecké jezero vzniklo zatopením pískovny, ze které se písek vozil třeba na stavbu přehrad Slapy a Orlík. Má zhruba pětiúhelníkový tvar o průměru přes 1 km, tři malé ostrůvky a dva větší výběžky pevniny. Napouští se průsakem vody z Labe.</p>",
+      "items": [
+        ["1952", "Začíná těžba písku a štěrkopísku."],
+        ["50. a 60. léta", "Písek míří na stavby přehrad Slapy a Orlík."],
+        ["1977", "Těžba končí a pískovna se mění v jezero."],
+        ["dnes", "Rekreační jezero s marinou, kempem a přívozem z Lovosic."]
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Žernosecké, nebo Chmelař",
+      "icon": "wave",
+      "h2": "Žernosecké jezero, nebo jezero Chmelař?",
+      "html": "<p>Obě místa leží na Litoměřicku. Žernosecké jezero je velká zatopená pískovna u Labe s volnými břehy a marinou. Chmelař u Úštěku má placenou pláž se zázemím, kemp s chatkami a pravidelné rozbory vody.</p>",
+      "other": "30225",
+      "rows": [
+        ["Vstup", "volně přístupné", "40 Kč, druhá pláž zdarma"],
+        ["Plocha", "asi 90 ha", "67 ha"],
+        ["Kvalita vody", "hygienici nesledují", "{otherReliability} % rozborů vyhovělo"],
+        ["Ubytování", "Marina Labe a Kemp Píšťany", "kemp města Úštěk"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kde se nachází Žernosecké jezero?", "Na pravém břehu Labe mezi Píšťany, Velkými Žernoseky a Žalhosticemi, naproti Lovosicím a pod vrchem Radobýl."],
+    ["Platí se na Žernoseckém jezeře vstupné?", "Oficiální vstupné žádný zdroj neuvádí, koupe se z volných břehů. Platí se jen přívoz, parkování a služby v marině."],
+    ["Jaká je kvalita vody v Žernoseckém jezeře?", "Hygienici jezero oficiálně nesledují, úřední rozbory proto nejsou. Město Lovosice popisuje vodu jako čistou, před koupáním ji ale posuďte sami."],
+    ["Je u Žernoseckého jezera kemp?", "Ano, Kemp Píšťany u resortu Marina Labe. V marině je i hotel s 26 lůžky a ubytování na hausbótech."],
+    ["Jak se dostat k Žernoseckému jezeru z Lovosic?", "Přívozem přes Labe. V červenci a srpnu jezdí každý den od 9 do 19 hodin, dospělý zaplatí 30 Kč."],
+    ["Dá se na Žernoseckém jezeře rybařit?", "Ano, rybaření tu zmiňuje město Lovosice i Kudy z nudy. Pravidla a povolenky ověřte u místní organizace rybářského svazu."],
+    ["Jak hluboké je Žernosecké jezero?", "Hloubku jezera žádný zdroj neuvádí. Jde o zatopenou pískovnu, ve které se těžilo v letech 1952 až 1977."],
+    ["Jak se jinak říká Žernoseckému jezeru?", "Píšťanské jezero, podle obce Píšťany na jeho břehu."]
+  ],
+  "schema": {
+    "type": ["LakeBodyOfWater", "TouristAttraction"],
+    "address": { "streetAddress": "Píšťany 3", "postalCode": "411 01", "addressLocality": "Píšťany", "addressRegion": "Ústecký kraj" },
+    "sameAs": ["https://cs.wikipedia.org/wiki/%C5%BDernoseck%C3%A9_jezero", "https://www.marinalabe.cz/"]
+  },
+  "sources": [
+    { "nazev": "Město Lovosice: Píšťanské jezero", "url": "https://www.mestolovosice.cz/volny-cas/p%C3%AD%C5%A1%C5%A5ansk%C3%A9-jezero" },
+    { "nazev": "Kudy z nudy: Přívoz Lovosice až Píšťany", "url": "https://www.kudyznudy.cz/aktivity/privoz-lovosice-pistany" },
+    { "nazev": "České středohoří: Píšťanské jezero", "url": "https://stredohori.cz/en/detail/pistanske-lake-zernosecke-lake" },
+    { "nazev": "Wikipedie: Žernosecké jezero", "url": "https://cs.wikipedia.org/wiki/%C5%BDernoseck%C3%A9_jezero" },
+    { "nazev": "Marina Labe", "url": "https://www.marinalabe.cz/" }
+  ]
+}

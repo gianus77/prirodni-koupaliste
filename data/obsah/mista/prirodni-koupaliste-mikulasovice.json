@@ -1,0 +1,155 @@
+{
+  "id": 30215,
+  "h1": "Přírodní koupaliště Mikulášovice v lese u Českého Švýcarska",
+  "eyebrow": "Přírodní koupaliště · Mikulášovice, Šluknovský výběžek",
+  "weatherWhere": "v Mikulášovicích",
+  "faqName": "koupališti Mikulášovice",
+  "nearbyH2": "Další koupání ve Šluknovském výběžku",
+  "lead": "Přírodní koupaliště Mikulášovice leží v lese na severním okraji města, kousek od Českého Švýcarska. Tvoří ho soustava rybníčků s čistou vodou, skokanskou věží a brouzdalištěm pro nejmenší. Celý den tu stojí jen 30 Kč, děti do 5 let mají vstup zdarma a v areálu se dá přespat v chatkách.",
+  "updated": "2026-11-26",
+  "keywords": {
+    "primary": "přírodní koupaliště Mikulášovice",
+    "secondary": ["koupaliště Mikulášovice", "Mikulášovice koupaliště", "přírodní koupaliště Mikulášovice recenze", "přírodní koupaliště Mikulášovice fotky", "kemp Mikulášovice", "Mikulášovice koupaliště ceník"]
+  },
+  "kpis": [
+    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
+    { "kind": "quality", "label": "rozborů za 5 let vyhovělo" },
+    { "icon": "ticket", "value": "30", "unit": "Kč", "label": "stojí vstup na celý den", "href": "#cenik" },
+    { "icon": "depth", "value": "5", "unit": "m", "label": "měří skokanská věž", "href": "#areal" },
+    { "icon": "tent", "value": "600", "pre": "od", "unit": "Kč", "label": "stojí noc v chatce u vody", "href": "#chatky" }
+  ],
+  "status": {
+    "pool": [
+      { "from": "2026-06-01", "to": "2026-08-31", "open": "10:00", "close": "18:00" }
+    ],
+    "poolSeasonEnd": "2026-08-31",
+    "offText": "Koupaliště je otevřené v létě, zhruba od června do konce srpna."
+  },
+  "links": [
+    { "icon": "ticket", "label": "Ceník a chatky", "sub": "web města Mikulášovice", "url": "https://www.mikulasovice.cz/volny-cas-a-turistika/turistika/koupaliste/" },
+    { "icon": "flask", "label": "Rozbory vody", "sub": "kvalita vody v sezóně", "url": "https://www.koupacivody.cz/" },
+    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=P%C5%99%C3%ADrodn%C3%AD+koupali%C5%A1t%C4%9B+Mikul%C3%A1%C5%A1ovice" }
+  ],
+  "sections": [
+    {
+      "type": "prices",
+      "id": "cenik",
+      "nav": "Ceník",
+      "icon": "ticket",
+      "h2": "Koupaliště Mikulášovice: ceník vstupného",
+      "html": "<p>Koupání v Mikulášovicích patří k nejlevnějším v Ústeckém kraji. Denní vstupné stojí 30 Kč a děti do 5 let jdou dovnitř zdarma. Pokud sem chodíte často, vyplatí se sezónní permanentka, pro dospělého za 500 Kč a pro dítě do 18 let za 250 Kč.</p>",
+      "tabs": [
+        { "label": "Vstupné", "cols": ["Vstupenka", "Cena"], "rows": [["Denní vstupné", "30 Kč"], ["Děti do 5 let", "zdarma"], ["Permanentka na sezónu pro dospělého", "500 Kč"], ["Permanentka na sezónu pro dítě do 18 let", "250 Kč"], ["Převlékací kabinka na sezónu pro rodinu", "1 000 Kč, bez vstupného"]] }
+      ],
+      "source": "Ceník platný od 1. 4. 2023 podle <a href=\"https://www.mikulasovice.cz/volny-cas-a-turistika/turistika/koupaliste/\" target=\"_blank\" rel=\"noopener\">webu města Mikulášovice</a>."
+    },
+    {
+      "type": "hours",
+      "id": "oteviraci-doba",
+      "nav": "Otevírací doba",
+      "h2": "Otevírací doba koupaliště Mikulášovice",
+      "html": "<p>Koupaliště funguje v létě, zhruba od června do konce srpna. Podle Google bývá otevřené denně od 10 do 18 hodin. Město otevírací dobu na webu neuvádí, před výletem si ji proto ověřte na Facebooku koupaliště.</p>",
+      "rows": [
+        { "label": "Červen až srpen", "time": "zhruba denně 10 až 18 hodin", "icon": "sun" },
+        { "label": "Mimo sezónu", "time": "koupaliště je zavřené, chatky po domluvě", "icon": "leaf" }
+      ],
+      "note": "Rezervace chatek: telefon 702 942 294, e-mail koupaliste@mikulasovice.cz."
+    },
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Kvalita vody na koupališti Mikulášovice",
+      "html": "<p>Hygienici sledují koupaliště v Mikulášovicích na dvou místech od roku {firstYear}. {seasonVerdict} Ze 277 rozborů dostala voda 247krát nejlepší stupeň 1 a jen třikrát za celou historii stupeň 3. Za posledních pět sezón vyhovělo {reliability} % rozborů, takže se tu koupete v opravdu čisté vodě.</p>",
+      "temp": "<p><b>Teplotu vody</b> nikdo nezveřejňuje. Koupaliště leží v lese, takže i v horkém dni najdete stín.</p>"
+    },
+    {
+      "type": "facilities",
+      "id": "areal",
+      "nav": "Areál",
+      "h2": "Co na přírodním koupališti Mikulášovice najdete",
+      "html": "<p>Koupaliště v lese prošlo v roce 2022 revitalizací a dnes je to centrum letního dění v Mikulášovicích. Tvoří ho regulované rybníčky: prostřední je pro neplavce a do toho největšího vedou čtyři schodiště se zábradlím. Nechybí skokanská věž, plovoucí molo a brouzdaliště pro nejmenší. V létě tu hrají koncerty a konají se Nožířské slavnosti.</p>",
+      "items": [
+        ["wave", "Rybníčky pro plavce i neplavce", "největší se čtyřmi schodišti se zábradlím"],
+        ["buoy", "Skokanská věž 5 m", "a plovoucí molo"],
+        ["child", "Brouzdaliště", "pro nejmenší děti"],
+        ["sun", "Sport", "tenisové kurty a víceúčelová hřiště"],
+        ["tent", "Chatky a stanování", "přímo v areálu"],
+        ["leaf", "Travnatá plocha", "na deku, ve stínu lesa"]
+      ]
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi",
+      "h2": "Koupaliště Mikulášovice s dětmi",
+      "html": "<p>Pro rodiny jsou Mikulášovice výborný tip. Děti do 5 let mají vstup zdarma, nejmenší se vyřádí v brouzdališti a prostřední rybníček je vyhrazený neplavcům. Starší děti zase láká skokanská věž a plovoucí molo. Plavčíka město na webu neuvádí, děti proto mějte pořád na očích.</p>",
+      "points": ["děti do 5 let zdarma", "brouzdaliště a rybníček pro neplavce", "skokanská věž a plovoucí molo", "chatky přímo u vody"]
+    },
+    {
+      "type": "prices",
+      "id": "chatky",
+      "nav": "Chatky a kemp",
+      "icon": "tent",
+      "h2": "Kemp a chatky Mikulášovice",
+      "html": "<p>V areálu koupaliště jsou čtyři čtyřlůžkové chatky s palandami, stolkem a přímotopem. V ceně je povlečení, elektřina, parkování, sprchy, toalety i vstup na koupaliště. Stanovat nebo zaparkovat karavan se dá také. Psy ani kočky v chatkách neubytovávají.</p>",
+      "tabs": [
+        { "label": "Chatky", "cols": ["Obsazenost", "Cena za noc"], "rows": [["2 osoby", "600 Kč"], ["3 osoby", "900 Kč"], ["4 osoby", "1 200 Kč"], ["Kuchyňka s posezením", "50 Kč za den"]], "note": "Příjezd od 14 hodin, odjezd do 11 hodin." },
+        { "label": "Stany a karavany", "cols": ["Položka", "Cena za noc"], "rows": [["Stan", "200 Kč"], ["Karavan nebo obytné auto", "400 Kč + elektřina"], ["Osoba", "80 Kč"], ["Dítě do 5 let", "zdarma"]], "note": "V ceně za osobu je sprcha, vstup na koupaliště a poplatek městu." }
+      ],
+      "source": "Ceník platný od 1. 4. 2023, schválený zastupitelstvem města Mikulášovice."
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se dostat na koupaliště Mikulášovice",
+      "html": "<p>Koupaliště leží v lese na severním okraji Mikulášovic ve Šluknovském výběžku, kousek od hranic se Saskem. Parkovat se dá u koupaliště.</p>",
+      "address": "Přírodní koupaliště, 407 79 Mikulášovice",
+      "tabs": [
+        { "mode": "car", "label": "Autem", "lines": [], "text": "Parkoviště je přímo u koupaliště. Hosté chatek mají parkování v ceně." },
+        { "mode": "bus", "label": "Vlakem", "lines": ["083", "084"], "text": "Do Mikulášovic jezdí vlaky na tratích 083 Rumburk až Sebnitz a 084 z Rumburku. Ve městě jsou zastávky Mikulášovice dolní nádraží, střed a horní nádraží." },
+        { "mode": "walk", "label": "Na výlet", "lines": [], "text": "Koupání se dá spojit s výletem na rozhlednu Tanečnice, do muzea nožířské tradice nebo do Národního parku České Švýcarsko." }
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Mikulášovice, nebo Osek",
+      "icon": "wave",
+      "h2": "Mikulášovice, nebo koupaliště Osek?",
+      "html": "<p>Obě koupaliště jsou malá, rodinná a mají ubytování hned u vody. Mikulášovice lákají nízkým vstupným a lesním klidem u Českého Švýcarska. Osek pod Krušnými horami nabízí autokemp, 3D bludiště a minigolf.</p>",
+      "other": "1032501",
+      "rows": [
+        ["Vstup pro dospělého", "30 Kč", "130 Kč"],
+        ["Děti", "do 5 let zdarma", "do 3 let zdarma"],
+        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
+        ["Ubytování", "chatky v areálu", "Autocamp Osek vedle"],
+        ["Pro děti", "brouzdaliště, skokanská věž", "bludiště, minigolf"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kolik stojí vstup na koupaliště Mikulášovice?", "Denní vstupné stojí 30 Kč a děti do 5 let mají vstup zdarma. Sezónní permanentka stojí 500 Kč pro dospělého a 250 Kč pro dítě do 18 let."],
+    ["Jaká je otevírací doba koupaliště Mikulášovice?", "Koupaliště je otevřené v létě, zhruba od června do konce srpna. Podle Google bývá otevřeno denně od 10 do 18 hodin."],
+    ["Jaká je kvalita vody na koupališti Mikulášovice?", "Výborná. Při posledním odběru měla voda stupeň {lastQ} a za pět let vyhovělo {reliability} % rozborů."],
+    ["Dá se na koupališti Mikulášovice přespat?", "Ano, v areálu jsou čtyři chatky od 600 Kč za noc a dá se tu stanovat i zaparkovat karavan. Rezervace na telefonu 702 942 294."],
+    ["Je koupaliště Mikulášovice vhodné pro malé děti?", "Ano. Je tu brouzdaliště, samostatný rybníček pro neplavce a děti do 5 let mají vstup zdarma."],
+    ["Můžu na koupaliště Mikulášovice se psem?", "Pravidla pro psy na koupališti město na webu neuvádí. V chatkách se psy neubytovávají."],
+    ["Kde se dá u koupaliště Mikulášovice zaparkovat?", "Přímo u koupaliště je parkoviště, hosté chatek mají parkování v ceně."],
+    ["Co dělat v okolí Mikulášovic po koupání?", "Vyrazit na rozhlednu Tanečnice, do muzea nožířské tradice nebo do Národního parku České Švýcarsko, který začíná hned za městem."]
+  ],
+  "schema": {
+    "address": { "addressLocality": "Mikulášovice", "postalCode": "407 79", "addressRegion": "Ústecký kraj" },
+    "telephone": "+420 702 942 294",
+    "email": "koupaliste@mikulasovice.cz",
+    "sameAs": ["https://www.mikulasovice.cz/volny-cas-a-turistika/turistika/koupaliste/"],
+    "priceRange": "30 až 1 200 Kč",
+    "operator": "Město Mikulášovice"
+  },
+  "sources": [
+    { "nazev": "Město Mikulášovice: koupaliště a ceník", "url": "https://www.mikulasovice.cz/volny-cas-a-turistika/turistika/koupaliste/" },
+    { "nazev": "České hory: Koupaliště Mikulášovice", "url": "https://www.ceskehory.cz/koupaliste/" },
+    { "nazev": "Wikipedie: Mikulášovice", "url": "https://cs.wikipedia.org/wiki/Mikul%C3%A1%C5%A1ovice" }
+  ]
+}

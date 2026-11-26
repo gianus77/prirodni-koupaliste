@@ -1,0 +1,164 @@
+{
+  "id": 30121,
+  "h1": "Vodní nádrž Nechranice: koupání na páté největší přehradě v Česku",
+  "eyebrow": "Přehrada na Ohři · mezi Kadaní, Chomutovem a Žatcem",
+  "weatherWhere": "na Nechranicích",
+  "faqName": "vodní nádrži Nechranice",
+  "nearbyH2": "Další koupání v okolí Nechranic a Chomutova",
+  "lead": "Vodní nádrž Nechranice je obří přehrada na Ohři mezi Kadaní, Chomutovem a Žatcem. Rozlévá se na ploše přes 13 km² a drží ji nejdelší sypaná hráz ve střední Evropě. Koupe se zdarma z kamenito písčitých břehů u hráze, u Tušimic i u Vikletic, kde stojí kempy a jachtklub. Na vodu sem jezdí plavci, rybáři i windsurfaři.",
+  "updated": "2026-11-26",
+  "keywords": {
+    "primary": "vodní nádrž Nechranice",
+    "secondary": ["kemp Nechranice", "Nechranice kemp", "vodní dílo Nechranice", "přehrada Nechranice", "Nechranice přehrada", "Nechranice koupání", "vodní nádrž Nechranice koupání", "Nechranická přehrada mapa", "vodní nádrž Nechranice rybolov", "vodní nádrž Nechranice teplota vody", "kemp Piraňa"]
+  },
+  "kpis": [
+    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
+    { "kind": "quality", "label": "rozborů za 5 let vyhovělo" },
+    { "icon": "ticket", "value": "0", "unit": "Kč", "label": "stojí koupání z volných břehů", "href": "#plaze" },
+    { "icon": "wave", "value": "13,4", "unit": "km²", "label": "má plocha přehrady", "href": "#vodni-dilo" },
+    { "icon": "depth", "value": "46", "pre": "až", "unit": "m", "label": "je přehrada hluboká", "href": "#vodni-dilo" }
+  ],
+  "status": {
+    "pool": [],
+    "alwaysOpen": true,
+    "offTitle": "Volné břehy, přístupné celý rok",
+    "offText": "Kempy u přehrady fungují hlavně od dubna nebo května do září."
+  },
+  "bar": { "href": "#kempy", "icon": "tent", "label": "Kempy" },
+  "links": [
+    { "icon": "flask", "label": "Rozbory vody", "sub": "KHS Ústeckého kraje, kemp u hráze", "url": "https://old.khsusti.cz/php/koupani/kv.php?k=10" },
+    { "icon": "tent", "label": "Kemp Piraňa", "sub": "kemp u hráze", "url": "https://www.kemppirana.cz/" },
+    { "icon": "list", "label": "Povodí Ohře", "sub": "správce vodního díla", "url": "https://www.poh.cz/vd/nechranice.htm" },
+    { "icon": "map", "label": "Mapa přehrady", "sub": "Mapy.com", "url": "https://mapy.com/cs/?q=Vodn%C3%AD%20n%C3%A1dr%C5%BE%20Nechranice" }
+  ],
+  "sections": [
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Kvalita vody v nádrži Nechranice",
+      "html": "<p>Hygienici sledují Nechranice na dvou místech, u kempu u hráze a u Tušimic, a to od roku {firstYear}. {seasonVerdict} Na začátku léta má voda skoro vždy nejlepší stupeň 1. Ke konci srpna se ale v teplé vodě občas zhorší, v létě 2026 dostala u Tušimic dvakrát stupeň 3 a v letech 2022 a 2023 i stupeň 4. Za posledních pět sezón vyhovělo {reliability} % rozborů.</p><p>Do přehrady přitéká Ohře z velké oblasti, a proto se kvalita vody mění víc než v jezerech po těžbě. V horkém srpnu se proto vyplatí mrknout na poslední rozbor.</p>",
+      "temp": "<p><b>Teplotu vody</b> nikdo pravidelně nezveřejňuje. Přehrada je velká a hluboká, mělké zátoky u břehů se ale v létě prohřejí rychle.</p>"
+    },
+    {
+      "type": "cards",
+      "id": "plaze",
+      "nav": "Pláže",
+      "icon": "wave",
+      "h2": "Nechranice koupání: kde jsou pláže",
+      "html": "<p>Na Nechranicích nečekejte jednu velkou udržovanou pláž. Koupe se z dlouhých přírodních břehů, většinou kamenito písčitých, a vstup je zdarma. Hygienici měří vodu u hráze a u Tušimic, nejvíc rekreačního zázemí je ale na jižním břehu u Vikletic.</p>",
+      "cards": [
+        { "icon": "sun", "title": "U hráze", "text": "Koupání u kempu poblíž hráze, kousek od obce Nechranice.", "points": ["oficiálně sledované místo", "Kemp Piraňa přímo u hráze", "parkování u hráze"] },
+        { "icon": "wave", "title": "Tušimice", "text": "Druhé oficiálně sledované místo na západním břehu přehrady.", "points": ["volný přírodní břeh", "bez zázemí", "v srpnu se voda občas zhorší"] },
+        { "icon": "leaf", "title": "Vikletice", "text": "Rekreační středisko na jižním břehu s kempy a jachtklubem.", "points": ["kamenito písčitý břeh asi 1 km", "sedm kempů a chatových osad", "start pro plachetnice a windsurfy"] }
+      ]
+    },
+    {
+      "type": "prices",
+      "id": "kempy",
+      "nav": "Kempy",
+      "icon": "tent",
+      "h2": "Kemp Nechranice: kde se ubytovat u přehrady",
+      "html": "<p>U Nechranic je kempů víc, než byste čekali. Přímo u hráze leží Kemp Piraňa, otevřený od 1. dubna do 30. září, s chatkami, místy pro stany a restaurací. Na jižním břehu u Vikletic najdete sedm kempů a chatových osad a kousek dál ATC Hradec u Kadaně.</p>",
+      "tabs": [
+        { "label": "Kemp Piraňa", "cols": ["Položka", "Cena za noc"], "rows": [["Osoba od 15 let", "80 Kč"], ["Dítě 4 až 14 let", "50 Kč"], ["Dítě do 3 let", "zdarma"], ["Malý stan", "150 Kč"], ["Velký stan", "220 Kč"], ["Chatka až pro 5 osob", "1 200 Kč"], ["Elektřina", "200 Kč"]], "note": "Lidé nad 18 let platí navíc rekreační poplatek 18 Kč za noc. Psi do kempu smějí." }
+      ],
+      "source": "Ceník Kempu Piraňa podle portálu CzechCamping. Aktuální ceny najdete na <a href=\"https://www.kemppirana.cz/\" target=\"_blank\" rel=\"noopener\">webu kempu</a>."
+    },
+    {
+      "type": "cards",
+      "id": "sporty",
+      "nav": "Vodní sporty",
+      "icon": "buoy",
+      "h2": "Jachting a windsurfing na přehradě Nechranice",
+      "html": "<p>Nechranice patří k nejlepším místům na plachtění v Česku. Přehrada je rozlehlá, otevřená do krajiny a fouká tu hlavně na jaře a na podzim. Jachtklub sídlí u Vikletic na jihozápadním břehu, odkud startují plachetnice i windsurfaři.</p>",
+      "cards": [
+        { "icon": "wave", "title": "Plachty a windsurf", "text": "Velká vodní plocha bez stínu kopců.", "points": ["jachtklub u Vikletic", "nejsilnější vítr na jaře a na podzim", "start z břehu u klubu"] },
+        { "icon": "buoy", "title": "Půjčovna", "text": "U rybářského domu si půjčíte loďku.", "points": ["půjčovna lodí u rybářského domu", "pravidla pro motorové čluny ověřte u správce"] }
+      ]
+    },
+    {
+      "type": "html",
+      "id": "rybolov",
+      "nav": "Rybolov",
+      "icon": "leaf",
+      "h2": "Vodní nádrž Nechranice a rybolov",
+      "html": "<p>Rybáři si na Nechranicích přijdou na své. Přehrada je rybářský revír Ohře 9 a je dobře zarybněná, chytá se tu kapr, štika, candát, sumec i úhoř. Údajně tu ulovili štiku dlouhou až 135 cm. Povolenky a vybavení koupíte v rybářském domě, kde si můžete půjčit i loďku a mrazák na úlovky.</p>"
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi a psem",
+      "h2": "Přehrada Nechranice s dětmi a se psem",
+      "html": "<p>S dětmi je nejlepší jet ke kempům u hráze nebo u Vikletic, kde jsou toalety a občerstvení. Břehy jsou kamenito písčité, malým dětem se proto hodí boty do vody. Plavčík tu není a přehrada je místy hluboká přes 40 m, děti mějte pořád na očích. Do Kempu Piraňa psi smějí, podle Kudy z nudy se za psa u přehrady platí poplatek.</p>",
+      "points": ["kempy s občerstvením u hráze a u Vikletic", "kamenito písčité břehy, hodí se boty do vody", "bez plavčíka", "psi v kempu Piraňa povolení"]
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se dostat k vodní nádrži Nechranice",
+      "html": "<p>Nechranice leží mezi Kadaní, Chomutovem a Žatcem, od každého z měst asi 20 km. Nejjednodušší je přijet autem, přes hráz vede silnice.</p>",
+      "address": "Vodní nádrž Nechranice, Březno u Chomutova",
+      "tabs": [
+        { "mode": "car", "label": "Autem", "lines": [], "text": "K hrázi vede silnice z Března, na jižní břeh k Vikleticím silnice II/225. Parkovat se dá u hráze, v kempech a zdarma u rybářského domu." },
+        { "mode": "bike", "label": "Na kole", "lines": [], "text": "Po hrázi dlouhé 3 280 m se dá projet na kole, z Kadaně je to k přehradě kolem 20 km." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "vodni-dilo",
+      "nav": "Vodní dílo",
+      "icon": "calendar",
+      "h2": "Vodní dílo Nechranice: historie a fakta",
+      "html": "<p>Vodní dílo Nechranice postavili hlavně jako zdroj vody pro elektrárny v Tušimicích. Je to pátá největší přehrada v Česku. Hráz je dlouhá 3 280 m a vysoká 47,5 m, nádrž zadržuje skoro 288 milionů m³ vody a nejhlubší místo má 46 m. Pod hladinou zmizelo šest vesnic.</p>",
+      "items": [
+        ["1961", "Začíná stavba přehrady na řece Ohři."],
+        ["1968", "Vodní dílo je dokončené."],
+        ["pod hladinou", "Zatopené obce Běšice, Chotěnice, Čermníky, Dolany, Drahonice a Lomazice."],
+        ["2006", "Hygienici začínají sledovat kvalitu vody u hráze a u Tušimic."],
+        ["2015", "Při nízké hladině našli u Poláků 48 středověkých hrobů z 12. století."]
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Nechranice, nebo Kamencové",
+      "icon": "wave",
+      "h2": "Nechranice, nebo Kamencové jezero?",
+      "html": "<p>Obě místa leží na Chomutovsku, ale každé je úplně jiné. Nechranice jsou obří přehrada zdarma, kde je místa pro plachty, rybáře i dlouhé procházky po hrázi. Kamencové jezero je malý placený areál s teplou vodou bez sinic a zázemím pro rodiny.</p>",
+      "other": "30219",
+      "rows": [
+        ["Vstup", "zdarma", "70 Kč"],
+        ["Plocha", "přes 13 km²", "asi 16 ha"],
+        ["Hloubka", "až 46 m", "do 4 m"],
+        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
+        ["Ubytování", "Kemp Piraňa, kempy u Vikletic", "autokemp u jezera"],
+        ["Vodní sporty", "jachting, windsurf, rybolov", "šlapadla a paddleboardy"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kde se dá na Nechranicích koupat?", "U hráze u Kempu Piraňa, u Tušimic na západním břehu a u Vikletic na jižním břehu. Hygienici měří vodu u hráze a u Tušimic. Koupání je zdarma, plavčík tu není."],
+    ["Jaký je nejlepší kemp na Nechranicích?", "Přímo u hráze je Kemp Piraňa, otevřený od dubna do září, s chatkami a restaurací. Další kempy a chatové osady najdete na jižním břehu u Vikletic."],
+    ["Jaká je kvalita vody na Nechranicích?", "Na začátku léta většinou výborná. Při posledním odběru měla voda stupeň {lastQ}, ke konci srpna se ale v teplé vodě občas zhorší. Za pět let vyhovělo {reliability} % rozborů."],
+    ["Jak hluboká je vodní nádrž Nechranice?", "Nejhlubší místo má 46 m. Hráz je vysoká 47,5 m a dlouhá 3 280 m."],
+    ["Kdy byla postavena přehrada Nechranice?", "V letech 1961 až 1968. Postavili ji hlavně jako zdroj vody pro elektrárny v Tušimicích, pod hladinou zmizelo šest vesnic."],
+    ["Dá se na Nechranicích rybařit?", "Ano, přehrada je rybářský revír Ohře 9. Chytá se kapr, štika, candát, sumec i úhoř. Povolenky prodává rybářský dům u přehrady."],
+    ["Jaká je teplota vody v nádrži Nechranice?", "Teplotu vody nikdo pravidelně nezveřejňuje. Mělké zátoky se v létě prohřejí rychle, uprostřed přehrady je voda studenější."],
+    ["Platí se na Nechranicích vstupné?", "Ne, koupání z volných břehů je zdarma. Platí se jen kempy a půjčovny."],
+    ["Můžu na Nechranice se psem?", "Ano. Do Kempu Piraňa psi smějí, podle Kudy z nudy se za psa u přehrady platí poplatek."]
+  ],
+  "schema": {
+    "type": ["Reservoir", "TouristAttraction"],
+    "free": true,
+    "address": { "addressLocality": "Březno u Chomutova", "addressRegion": "Ústecký kraj" },
+    "sameAs": ["https://www.poh.cz/vd/nechranice.htm", "https://cs.wikipedia.org/wiki/Vodn%C3%AD_n%C3%A1dr%C5%BE_Nechranice"]
+  },
+  "sources": [
+    { "nazev": "Wikipedie: Vodní nádrž Nechranice", "url": "https://cs.wikipedia.org/wiki/Vodn%C3%AD_n%C3%A1dr%C5%BE_Nechranice" },
+    { "nazev": "Kudy z nudy: Nechranická přehrada u Kadaně", "url": "https://www.kudyznudy.cz/aktivity/nechranicka-prehrada-u-kadane" },
+    { "nazev": "CzechCamping: Kemp Piraňa Nechranice", "url": "https://www.czechcamping.com/ustecky-kraj/chomutov/939-kemp-pirana-nechranice" },
+    { "nazev": "KHS Ústeckého kraje: Nechranice, kemp u hráze", "url": "https://old.khsusti.cz/php/koupani/kv.php?k=10" }
+  ]
+}

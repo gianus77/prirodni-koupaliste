@@ -1,0 +1,111 @@
+{
+  "id": "X-US-CHABAROVICE",
+  "h1": "Koupaliště Chabařovice: přírodní rybník u autokempu",
+  "eyebrow": "Přírodní rybník · Chabařovice, okres Ústí nad Labem",
+  "weatherWhere": "v Chabařovicích",
+  "faqName": "koupališti Chabařovice",
+  "nearbyH2": "Další koupání v okolí Chabařovic a Ústí nad Labem",
+  "lead": "Koupaliště Chabařovice je přírodní rybník v podhůří Krušných hor, na jehož břehu stojí autokemp s chatovou osadou. Koupe se z písčitého břehu, hosté kempu mají koupání v ceně a k jezeru Milada je to necelé 2 km. Hygienici tu kvalitu vody oficiálně nesledují, před koupáním proto posuďte vodu sami.",
+  "updated": "2026-11-26",
+  "keywords": {
+    "primary": "koupaliště Chabařovice",
+    "secondary": ["autokemp Chabařovice", "Chabařovice kemp", "přírodní koupaliště Chabařovice", "koupaliště Chabařovice vstupné", "kemp Chabařovice ceník", "autokemp Chabařovice recenze", "jezero Chabařovice"]
+  },
+  "kpis": [
+    { "icon": "tent", "value": "123", "unit": "lůžek", "label": "má chatová osada autokempu", "href": "#autokemp" },
+    { "icon": "calendar", "value": "1. 5.", "pre": "od", "unit": "", "label": "do 30. 9. je kemp otevřený", "href": "#autokemp" },
+    { "icon": "wave", "value": "2", "pre": "necelé", "unit": "km", "label": "je to k jezeru Milada", "href": "#doprava" },
+    { "icon": "flask", "value": "bez", "unit": "rozborů", "label": "hygienici vodu oficiálně nesledují", "href": "#voda" }
+  ],
+  "status": {
+    "pool": [],
+    "offTitle": "Autokemp otevřený od 1. května do 30. září",
+    "offText": "Autokemp a koupání u rybníka fungují od 1. května do 30. září."
+  },
+  "links": [
+    { "icon": "tent", "label": "Autokemp Chabařovice", "sub": "web kempu a rezervace", "url": "https://www.autokemp-chabarovice.cz/" },
+    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=Koupali%C5%A1t%C4%9B+Chaba%C5%99ovice" }
+  ],
+  "sections": [
+    {
+      "type": "html",
+      "id": "voda",
+      "nav": "Kvalita vody",
+      "icon": "drop",
+      "h2": "Kvalita vody na koupališti Chabařovice",
+      "html": "<p>Koupaliště Chabařovice bylo do roku 2023 v seznamu sledovaných koupacích vod ministerstva zdravotnictví. Od té doby tu hygienici kvalitu vody oficiálně neměří, a proto pro rybník nemáme aktuální rozbory. Před koupáním se podívejte na průhlednost a barvu vody. Pokud ve vodě po kolena nevidíte na chodidla, raději se nekoupejte.</p><p>Pokud chcete jistotu čisté vody, máte to kousek na <a href=\"/koupaliste/jezero-milada/\">jezero Milada</a>, kde hygienici měří vodu pravidelně a skoro vždy dostane nejlepší stupeň.</p>"
+    },
+    {
+      "type": "cards",
+      "id": "koupani",
+      "nav": "Koupání",
+      "icon": "wave",
+      "h2": "Přírodní koupaliště Chabařovice: co tu čeká",
+      "html": "<p>Rybník leží na okraji Chabařovic přímo u autokempu. Koupe se z písčitého břehu a hosté kempu mají koupání v ceně ubytování. Podle starších informací se tu dala půjčit loďka nebo šlapadlo a nechybělo skákadlo ani skluzavka.</p>",
+      "cards": [
+        { "icon": "sun", "title": "U vody", "text": "Přírodní rybník s písčitou pláží v podhůří Krušných hor.", "points": ["koupání pro hosty kempu v ceně", "volejbalové a fotbalové hřiště", "stolní tenis", "rybolov v okolních rybnících"] },
+        { "icon": "cup", "title": "Zázemí kempu", "text": "Centrální sociální zařízení a restaurace.", "points": ["WC a teplé sprchy", "restaurace s občerstvením i celodenní stravou", "Wi-Fi po celém areálu", "obchod a dětská herna"] }
+      ]
+    },
+    {
+      "type": "prices",
+      "id": "autokemp",
+      "nav": "Autokemp",
+      "icon": "tent",
+      "h2": "Autokemp Chabařovice a ceník",
+      "html": "<p>Chatová osada a autokemp Chabařovice fungují už přes 20 let a jsou otevřené od 1. května do 30. září. K dispozici je 34 čtyřlůžkových chatek, místa pro stany i karavany s elektřinou. V době prázdnin tu kemp nepovoluje hlučné oslavy, je proto vhodný hlavně pro rodiny s dětmi. Psy si s sebou vzít můžete.</p>",
+      "tabs": [
+        { "label": "Chatky", "cols": ["Chatka", "Cena"], "rows": [["Čtyřlůžková chatka", "750 Kč za den"], ["Malá dvoulůžková chatka", "150 Kč za osobu a den"]] },
+        { "label": "Stany a karavany", "cols": ["Položka", "Cena za den"], "rows": [["Osoba", "2,90 €"], ["Dítě", "1,70 €"], ["Stan", "2,90 €"], ["Auto", "3,30 €"], ["Karavan", "10,40 €"], ["Elektřina", "5,80 €"], ["Pes", "1,70 €"]] }
+      ],
+      "source": "Ceník podle portálu CzechCamping (aktualizace 2026). Aktuální ceny najdete na <a href=\"https://www.autokemp-chabarovice.cz/\" target=\"_blank\" rel=\"noopener\">webu autokempu</a>."
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se dostat na koupaliště Chabařovice",
+      "html": "<p>Chabařovice leží mezi Ústím nad Labem a Teplicemi, kousek od dálnice D8 a hraničního přechodu Petrovice. Z Prahy je to autem asi 40 minut.</p>",
+      "address": "Přestanovská 685, 403 17 Chabařovice",
+      "tabs": [
+        { "mode": "car", "label": "Autem", "lines": [], "text": "Z dálnice D8 sjeďte na 72. kilometru (Předlice, Chabařovice) nebo na 74. kilometru (Úžín). Parkovat se dá v kempu." },
+        { "mode": "walk", "label": "Na Miladu", "lines": [], "text": "Jezero Milada je od kempu necelé 2 km. Ráno se můžete vykoupat v rybníku a odpoledne vyrazit na okruh kolem Milady." }
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Chabařovice, nebo Milada",
+      "icon": "wave",
+      "h2": "Koupaliště Chabařovice, nebo jezero Milada?",
+      "html": "<p>Obě místa jsou od sebe jen kousek, takže je můžete spojit do jednoho výletu. Chabařovice nabízejí ubytování v kempu a klidný rybník. Milada má obří plochu, pravidelně kontrolovanou vodu a 10,5 km dlouhý okruh, ubytovat se u ní ale nedá.</p>",
+      "other": "1001444",
+      "rows": [
+        ["Kvalita vody", "hygienici nesledují", "{otherReliability} % rozborů vyhovělo"],
+        ["Ubytování", "autokemp a chaty", "jen vyhrazená místa"],
+        ["Zázemí", "restaurace, sprchy, hřiště", "stánky a sprchy na hlavní pláži"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kolik stojí vstup na koupaliště Chabařovice?", "Hosté autokempu mají koupání v ceně ubytování. Aktuální vstupné pro jednodenní návštěvníky kemp na webu neuvádí, starší zdroje zmiňují 20 Kč."],
+    ["Jaká je kvalita vody na koupališti Chabařovice?", "Hygienici tu kvalitu vody od roku 2023 oficiálně nesledují, aktuální rozbory proto nejsou. Před koupáním posuďte vodu sami."],
+    ["Kdy je otevřený autokemp Chabařovice?", "Od 1. května do 30. září."],
+    ["Kolik stojí chatka v autokempu Chabařovice?", "Čtyřlůžková chatka stojí podle portálu CzechCamping 750 Kč za den, malá dvoulůžková 150 Kč za osobu a den."],
+    ["Můžu do autokempu Chabařovice se psem?", "Ano, psi jsou v kempu povolení za poplatek."],
+    ["Jak daleko je to z Chabařovic na jezero Milada?", "Necelé 2 km. Kemp v Chabařovicích proto využívají i lidé, kteří jezdí na Miladu, kde ubytování není."],
+    ["Jak se dostat do autokempu Chabařovice?", "Z dálnice D8 sjezdem na 72. kilometru (Předlice, Chabařovice) nebo na 74. kilometru (Úžín). Kemp je na adrese Přestanovská 685."]
+  ],
+  "schema": {
+    "type": ["LakeBodyOfWater", "TouristAttraction"],
+    "address": { "streetAddress": "Přestanovská 685", "postalCode": "403 17", "addressLocality": "Chabařovice", "addressRegion": "Ústecký kraj" },
+    "telephone": "+420 606 126 253",
+    "sameAs": ["https://www.autokemp-chabarovice.cz/"],
+    "pets": true
+  },
+  "sources": [
+    { "nazev": "Autokemp Chabařovice", "url": "https://www.autokemp-chabarovice.cz/" },
+    { "nazev": "CzechCamping: Autokemp Chabařovice", "url": "https://www.czechcamping.com/camp/314" },
+    { "nazev": "cKlub: 6 tipů na přírodní koupaliště v Ústeckém kraji (2021)", "url": "https://www.cklub.cz/blog/koupaliste/6-tipu-na-prirodni-koupaliste-v-usteckem-kraji" }
+  ]
+}

@@ -72,18 +72,11 @@
           "typeLabel": "rybník po těžbě"
         },
         {
-          "slug": "vn-nechranice-tusimice",
-          "title": "Nechranice: Tušimice",
+          "slug": "vodni-nadrz-nechranice",
+          "title": "Vodní nádrž Nechranice",
           "fee": "zdarma",
           "typeLabel": "přehrada",
-          "text": "Pláž na severním břehu velké přehrady na Ohři je podle úředního profilu dlouhá 4,7 km. Na konci srpna 2026 se tu voda zhoršila na stupeň 3."
-        },
-        {
-          "slug": "vn-nechranice-kemp-u-hraze",
-          "title": "Nechranice: kemp u hráze",
-          "fee": "na webu neuvedeno",
-          "typeLabel": "přehrada",
-          "text": "Koupání u kempu poblíž hráze Nechranické přehrady. Parkovat se dá u hráze a v kempech, přírodní pláže jsou i na jižním břehu u Vikletic."
+          "text": "Obří přehrada na Ohři mezi Kadaní, Chomutovem a Žatcem s nejdelší sypanou hrází ve střední Evropě. Koupe se zdarma u hráze, u Tušimic i u Vikletic, kde stojí kempy. Na konci srpna 2026 se voda u Tušimic zhoršila na stupeň 3."
         },
         {
           "slug": "koupaliste-osek",
@@ -92,35 +85,35 @@
           "text": "Koupaliště na Oseckém rybníku pod Krušnými horami, hned vedle autokempu Osek. Hygienici ho sledují od roku 2018 a v létě 2026 měla voda vždy stupeň 1."
         },
         {
-          "slug": "mikulasovice",
-          "title": "Mikulášovice",
-          "fee": "asi 30 Kč",
-          "text": "Přírodní koupaliště města Mikulášovice ve Šluknovském výběžku, nejsevernější místo ke koupání v kraji. Za posledních pět let tu vyhověly všechny rozbory vody."
+          "slug": "prirodni-koupaliste-mikulasovice",
+          "title": "Přírodní koupaliště Mikulášovice",
+          "fee": "30 Kč",
+          "text": "Koupaliště v lese ve Šluknovském výběžku s rybníčky pro plavce i neplavce, skokanskou věží a chatkami. Vstup stojí 30 Kč a za pět let tu vyhověly všechny rozbory vody."
         },
         {
-          "slug": "rybnik-chmelar-hlavni-plaz",
-          "title": "Rybník Chmelař",
-          "fee": "asi 30 Kč",
+          "slug": "jezero-chmelar",
+          "title": "Jezero Chmelař",
+          "fee": "40 Kč",
           "text": "Rybník u Úštěku s písčitou pláží, kempem, půjčovnou loděk a minigolfem. Voda tu v létě 2026 měla stupeň 2 až 3, za pět let vyhovělo 69 % rozborů."
         },
         {
-          "slug": "zbytkova-jama-dolu-varvazov",
-          "title": "Varvažov",
-          "fee": "na webu neuvedeno",
+          "slug": "opram-varvazov",
+          "title": "Lom Oprám u Varvažova",
+          "fee": "zdarma",
           "typeLabel": "zatopený lom",
           "text": "Zatopený lom Oprám u silnice z Ústí nad Labem do Telnice s písčitou pláží a pozvolným vstupem do vody. Zázemí tu není a v červenci 2026 měla voda třikrát za sebou stupeň 3."
         },
         {
-          "slug": "velky-lucni-rybnik-chabarovice",
-          "title": "Velký Luční rybník",
-          "fee": "asi 20 Kč",
+          "slug": "koupaliste-chabarovice",
+          "title": "Přírodní koupaliště Chabařovice",
+          "fee": "kempaři v ceně",
           "rel": "bez úředních rozborů",
-          "text": "Přírodní koupaliště v Chabařovicích u autokempu s půjčovnou loděk a šlapadel, WC a sprchami. Kempaři se podle starších informací koupali zdarma. Hygienici vodu nesledují."
+          "text": "Přírodní rybník u autokempu s chatovou osadou, necelé 2 km od jezera Milada. Hosté kempu mají koupání v ceně. Hygienici vodu od roku 2023 oficiálně nesledují."
         },
         {
           "slug": "zernosecke-jezero",
           "title": "Žernosecké jezero",
-          "fee": "na webu neuvedeno",
+          "fee": "volně přístupné",
           "rel": "bez úředních rozborů",
           "typeLabel": "pískovna",
           "text": "Zatopená pískovna u Píšťan z 50. a 60. let s písčitými plážemi a marinou. Z Lovosic sem v sezóně jezdí přívoz. Hygienici vodu nesledují."
@@ -157,15 +150,15 @@
             "Osek"
           ],
           [
-            "vn-nechranice-tusimice",
+            "vodni-nadrz-nechranice",
             "Nechranice"
           ],
           [
-            "rybnik-chmelar-hlavni-plaz",
+            "jezero-chmelar",
             "Chmelař"
           ],
           [
-            "zbytkova-jama-dolu-varvazov",
+            "opram-varvazov",
             "Varvažov"
           ]
         ]
@@ -218,7 +211,7 @@
             "u autodromu Most"
           ],
           [
-            "vn-nechranice-tusimice",
+            "vodni-nadrz-nechranice",
             "pláž 4,7 km"
           ]
         ]
@@ -245,12 +238,12 @@
             "wave"
           ],
           [
-            "rybnik-chmelar-hlavni-plaz",
+            "jezero-chmelar",
             "písčitá pláž, loďky a minigolf",
             "boat"
           ],
           [
-            "zbytkova-jama-dolu-varvazov",
+            "opram-varvazov",
             "pozvolný vstup z písčité pláže",
             "leaf"
           ]
@@ -278,7 +271,7 @@
             "paw"
           ],
           [
-            "rybnik-chmelar-hlavni-plaz",
+            "jezero-chmelar",
             "druhá pláž pro psy",
             "paw"
           ],
@@ -338,11 +331,11 @@
           "Chlumec"
         ],
         [
-          "velky-lucni-rybnik-chabarovice",
+          "koupaliste-chabarovice",
           "Chabařovice"
         ],
         [
-          "zbytkova-jama-dolu-varvazov",
+          "opram-varvazov",
           "Telnice"
         ],
         [

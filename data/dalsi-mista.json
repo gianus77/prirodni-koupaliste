@@ -17,7 +17,7 @@
       "monitoring": "nesledovano", "zdroj": { "nazev": "Mapy.com – sdílená mapa Přírodní koupaliště ČR", "url": "https://mapy.com/" } },
     { "id": "X-ST-MLEKOJEDY", "name": "Pískovna Mlékojedy", "kraj": "stredocesky", "okres": "Mělník", "type": "piskovna", "lat": 50.26672, "lng": 14.54440,
       "monitoring": "nesledovano", "zdroj": { "nazev": "Mapy.com – sdílená mapa Přírodní koupaliště ČR", "url": "https://mapy.com/" } },
-    { "id": "X-US-CHABAROVICE", "name": "Velký Luční rybník Chabařovice", "kraj": "ustecky", "okres": "Ústí nad Labem", "type": "rybnik", "lat": 50.68320, "lng": 13.93515,
+    { "id": "X-US-CHABAROVICE", "name": "Přírodní koupaliště Chabařovice", "kraj": "ustecky", "okres": "Ústí nad Labem", "type": "rybnik", "lat": 50.68320, "lng": 13.93515,
       "monitoring": "vyrazeno", "zdroj": { "nazev": "Seznam přírodních koupališť MZ ČR 2023", "url": "https://heis.vuv.cz/data/webmap/datovesady/isvs/koupacioblast/Archiv/Seznam-prirodnich-koupalist-2023.pdf" } }
   ]
 }

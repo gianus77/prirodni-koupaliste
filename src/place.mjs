@@ -105,7 +105,7 @@ const S = {
   },
 
   versus(sec, s, h) {
-    const o = h.sites.find((x) => x.ids.includes(+sec.other));
+    const o = h.sites.find((x) => (x.ids.includes(+sec.other) || x.ids.includes(sec.other)));
     return `${typo(sec.html)}<div class="table-wrap" data-reveal><table class="pl-table pl-vs"><thead><tr><th></th><th>${esc(s.name)}</th><th>${o ? `<a href="/koupaliste/${o.slug}/">${esc(o.name)}</a>` : 'Lhotka'}</th></tr></thead>
       <tbody>${sec.rows.map(([a, b, c]) => `<tr><th scope="row">${esc(a)}</th><td data-l="${esc(s.name)}">${typo(esc(h.fill(b)))}</td><td data-l="${esc(o?.name || '')}">${typo(esc(h.fill(c, o)))}</td></tr>`).join('')}</tbody></table></div>
       ${o ? `<p><a class="pl-more" href="/koupaliste/${o.slug}/">Podívat se na ${esc(o.name)} ${icon('nav')}</a></p>` : ''}`;
@@ -174,7 +174,7 @@ export function renderPlace(s, P, h) {
       </div>
     </div>
     <figure class="pl-hero-art">${h.media}${s.photo ? `<figcaption>${h.credit}</figcaption>` : ''}
-      <div class="pl-hero-q" style="--qc:${QUALITY[s.q].color}"><i></i><span><b>${esc(QUALITY[s.q].short)}</b><small>poslední odběr ${fmtDate(s.lastDate)}</small></span></div></figure>
+      <div class="pl-hero-q" style="--qc:${QUALITY[s.q].color}"><i></i><span><b>${esc(s.lastDate ? QUALITY[s.q].short : 'Bez úředních rozborů')}</b><small>${s.lastDate ? `poslední odběr ${fmtDate(s.lastDate)}` : 'hygienici vodu nesledují'}</small></span></div></figure>
   </div>
   <svg class="pl-hero-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C 240 60 480 0 720 26 S 1200 56 1440 22 V60 H0Z"/></svg>
 </header>
