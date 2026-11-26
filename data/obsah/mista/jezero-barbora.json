@@ -1,35 +1,95 @@
 {
   "id": 30120,
-  "h1": "Jezero Barbora u Teplic: koupání, pláže a vstupné",
+  "h1": "Jezero Barbora u Teplic: koupání a pláže",
   "eyebrow": "Jezero po těžbě uhlí · Oldřichov u Teplic",
   "weatherWhere": "u jezera Barbora",
   "faqName": "jezeře Barbora",
   "nearbyH2": "Další koupání v okolí Teplic",
-  "lead": "Jezero Barbora leží u Oldřichova asi 6 km západně od Teplic. Vzniklo v 70. letech zatopením povrchového hnědouhelného lomu. Má rozlohu asi 63 ha, hloubku až 60 m a průzračnou pramenitou vodu, za kterou sem jezdí i potápěči. Koupe se ze dvou písčitých pláží, v sezóně od června do září se platí vstupné.",
+  "lead": "Jezero Barbora u Oldřichova je jen 6 km od Teplic, a přesto si tu připadáte jako u horského jezera. Vzniklo v 70. letech zatopením hnědouhelného lomu a dnes láká průzračnou pramenitou vodou, hloubkou až 60 m a dvěma písčitými plážemi. V sezóně od června do září se platí vstupné 80 Kč.",
   "updated": "2026-11-26",
   "keywords": {
     "primary": "jezero Barbora",
-    "secondary": ["Barbora jezero", "vodní nádrž Barbora", "Barbora koupání", "jezero Barbora hloubka", "jezero Barbora u Teplic", "jezero Barbora vstupné", "jezero Barbora otevírací doba", "jezero Barbora teplota vody", "jezero Barbora Oldřichov", "jezero Barbora mapa", "Barbora Teplice ceník"]
+    "secondary": [
+      "Barbora jezero",
+      "vodní nádrž Barbora",
+      "Barbora koupání",
+      "jezero Barbora hloubka",
+      "jezero Barbora u Teplic",
+      "jezero Barbora vstupné",
+      "jezero Barbora otevírací doba",
+      "jezero Barbora teplota vody",
+      "jezero Barbora Oldřichov"
+    ]
   },
   "kpis": [
-    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
-    { "kind": "quality", "label": "rozborů za 5 let vyhovělo" },
-    { "icon": "ticket", "value": "80", "unit": "Kč", "label": "stojí základní vstupné v sezóně", "href": "#vstupne" },
-    { "icon": "depth", "value": "60", "pre": "až", "unit": "m", "label": "je jezero hluboké, plocha asi 63 ha", "href": "#historie" },
-    { "icon": "wave", "value": "2", "unit": "pláže", "label": "písčité, hlavní a Australská", "href": "#plaze" }
+    {
+      "kind": "lastq",
+      "label": "kvality vody naměřili hygienici {date}"
+    },
+    {
+      "kind": "quality",
+      "label": "rozborů za 5 let vyhovělo"
+    },
+    {
+      "icon": "ticket",
+      "value": "80",
+      "unit": "Kč",
+      "label": "stojí základní vstupné v sezóně",
+      "href": "#vstupne"
+    },
+    {
+      "icon": "depth",
+      "value": "60",
+      "pre": "až",
+      "unit": "m",
+      "label": "je jezero hluboké, plocha asi 63 ha",
+      "href": "#historie"
+    },
+    {
+      "icon": "wave",
+      "value": "2",
+      "unit": "pláže",
+      "label": "písčité, hlavní a Australská",
+      "href": "#plaze"
+    }
   ],
   "status": {
     "pool": [
-      { "from": "2026-06-01", "to": "2026-09-30", "open": "08:00", "close": "19:00" }
+      {
+        "from": "2026-06-01",
+        "to": "2026-09-30",
+        "open": "08:00",
+        "close": "19:00"
+      }
     ],
     "poolSeasonEnd": "2026-09-30",
     "offText": "Hlavní pláž je udržovaná celý rok, placená sezóna trvá od června do září."
   },
   "links": [
-    { "icon": "flask", "label": "Rozbory vody", "sub": "KHS Ústeckého kraje", "url": "https://old.khsusti.cz/php/koupani/kv.php?k=1" },
-    { "icon": "tent", "label": "Eurocamp Barbora", "sub": "kemp u jezera", "url": "https://www.czechcamping.com/ustecky-kraj/teplice/899-eurocamp-barbora-teplice" },
-    { "icon": "list", "label": "Kudy z nudy", "sub": "vstupné a doprava", "url": "https://www.kudyznudy.cz/aktivity/jezero-barbora-v-oldrichove-u-teplic" },
-    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=Jezero+Barbora" }
+    {
+      "icon": "flask",
+      "label": "Rozbory vody",
+      "sub": "KHS Ústeckého kraje",
+      "url": "https://old.khsusti.cz/php/koupani/kv.php?k=1"
+    },
+    {
+      "icon": "tent",
+      "label": "Eurocamp Barbora",
+      "sub": "kemp u jezera",
+      "url": "https://www.czechcamping.com/ustecky-kraj/teplice/899-eurocamp-barbora-teplice"
+    },
+    {
+      "icon": "list",
+      "label": "Kudy z nudy",
+      "sub": "vstupné a doprava",
+      "url": "https://www.kudyznudy.cz/aktivity/jezero-barbora-v-oldrichove-u-teplic"
+    },
+    {
+      "icon": "heart",
+      "label": "Recenze a fotky",
+      "sub": "na Google Mapách",
+      "url": "https://www.google.com/maps/search/?api=1&query=Jezero+Barbora"
+    }
   ],
   "sections": [
     {
@@ -37,7 +97,7 @@
       "id": "kvalita-vody",
       "nav": "Kvalita vody",
       "h2": "Kvalita vody v jezeře Barbora",
-      "html": "<p>Barbora patří k nejdéle sledovaným koupacím vodám v Ústeckém kraji, hygienici tu měří od roku {firstYear}. {seasonVerdict} Ze 167 rozborů dostala voda 165krát nejlepší stupeň 1 a jen dvakrát stupeň 2. Za posledních pět sezón vyhovělo {reliability} % rozborů.</p><p>Voda je pramenitá a průzračná, proto je Barbora oblíbená u potápěčů. Jezerem protéká potok Bouřlivec.</p>",
+      "html": "<p>Barbora patří k nejdéle sledovaným koupacím vodám v Ústeckém kraji, hygienici tu měří od roku {firstYear}. {seasonVerdict} Ze 167 rozborů dostala voda 165krát nejlepší stupeň 1 a jen dvakrát stupeň 2. Za posledních pět sezón vyhovělo {reliability} % rozborů.</p><p>Voda je pramenitá a krásně průzračná, proto sem rádi jezdí i potápěči. Jezerem protéká potok Bouřlivec.</p>",
       "temp": "<p><b>Teplotu vody</b> nikdo pravidelně nezveřejňuje. Jezero je hluboké, takže se v létě prohřívá pomaleji než mělké nádrže a rybníky.</p>"
     },
     {
@@ -45,11 +105,47 @@
       "id": "vstupne",
       "nav": "Vstupné",
       "icon": "ticket",
-      "h2": "Vstupné a otevírací doba na Barboře",
-      "html": "<p>V sezóně od 1. června do 30. září je pláž otevřená denně od 8 do 19 hodin a platí se vstupné. Základní vstupné stojí 80 Kč, snížené 40 Kč a rodinné 180 Kč. Parkování je v sezóně také placené.</p>",
+      "h2": "Vstupné a otevírací doba jezera Barbora",
+      "html": "<p>V sezóně od 1. června do 30. září je pláž otevřená denně od 8 do 19 hodin a platí se vstupné. Základní vstupenka stojí 80 Kč, snížená 40 Kč a rodinná 180 Kč. Za parkování se v sezóně také platí, peněženku si proto nenechávejte v autě.</p>",
       "tabs": [
-        { "label": "Vstupné", "cols": ["Vstupenka", "Cena"], "rows": [["Základní", "80 Kč"], ["Snížená", "40 Kč"], ["Rodinná", "180 Kč"]] },
-        { "label": "Otevírací doba", "cols": ["Období", "Kdy"], "rows": [["1. 6. až 30. 9.", "denně 8 až 19 hodin"], ["mimo sezónu", "hlavní pláž je udržovaná, služby nefungují"]] }
+        {
+          "label": "Vstupné",
+          "cols": [
+            "Vstupenka",
+            "Cena"
+          ],
+          "rows": [
+            [
+              "Základní",
+              "80 Kč"
+            ],
+            [
+              "Snížená",
+              "40 Kč"
+            ],
+            [
+              "Rodinná",
+              "180 Kč"
+            ]
+          ]
+        },
+        {
+          "label": "Otevírací doba",
+          "cols": [
+            "Období",
+            "Kdy"
+          ],
+          "rows": [
+            [
+              "1. 6. až 30. 9.",
+              "denně 8 až 19 hodin"
+            ],
+            [
+              "mimo sezónu",
+              "hlavní pláž je udržovaná, služby nefungují"
+            ]
+          ]
+        }
       ],
       "source": "Ceny a otevírací doba podle <a href=\"https://www.kudyznudy.cz/aktivity/jezero-barbora-v-oldrichove-u-teplic\" target=\"_blank\" rel=\"noopener\">Kudy z nudy</a>. Rok platnosti ani cenu parkování zdroj neuvádí, ověřte je na místě."
     },
@@ -58,11 +154,30 @@
       "id": "plaze",
       "nav": "Pláže",
       "icon": "wave",
-      "h2": "Pláže na jezeře Barbora",
-      "html": "<p>Na Barboře jsou dvě písčité pláže, hlavní a Australská. Hlavní pláž je udržovaná celý rok a má zázemí. Plavčík ani zdravotník tu nejsou, koupe se na vlastní nebezpečí. Pro nudisty je vymezený samostatný prostor.</p>",
+      "h2": "Koupání na Barboře: dvě písčité pláže",
+      "html": "<p>Na Barboře si můžete vybrat ze dvou písčitých pláží. Hlavní pláž je udržovaná celý rok a najdete na ní všechno, co k pohodovému dni u vody patří. Australská pláž je bez stálých služeb. Plavčík ani zdravotník tu nejsou, koupe se na vlastní nebezpečí. Pro nudisty je vymezený samostatný prostor.</p>",
       "cards": [
-        { "icon": "sun", "title": "Hlavní pláž", "text": "Písčitá pláž se zázemím a stánky.", "points": ["WC a převlékací boxy", "stánky s občerstvením a plážový bar", "plážový volejbal", "půjčovna kajaků"] },
-        { "icon": "leaf", "title": "Australská pláž", "text": "Druhá písčitá pláž bez stálých služeb.", "points": ["písčitý břeh", "bez zázemí", "vymezený prostor pro nudisty"] }
+        {
+          "icon": "sun",
+          "title": "Hlavní pláž",
+          "text": "Písčitá pláž se zázemím a stánky.",
+          "points": [
+            "WC a převlékací boxy",
+            "stánky s občerstvením a plážový bar",
+            "plážový volejbal",
+            "půjčovna kajaků"
+          ]
+        },
+        {
+          "icon": "leaf",
+          "title": "Australská pláž",
+          "text": "Druhá písčitá pláž bez stálých služeb.",
+          "points": [
+            "písčitý břeh",
+            "bez zázemí",
+            "vymezený prostor pro nudisty"
+          ]
+        }
       ]
     },
     {
@@ -70,20 +185,42 @@
       "id": "aktivity",
       "nav": "Aktivity",
       "icon": "buoy",
-      "h2": "Potápění, windsurfing a jachting na Barboře",
-      "html": "<p>Barbora je jedno z nejznámějších míst pro potápění v severních Čechách. Svaz českých potápěčů tu má výcvikové středisko. Na jezeře se jezdí také na windsurfu a plachetnicích.</p>",
+      "h2": "Hloubka jezera Barbora a potápění",
+      "html": "<p>Jezero Barbora je hluboké až 60 m a průměrně kolem 23 m. Díky průzračné vodě patří k nejznámějším potápěčským místům v severních Čechách a Svaz českých potápěčů tu má výcvikové středisko. Na hladině se zase prohánějí windsurfaři a plachetnice.</p>",
       "cards": [
-        { "icon": "drop", "title": "Potápění", "text": "Čistá pramenitá voda a hloubka až 60 m.", "points": ["výcvikové středisko Svazu českých potápěčů", "dobrá průhlednost vody"] },
-        { "icon": "wave", "title": "Vodní sporty", "text": "Na jezeře je dost místa pro plachty.", "points": ["windsurfing", "plachetnice a jachting", "kajaky z půjčovny na hlavní pláži"] }
+        {
+          "icon": "drop",
+          "title": "Potápění",
+          "text": "Čistá pramenitá voda a hloubka až 60 m.",
+          "points": [
+            "výcvikové středisko Svazu českých potápěčů",
+            "dobrá průhlednost vody"
+          ]
+        },
+        {
+          "icon": "wave",
+          "title": "Vodní sporty",
+          "text": "Na jezeře je dost místa pro plachty.",
+          "points": [
+            "windsurfing",
+            "plachetnice a jachting",
+            "kajaky z půjčovny na hlavní pláži"
+          ]
+        }
       ]
     },
     {
       "type": "kids",
       "id": "deti",
       "nav": "S dětmi a psem",
-      "h2": "Jezero Barbora s dětmi a se psem",
-      "html": "<p>S dětmi je nejlepší hlavní pláž, kde jsou toalety, převlékací boxy a občerstvení. Pláž je písčitá, jezero je ale hluboké a plavčík tu není. Děti proto mějte pořád na očích. Pravidla pro psy na plážích nikdo nezveřejňuje. Do Eurocampu Barbora psi smějí za poplatek.</p>",
-      "points": ["písčitá hlavní pláž se zázemím", "snížené vstupné 40 Kč, rodinné 180 Kč", "bez plavčíka a zdravotníka", "psi v kempu za poplatek"]
+      "h2": "Barbora jezero s dětmi a se psem",
+      "html": "<p>S dětmi zamiřte na hlavní pláž, kde jsou toalety, převlékací boxy a občerstvení. Pláž je písčitá a děti si tu postaví hrad, jezero je ale hluboké a plavčík tu není. Děti proto mějte pořád na očích. Pravidla pro psy na plážích nikdo nezveřejňuje, do Eurocampu Barbora psi smějí za poplatek.</p>",
+      "points": [
+        "písčitá hlavní pláž se zázemím",
+        "snížené vstupné 40 Kč, rodinné 180 Kč",
+        "bez plavčíka a zdravotníka",
+        "psi v kempu za poplatek"
+      ]
     },
     {
       "type": "html",
@@ -91,19 +228,39 @@
       "nav": "Kemp",
       "icon": "tent",
       "h2": "Kemp u jezera Barbora",
-      "html": "<p>U jezera je Eurocamp Barbora, otevřený od 1. května do 30. září. Má 45 míst pro karavany s elektřinou, místa pro stany a pět chatek. Je tu bistro, obchod, teplé sprchy a Wi-Fi. Ceny provozovatel uvádí v eurech, v létě stojí osoba 4,20 € za noc a místo pro stan 12,50 €. Rezervovat se dá přímo u majitele na telefonu 606 026 571.</p>"
+      "html": "<p>Chcete u Barbory zůstat přes noc? Eurocamp Barbora je otevřený od 1. května do 30. září a má 45 míst pro karavany s elektřinou, místa pro stany a pět chatek. Nechybí bistro, obchod, teplé sprchy ani Wi-Fi. Ceny provozovatel uvádí v eurech, v létě stojí osoba 4,20 € za noc a místo pro stan 12,50 €. Rezervovat se dá přímo u majitele na telefonu 606 026 571.</p>"
     },
     {
       "type": "transport",
       "id": "doprava",
       "nav": "Doprava",
-      "h2": "Jak se k jezeru Barbora dostat",
+      "h2": "Cesta k jezeru Barbora z Teplic",
       "html": "<p>Barbora leží mezi Oldřichovem, Košťany a Jeníkovem, asi 6 km západně od Teplic. V létě sem jezdí autobusy z Teplic, autem se parkuje u hlavní pláže.</p>",
       "address": "Jezero Barbora, Oldřichov u Duchcova",
       "tabs": [
-        { "mode": "bus", "label": "Autobusem", "lines": ["112", "486", "488", "491"], "text": "V létě k jezeru jezdí linky 486, 488 a 491. Linka 112 jezdila v sezóně 2026 o víkendech a svátcích z centra Teplic přes Řetenice až k jezeru, naposledy 13. září." },
-        { "mode": "car", "label": "Autem", "lines": [], "text": "Parkoviště u hlavní pláže je v sezóně placené a o horkých víkendech se rychle plní. Přijeďte raději dopoledne." },
-        { "mode": "bike", "label": "Na kole", "lines": [], "text": "Z Teplic je to k jezeru asi 6 km." }
+        {
+          "mode": "bus",
+          "label": "Autobusem",
+          "lines": [
+            "112",
+            "486",
+            "488",
+            "491"
+          ],
+          "text": "V létě k jezeru jezdí linky 486, 488 a 491. Linka 112 jezdila v sezóně 2026 o víkendech a svátcích z centra Teplic přes Řetenice až k jezeru, naposledy 13. září."
+        },
+        {
+          "mode": "car",
+          "label": "Autem",
+          "lines": [],
+          "text": "Parkoviště u hlavní pláže je v sezóně placené a o horkých víkendech se rychle plní. Přijeďte raději dopoledne."
+        },
+        {
+          "mode": "bike",
+          "label": "Na kole",
+          "lines": [],
+          "text": "Z Teplic je to k jezeru asi 6 km."
+        }
       ]
     },
     {
@@ -111,14 +268,29 @@
       "id": "historie",
       "nav": "Historie",
       "icon": "calendar",
-      "h2": "Jak vzniklo jezero Barbora",
-      "html": "<p>Jezero Barbora vzniklo v bývalém povrchovém dole Barbora. Po skončení těžby zůstala zbytková jáma o rozloze přes 70 ha, kterou zaplavila důlní voda. Dnes je jezero dlouhé asi 1,3 km, široké 1 km a zadržuje kolem 11,5 milionu m³ vody.</p>",
+      "h2": "Jak vznikla vodní nádrž Barbora",
+      "html": "<p>Jezero vzniklo v bývalém povrchovém dole Barbora. Po skončení těžby zůstala zbytková jáma o rozloze přes 70 ha, kterou zaplavila důlní voda. Dnes je jezero dlouhé asi 1,3 km, široké 1 km a zadržuje kolem 11,5 milionu m³ vody.</p>",
       "items": [
-        ["1957", "Začíná povrchová těžba hnědého uhlí v dole Barbora."],
-        ["70. léta", "Zbytkovou jámu zaplavuje důlní voda."],
-        ["později", "Jezerem začíná protékat potok Bouřlivec."],
-        ["2004", "Hygienici začínají vodu pravidelně sledovat."],
-        ["dnes", "Rekreační oblast s plážemi, kempem a potápěčským střediskem."]
+        [
+          "1957",
+          "Začíná povrchová těžba hnědého uhlí v dole Barbora."
+        ],
+        [
+          "70. léta",
+          "Zbytkovou jámu zaplavuje důlní voda."
+        ],
+        [
+          "později",
+          "Jezerem začíná protékat potok Bouřlivec."
+        ],
+        [
+          "2004",
+          "Hygienici začínají vodu pravidelně sledovat."
+        ],
+        [
+          "dnes",
+          "Rekreační oblast s plážemi, kempem a potápěčským střediskem."
+        ]
       ]
     },
     {
@@ -130,35 +302,104 @@
       "html": "<p>Obě jezera vznikla zatopením hnědouhelných dolů a obě mají výbornou vodu. Barbora je menší, hlubší a v sezóně placená, láká hlavně potápěče a jachtaře. Milada je zdarma, větší a kolem ní vede asfaltový okruh.</p>",
       "other": "1001444",
       "rows": [
-        ["Vstup", "80 Kč v sezóně", "zdarma"],
-        ["Plocha", "asi 63 ha", "252 ha"],
-        ["Největší hloubka", "až 60 m", "24,7 m"],
-        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
-        ["Kemp u vody", "Eurocamp Barbora", "jen vyhrazená místa"],
-        ["Odkud", "Teplice, asi 6 km", "Ústí nad Labem"]
+        [
+          "Vstup",
+          "80 Kč v sezóně",
+          "zdarma"
+        ],
+        [
+          "Plocha",
+          "asi 63 ha",
+          "252 ha"
+        ],
+        [
+          "Největší hloubka",
+          "až 60 m",
+          "24,7 m"
+        ],
+        [
+          "Čistá voda za 5 let",
+          "{reliability} %",
+          "{otherReliability} %"
+        ],
+        [
+          "Kemp u vody",
+          "Eurocamp Barbora",
+          "jen vyhrazená místa"
+        ],
+        [
+          "Odkud",
+          "Teplice, asi 6 km",
+          "Ústí nad Labem"
+        ]
       ]
     }
   ],
   "faq": [
-    ["Kolik stojí vstup na jezero Barbora?", "V sezóně stojí základní vstupné 80 Kč, snížené 40 Kč a rodinné 180 Kč. Parkování je také placené. Ceny jsou podle Kudy z nudy, rok platnosti zdroj neuvádí."],
-    ["Jaká je otevírací doba jezera Barbora?", "Od 1. června do 30. září denně od 8 do 19 hodin. Hlavní pláž je udržovaná celý rok."],
-    ["Jak hluboké je jezero Barbora?", "Podle Wikipedie až 60 m, průměrně kolem 23 m. Kudy z nudy uvádí hloubku místy až 40 m."],
-    ["Jaká je kvalita vody v jezeře Barbora?", "Výborná. Při posledním odběru měla voda stupeň {lastQ} a ze 167 rozborů od roku 2004 dostala jen dvakrát stupeň 2."],
-    ["Jak vzniklo jezero Barbora?", "Zatopením zbytkové jámy povrchového hnědouhelného dolu Barbora důlní vodou v 70. letech. Těžba tu začala v roce 1957."],
-    ["Je na Barboře nudistická pláž?", "Ano, pro nudisty je u jezera vymezený samostatný prostor."],
-    ["Je na jezeře Barbora plavčík?", "Ne, plavčík ani zdravotník tu nejsou. Koupe se na vlastní nebezpečí."],
-    ["Dá se na Barboře potápět?", "Ano. Barbora patří k nejoblíbenějším potápěčským lokalitám v severních Čechách a Svaz českých potápěčů tu má výcvikové středisko."],
-    ["Jak se k jezeru Barbora dostanu z Teplic?", "V létě autobusy 486, 488 a 491, o víkendech linkou 112 z centra Teplic. Autem je to asi 6 km, parkoviště u hlavní pláže je v sezóně placené."]
+    [
+      "Kolik stojí vstup na jezero Barbora?",
+      "V sezóně stojí základní vstupné 80 Kč, snížené 40 Kč a rodinné 180 Kč. Parkování je také placené. Ceny jsou podle Kudy z nudy, rok platnosti zdroj neuvádí."
+    ],
+    [
+      "Jaká je otevírací doba jezera Barbora?",
+      "Od 1. června do 30. září denně od 8 do 19 hodin. Hlavní pláž je udržovaná celý rok."
+    ],
+    [
+      "Jak hluboké je jezero Barbora?",
+      "Podle Wikipedie až 60 m, průměrně kolem 23 m. Kudy z nudy uvádí hloubku místy až 40 m."
+    ],
+    [
+      "Jaká je kvalita vody v jezeře Barbora?",
+      "Výborná. Při posledním odběru měla voda stupeň {lastQ} a ze 167 rozborů od roku 2004 dostala jen dvakrát stupeň 2."
+    ],
+    [
+      "Jak vzniklo jezero Barbora?",
+      "Zatopením zbytkové jámy povrchového hnědouhelného dolu Barbora důlní vodou v 70. letech. Těžba tu začala v roce 1957."
+    ],
+    [
+      "Je na Barboře nudistická pláž?",
+      "Ano, pro nudisty je u jezera vymezený samostatný prostor."
+    ],
+    [
+      "Je na jezeře Barbora plavčík?",
+      "Ne, plavčík ani zdravotník tu nejsou. Koupe se na vlastní nebezpečí."
+    ],
+    [
+      "Dá se na Barboře potápět?",
+      "Ano. Barbora patří k nejoblíbenějším potápěčským lokalitám v severních Čechách a Svaz českých potápěčů tu má výcvikové středisko."
+    ],
+    [
+      "Jak se k jezeru Barbora dostanu z Teplic?",
+      "V létě autobusy 486, 488 a 491, o víkendech linkou 112 z centra Teplic. Autem je to asi 6 km, parkoviště u hlavní pláže je v sezóně placené."
+    ]
   ],
   "schema": {
-    "type": ["LakeBodyOfWater", "TouristAttraction"],
-    "address": { "addressLocality": "Oldřichov u Duchcova", "addressRegion": "Ústecký kraj" },
+    "type": [
+      "LakeBodyOfWater",
+      "TouristAttraction"
+    ],
+    "address": {
+      "addressLocality": "Oldřichov u Duchcova",
+      "addressRegion": "Ústecký kraj"
+    },
     "priceRange": "40 až 180 Kč"
   },
   "sources": [
-    { "nazev": "Kudy z nudy: Jezero Barbora", "url": "https://www.kudyznudy.cz/aktivity/jezero-barbora-v-oldrichove-u-teplic" },
-    { "nazev": "KHS Ústeckého kraje: Barbora", "url": "https://old.khsusti.cz/php/koupani/kv.php?k=1" },
-    { "nazev": "Wikipedie: Vodní nádrž Barbora", "url": "https://cs.wikipedia.org/wiki/Vodn%C3%AD_n%C3%A1dr%C5%BE_Barbora" },
-    { "nazev": "CzechCamping: Eurocamp Barbora", "url": "https://www.czechcamping.com/ustecky-kraj/teplice/899-eurocamp-barbora-teplice" }
+    {
+      "nazev": "Kudy z nudy: Jezero Barbora",
+      "url": "https://www.kudyznudy.cz/aktivity/jezero-barbora-v-oldrichove-u-teplic"
+    },
+    {
+      "nazev": "KHS Ústeckého kraje: Barbora",
+      "url": "https://old.khsusti.cz/php/koupani/kv.php?k=1"
+    },
+    {
+      "nazev": "Wikipedie: Vodní nádrž Barbora",
+      "url": "https://cs.wikipedia.org/wiki/Vodn%C3%AD_n%C3%A1dr%C5%BE_Barbora"
+    },
+    {
+      "nazev": "CzechCamping: Eurocamp Barbora",
+      "url": "https://www.czechcamping.com/ustecky-kraj/teplice/899-eurocamp-barbora-teplice"
+    }
   ]
 }

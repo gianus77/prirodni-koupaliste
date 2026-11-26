@@ -1,37 +1,110 @@
 {
   "id": 30219,
-  "h1": "Kamencové jezero: koupání v Chomutově a vstupné",
+  "h1": "Kamencové jezero: unikátní koupání v Chomutově",
   "eyebrow": "Kamencové jezero · Chomutov, Ústecký kraj",
   "weatherWhere": "u Kamencového jezera",
   "faqName": "Kamencovém jezeře",
   "nearbyH2": "Další koupání v okolí Chomutova",
-  "lead": "Kamencové jezero v Chomutově je jedinečné i ve světovém měřítku. Voda je kvůli kamenci kyselá, takže v ní nežijí ryby ani sinice a jezero se v létě rychle prohřeje. Má rozlohu asi 16 ha a hloubku jen do 4 m. Dospělý zaplatí za celý den 70 Kč, sezóna trvá od května do září a u vody je autokemp s chatkami.",
+  "lead": "Kamencové jezero v Chomutově je jedinečné i ve světovém měřítku. Díky kamenci má kyselou, průzračnou vodu, ve které nežijí ryby ani sinice, a mělké jezero se v létě krásně prohřeje. Dospělý zaplatí za celý den 70 Kč, sezóna trvá od května do září a přímo u pláže je autokemp s chatkami.",
   "updated": "2026-11-26",
   "keywords": {
     "primary": "Kamencové jezero",
-    "secondary": ["kamencove jezero", "Kamencové jezero vstup", "Kamencové jezero ubytování", "autokemp Kamencové jezero", "kemp Kamencové jezero", "Kamencové jezero chatky", "Kamencové jezero ceník", "Kamencové jezero webkamera", "Kamencové jezero mapa", "Kamencové jezero teplota vody", "Kamencové jezero kvalita vody", "Kamencové jezero zajímavosti", "Kamencové jezero recenze"]
+    "secondary": [
+      "autokemp Kamencové jezero",
+      "Kamencové jezero vstup",
+      "kemp Kamencové jezero",
+      "Kamencové jezero ubytování",
+      "Kamencové jezero chatky",
+      "Kamencové jezero ceník",
+      "Kamencové jezero teplota vody",
+      "Kamencové jezero kvalita vody",
+      "Kamencové jezero zajímavosti",
+      "Kamencové jezero webkamera",
+      "Kamencové jezero mapa",
+      "Kamencové jezero recenze"
+    ]
   },
   "kpis": [
-    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
-    { "kind": "status" },
-    { "icon": "ticket", "value": "70", "unit": "Kč", "label": "zaplatí dospělý za celý den, od 17 hodin 50 Kč", "href": "#cenik" },
-    { "icon": "depth", "value": "4", "pre": "do", "unit": "m", "label": "je jezero hluboké, průměrně jen 2 m", "href": "#jezero" },
-    { "icon": "tent", "value": "600", "pre": "od", "unit": "Kč", "label": "stojí noc v chatce u jezera", "href": "#ubytovani" }
+    {
+      "kind": "lastq",
+      "label": "kvality vody naměřili hygienici {date}"
+    },
+    {
+      "kind": "status"
+    },
+    {
+      "icon": "ticket",
+      "value": "70",
+      "unit": "Kč",
+      "label": "zaplatí dospělý za celý den, od 17 hodin 50 Kč",
+      "href": "#cenik"
+    },
+    {
+      "icon": "depth",
+      "value": "4",
+      "pre": "do",
+      "unit": "m",
+      "label": "je jezero hluboké, průměrně jen 2 m",
+      "href": "#jezero"
+    },
+    {
+      "icon": "tent",
+      "value": "600",
+      "pre": "od",
+      "unit": "Kč",
+      "label": "stojí noc v chatce u jezera",
+      "href": "#ubytovani"
+    }
   ],
   "status": {
     "pool": [
-      { "from": "2026-05-01", "to": "2026-06-30", "open": "09:00", "close": "19:00" },
-      { "from": "2026-07-01", "to": "2026-08-31", "open": "07:30", "close": "19:00" },
-      { "from": "2026-09-01", "to": "2026-09-30", "open": "09:00", "close": "19:00" }
+      {
+        "from": "2026-05-01",
+        "to": "2026-06-30",
+        "open": "09:00",
+        "close": "19:00"
+      },
+      {
+        "from": "2026-07-01",
+        "to": "2026-08-31",
+        "open": "07:30",
+        "close": "19:00"
+      },
+      {
+        "from": "2026-09-01",
+        "to": "2026-09-30",
+        "open": "09:00",
+        "close": "19:00"
+      }
     ],
     "poolSeasonEnd": "2026-09-30",
     "offText": "Koupací sezóna trvá od 1. května do 30. září. V zimě se tu jen otužuje."
   },
   "links": [
-    { "icon": "ticket", "label": "Ceník", "sub": "web Kamencového jezera", "url": "https://kamencovejezero.cz/ceniky" },
-    { "icon": "tent", "label": "Ubytování a autokemp", "sub": "chatky, stany, karavany", "url": "https://kamencovejezero.cz/ubytovani" },
-    { "icon": "list", "label": "Aktuality", "sub": "změny otevírací doby", "url": "https://kamencovejezero.cz/aktuality" },
-    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=Kamencov%C3%A9+jezero" }
+    {
+      "icon": "ticket",
+      "label": "Ceník",
+      "sub": "web Kamencového jezera",
+      "url": "https://kamencovejezero.cz/ceniky"
+    },
+    {
+      "icon": "tent",
+      "label": "Ubytování a autokemp",
+      "sub": "chatky, stany, karavany",
+      "url": "https://kamencovejezero.cz/ubytovani"
+    },
+    {
+      "icon": "list",
+      "label": "Aktuality",
+      "sub": "změny otevírací doby",
+      "url": "https://kamencovejezero.cz/aktuality"
+    },
+    {
+      "icon": "heart",
+      "label": "Recenze a fotky",
+      "sub": "na Google Mapách",
+      "url": "https://www.google.com/maps/search/?api=1&query=Kamencov%C3%A9+jezero"
+    }
   ],
   "sections": [
     {
@@ -40,10 +113,79 @@
       "nav": "Ceník",
       "icon": "ticket",
       "h2": "Vstupné na Kamencové jezero",
-      "html": "<p>Dospělý zaplatí za celý den 70 Kč, děti od 3 do 15 let 50 Kč a děti do 3 let mají vstup zdarma. Od 17 hodin stojí vstup 50 Kč. Rodina se dvěma dětmi zaplatí 200 Kč. Hosté autokempu mají vstup k jezeru zdarma.</p>",
+      "html": "<p>Celý den u Kamencového jezera vyjde dospělého na příjemných 70 Kč, děti od 3 do 15 let zaplatí 50 Kč a ti nejmenší do 3 let jdou dovnitř zdarma. Pokud přijdete až po 17. hodině, stačí 50 Kč. Rodina se dvěma dětmi se vejde do 200 Kč a hosté autokempu mají vstup k jezeru úplně zdarma.</p>",
       "tabs": [
-        { "label": "Na den", "cols": ["Kdo", "Cena"], "rows": [["Dospělý", "70 Kč"], ["Dítě 3 až 15 let", "50 Kč"], ["Dítě do 3 let", "zdarma"], ["1 dospělý + 2 děti", "150 Kč"], ["Rodina 2 + 2", "200 Kč"], ["S průkazem ZTP", "50 Kč"], ["Vstup od 17 hodin", "50 Kč"], ["Kabinka na den", "80 Kč"]] },
-        { "label": "Na sezónu", "cols": ["Kdo", "Cena"], "rows": [["Dospělý", "900 Kč"], ["Dítě 3 až 15 let", "700 Kč"], ["Nad 65 let", "700 Kč"], ["S průkazem ZTP", "700 Kč"], ["ZTP/P a doprovod", "zdarma"]], "note": "K permanentce se platí vratná záloha 150 Kč." }
+        {
+          "label": "Na den",
+          "cols": [
+            "Kdo",
+            "Cena"
+          ],
+          "rows": [
+            [
+              "Dospělý",
+              "70 Kč"
+            ],
+            [
+              "Dítě 3 až 15 let",
+              "50 Kč"
+            ],
+            [
+              "Dítě do 3 let",
+              "zdarma"
+            ],
+            [
+              "1 dospělý + 2 děti",
+              "150 Kč"
+            ],
+            [
+              "Rodina 2 + 2",
+              "200 Kč"
+            ],
+            [
+              "S průkazem ZTP",
+              "50 Kč"
+            ],
+            [
+              "Vstup od 17 hodin",
+              "50 Kč"
+            ],
+            [
+              "Kabinka na den",
+              "80 Kč"
+            ]
+          ]
+        },
+        {
+          "label": "Na sezónu",
+          "cols": [
+            "Kdo",
+            "Cena"
+          ],
+          "rows": [
+            [
+              "Dospělý",
+              "900 Kč"
+            ],
+            [
+              "Dítě 3 až 15 let",
+              "700 Kč"
+            ],
+            [
+              "Nad 65 let",
+              "700 Kč"
+            ],
+            [
+              "S průkazem ZTP",
+              "700 Kč"
+            ],
+            [
+              "ZTP/P a doprovod",
+              "zdarma"
+            ]
+          ],
+          "note": "K permanentce se platí vratná záloha 150 Kč."
+        }
       ],
       "tip": "Chodíte k jezeru často? Sezónní permanentka za 900 Kč se dospělému vyplatí už po třinácti návštěvách.",
       "source": "Ceník podle <a href=\"https://kamencovejezero.cz/ceniky\" target=\"_blank\" rel=\"noopener\">webu Kamencového jezera</a>. Rok platnosti provozovatel neuvádí, aktuální cenu si ověřte na pokladně."
@@ -53,12 +195,28 @@
       "id": "oteviraci-doba",
       "nav": "Otevírací doba",
       "h2": "Otevírací doba Kamencového jezera",
-      "html": "<p>Kamencové jezero je otevřené od 1. května do 30. září, běžně od 9 do 19 hodin. V červenci a srpnu 2026 otevíral areál už v 7.30, do 9 hodin se ale chodilo jen hlavní horní pokladnou u recepce autokempu na Mostecké ulici.</p>",
+      "html": "<p>Koupací sezóna začíná 1. května a končí 30. září. Běžně je otevřeno od 9 do 19 hodin. V červenci a srpnu 2026 se ranní ptáčata mohla koupat už od 7.30, do 9 hodin se ale chodilo jen hlavní horní pokladnou u recepce autokempu na Mostecké ulici.</p>",
       "rows": [
-        { "label": "Květen a červen", "time": "denně 9 až 19 hodin", "icon": "leaf" },
-        { "label": "Červenec a srpen", "time": "denně 7.30 až 19 hodin", "icon": "sun" },
-        { "label": "Září", "time": "denně 9 až 19 hodin, část pokladen zavřená", "icon": "leaf" },
-        { "label": "Mimo sezónu", "time": "areál je pro koupání zavřený", "icon": "temp" }
+        {
+          "label": "Květen a červen",
+          "time": "denně 9 až 19 hodin",
+          "icon": "leaf"
+        },
+        {
+          "label": "Červenec a srpen",
+          "time": "denně 7.30 až 19 hodin",
+          "icon": "sun"
+        },
+        {
+          "label": "Září",
+          "time": "denně 9 až 19 hodin, část pokladen zavřená",
+          "icon": "leaf"
+        },
+        {
+          "label": "Mimo sezónu",
+          "time": "areál je pro koupání zavřený",
+          "icon": "temp"
+        }
       ],
       "note": "V září 2026 byly pokladny Otvice a Aqua zavřené kromě vybraných víkendů. Změny provozovatel oznamuje v aktualitách na webu a na Facebooku."
     },
@@ -66,25 +224,59 @@
       "type": "quality",
       "id": "kvalita-vody",
       "nav": "Kvalita vody",
-      "h2": "Kvalita vody: proč v Kamencovém jezeře nejsou sinice",
-      "html": "<p>Hygienici sledují Kamencové jezero od roku {firstYear} na dvou místech. {seasonVerdict} Ze všech 292 rozborů dostala voda 272krát nejlepší stupeň 1 a zbytek stupeň 2. Horší výsledek tu nikdy nenaměřili.</p><p>Za čistotu může chemie. Z uhelné sloje severně od jezera se uvolňuje kyselina sírová, voda má pH kolem 3 a obsahuje hodně síranů a hliníku. Ryby ani sinice v ní nepřežijí, a proto se jezeru přezdívá české Mrtvé moře.</p>",
+      "h2": "Kvalita vody v Kamencovém jezeře",
+      "html": "<p>Hygienici sledují Kamencové jezero od roku {firstYear} na dvou místech. {seasonVerdict} Ze všech 292 rozborů dostala voda 272krát nejlepší stupeň 1 a zbytek stupeň 2. Horší výsledek tu nikdy nenaměřili, a to je mezi přírodními koupališti opravdu výjimečné.</p><p>Za křišťálovou čistotou stojí chemie. Z uhelné sloje severně od jezera se uvolňuje kyselina sírová, voda má pH kolem 3 a obsahuje hodně síranů a hliníku. Ryby ani sinice v ní nepřežijí, a proto se jezeru s nadsázkou říká české Mrtvé moře.</p>",
       "temp": "<p><b>Teplotu vody</b> ukazuje provozovatel na <a href=\"https://kamencovejezero.cz/\" target=\"_blank\" rel=\"noopener\">úvodní stránce svého webu</a>. Jezero je mělké, v průměru jen 2 m, takže se v létě prohřeje rychleji než velká jezera po těžbě uhlí.</p>"
     },
     {
       "type": "facilities",
       "id": "jezero",
       "nav": "Areál",
-      "h2": "Co u Kamencového jezera najdete",
-      "html": "<p>Kamencové jezero má rozlohu asi 16 ha, je dlouhé 676 m a široké 240 m. Pláž je travnatá i písčitá, do vody vede několik mol a velké plovoucí molo s dětskými bazénky a skluzavkou. Areál provozuje Zoopark Chomutov, který stojí hned vedle.</p>",
+      "h2": "Areál Kamencového jezera",
+      "html": "<p>Kamencové jezero má rozlohu asi 16 ha, je dlouhé 676 m a široké 240 m. Na deku si můžete vybrat travnatou i písčitou pláž a do vody vede několik mol. Největší radost mají děti z velkého plovoucího mola s bazénky a skluzavkou. Areál provozuje Zoopark Chomutov, který máte hned za plotem.</p>",
       "items": [
-        ["wave", "Travnatá i písčitá pláž", "mola a velké plovoucí molo"],
-        ["cup", "Restaurace a kiosky", "restaurace Dřevák na břehu, několik kiosků"],
-        ["buoy", "Půjčovna", "šlapadla, lodičky a paddleboardy"],
-        ["sun", "Sport", "adventure golf, plážový volejbal, streetball"],
-        ["child", "Pro děti", "dětská hřiště a lanové centrum"],
-        ["tent", "Autokemp", "chatky, stany a karavany u vody"],
-        ["paw", "Psi nesmí", "vstup se zvířaty je zakázaný", true],
-        ["boat", "Motorové lodě ne", "jen lodě bez motoru", true]
+        [
+          "wave",
+          "Travnatá i písčitá pláž",
+          "mola a velké plovoucí molo"
+        ],
+        [
+          "cup",
+          "Restaurace a kiosky",
+          "restaurace Dřevák na břehu, několik kiosků"
+        ],
+        [
+          "buoy",
+          "Půjčovna",
+          "šlapadla, lodičky a paddleboardy"
+        ],
+        [
+          "sun",
+          "Sport",
+          "adventure golf, plážový volejbal, streetball"
+        ],
+        [
+          "child",
+          "Pro děti",
+          "dětská hřiště a lanové centrum"
+        ],
+        [
+          "tent",
+          "Autokemp",
+          "chatky, stany a karavany u vody"
+        ],
+        [
+          "paw",
+          "Psi nesmí",
+          "vstup se zvířaty je zakázaný",
+          true
+        ],
+        [
+          "boat",
+          "Motorové lodě ne",
+          "jen lodě bez motoru",
+          true
+        ]
       ]
     },
     {
@@ -92,9 +284,25 @@
       "id": "deti",
       "nav": "S dětmi",
       "h2": "Kamencové jezero s dětmi",
-      "html": "<p>Pro rodiny s malými dětmi je Kamencové jezero jedno z nejlepších míst v Ústeckém kraji. Voda je mělká a rychle se ohřeje. Na plovoucím molu jsou dětské bazénky a skluzavka. Po koupání můžete hned vedle do Zooparku Chomutov.</p>",
-      "depth": [["do 2 m", "průměrná hloubka", 50], ["4 m", "nejhlubší místo", 100]],
-      "points": ["děti do 3 let zdarma, do 15 let za 50 Kč", "rodina 2 + 2 za 200 Kč", "dětské bazénky a skluzavka na molu", "zoopark hned vedle jezera"]
+      "html": "<p>Pro rodiny s malými dětmi je Kamencové jezero jedno z nejlepších míst v Ústeckém kraji. Voda je mělká a v létě příjemně teplá, takže se v ní děti vydrží cachtat celé odpoledne. Na plovoucím molu čekají dětské bazénky a skluzavka. A když koupání omrzí, zoopark je jen pár kroků odsud.</p>",
+      "depth": [
+        [
+          "do 2 m",
+          "průměrná hloubka",
+          50
+        ],
+        [
+          "4 m",
+          "nejhlubší místo",
+          100
+        ]
+      ],
+      "points": [
+        "děti do 3 let zdarma, do 15 let za 50 Kč",
+        "rodina 2 + 2 za 200 Kč",
+        "dětské bazénky a skluzavka na molu",
+        "zoopark hned vedle jezera"
+      ]
     },
     {
       "type": "html",
@@ -102,7 +310,7 @@
       "nav": "Se psem",
       "icon": "paw",
       "h2": "Kamencové jezero se psem",
-      "html": "<p>Se psem ke Kamencovému jezeru nesmíte. Vstup se psy a jinými zvířaty je do celého areálu zakázaný, a to i do autokempu. Pejskaři se ale mohou vykoupat hned vedle ve Velkém otvickém rybníku, kterému místní říkají Banda.</p>"
+      "html": "<p>Psa ke Kamencovému jezeru bohužel nevezmete. Vstup se psy a jinými zvířaty je zakázaný v celém areálu, a to i v autokempu. Pejskaři ale nemusí být smutní: hned vedle je Velký otvický rybník, kterému místní říkají Banda, a tam se váš čtyřnohý parťák vykoupat může.</p>"
     },
     {
       "type": "prices",
@@ -110,10 +318,64 @@
       "nav": "Ubytování",
       "icon": "tent",
       "h2": "Autokemp a chatky u Kamencového jezera",
-      "html": "<p>Přímo u jezera je autokemp se chatkami, místy pro stany a karavany. Hosté kempu mají vstup k jezeru zdarma. Od června do srpna se chatky pronajímají nejméně na tři noci. Stany a karavany se nerezervují, přijeďte a zeptejte se na recepci.</p>",
+      "html": "<p>Chcete si koupání protáhnout na víc dní? Přímo u jezera je autokemp s útulnými chatkami i místy pro stany a karavany. Hosté kempu mají vstup k jezeru zdarma, takže se můžete jít vykoupat hned po snídani. Od června do srpna se chatky pronajímají nejméně na tři noci. Stany a karavany se nerezervují, stačí přijet a zeptat se na recepci.</p>",
       "tabs": [
-        { "label": "Chatky", "cols": ["Typ", "Cena za noc"], "rows": [["Čtyřlůžková se sociálním zařízením", "1 800 Kč"], ["Čtyřlůžková bez sociálního zařízení", "1 000 Kč"], ["Třílůžková", "850 Kč"], ["Dvoulůžková", "600 Kč"]], "note": "Čtyřlůžková chata se sociálním zařízením stojí mimo hlavní sezónu 1 400 Kč." },
-        { "label": "Stany a karavany", "cols": ["Položka", "Cena za noc"], "rows": [["Obytný přívěs", "400 Kč"], ["Stan do 9 m²", "150 Kč"], ["Velký stan", "200 Kč"], ["Osoba nad 3 roky", "70 Kč"], ["Parkování", "150 Kč"]], "note": "Lidé nad 18 let platí navíc rekreační poplatek 35 Kč za noc." }
+        {
+          "label": "Chatky",
+          "cols": [
+            "Typ",
+            "Cena za noc"
+          ],
+          "rows": [
+            [
+              "Čtyřlůžková se sociálním zařízením",
+              "1 800 Kč"
+            ],
+            [
+              "Čtyřlůžková bez sociálního zařízení",
+              "1 000 Kč"
+            ],
+            [
+              "Třílůžková",
+              "850 Kč"
+            ],
+            [
+              "Dvoulůžková",
+              "600 Kč"
+            ]
+          ],
+          "note": "Čtyřlůžková chata se sociálním zařízením stojí mimo hlavní sezónu 1 400 Kč."
+        },
+        {
+          "label": "Stany a karavany",
+          "cols": [
+            "Položka",
+            "Cena za noc"
+          ],
+          "rows": [
+            [
+              "Obytný přívěs",
+              "400 Kč"
+            ],
+            [
+              "Stan do 9 m²",
+              "150 Kč"
+            ],
+            [
+              "Velký stan",
+              "200 Kč"
+            ],
+            [
+              "Osoba nad 3 roky",
+              "70 Kč"
+            ],
+            [
+              "Parkování",
+              "150 Kč"
+            ]
+          ],
+          "note": "Lidé nad 18 let platí navíc rekreační poplatek 35 Kč za noc."
+        }
       ],
       "source": "Ceník ubytování podle <a href=\"https://kamencovejezero.cz/ubytovani\" target=\"_blank\" rel=\"noopener\">webu Kamencového jezera</a>. Recepce je otevřená od 8 do 20 hodin."
     },
@@ -122,16 +384,37 @@
       "id": "historie",
       "nav": "Historie",
       "icon": "calendar",
-      "h2": "Historie Kamencového jezera",
-      "html": "<p>Jezero vzniklo na místě, kde se od 16. do 18. století těžila kamencová břidlice. Kamenec se používal třeba při barvení látek a vydělávání kůží. U jezera později fungovaly lázně Kamencová huť a jejich budova z roku 1901 dnes slouží zooparku.</p>",
+      "h2": "Historie a zajímavosti Kamencového jezera",
+      "html": "<p>Jezero vzniklo na místě, kde se od 16. do 18. století těžila kamencová břidlice. Kamenec se tehdy používal třeba při barvení látek a vydělávání kůží. U jezera později fungovaly lázně Kamencová huť, kam se jezdilo léčit revma i kožní nemoci. Jejich budova z roku 1901 dnes slouží zooparku.</p>",
       "items": [
-        ["1558", "Začíná těžba kamencových břidlic."],
-        ["1654 až 1658", "Kvůli těžbě vzniká odvodňovací štola a hladina klesá."],
-        ["1785", "Těžba kamence končí."],
-        ["kolem 1815", "Jezero se znovu napouští, první zmínka pochází z roku 1818."],
-        ["19. století", "U jezera fungují lázně Kamencová huť."],
-        ["1993", "Jezero odbahnili sacím bagrem."],
-        ["2006", "Hygienici začínají vodu pravidelně sledovat."]
+        [
+          "1558",
+          "Začíná těžba kamencových břidlic."
+        ],
+        [
+          "1654 až 1658",
+          "Kvůli těžbě vzniká odvodňovací štola a hladina klesá."
+        ],
+        [
+          "1785",
+          "Těžba kamence končí."
+        ],
+        [
+          "kolem 1815",
+          "Jezero se znovu napouští, první zmínka pochází z roku 1818."
+        ],
+        [
+          "19. století",
+          "U jezera fungují lázně Kamencová huť."
+        ],
+        [
+          "1993",
+          "Jezero odbahnili sacím bagrem."
+        ],
+        [
+          "2006",
+          "Hygienici začínají vodu pravidelně sledovat."
+        ]
       ]
     },
     {
@@ -143,39 +426,111 @@
       "html": "<p>Obě místa mají placený areál a výbornou vodu. Kamencové jezero je mělké a teplé, hodí se pro malé děti, ale psi sem nesmějí. Barbora je velké hluboké jezero po těžbě uhlí, oblíbené u potápěčů a jachtařů.</p>",
       "other": "30120",
       "rows": [
-        ["Vstup pro dospělého", "70 Kč", "80 Kč"],
-        ["Plocha", "asi 16 ha", "asi 63 ha"],
-        ["Největší hloubka", "4 m", "až 60 m"],
-        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
-        ["Psi", "zákaz", "pravidla neuvedena"],
-        ["Ubytování", "autokemp a chatky", "Eurocamp Barbora"]
+        [
+          "Vstup pro dospělého",
+          "70 Kč",
+          "80 Kč"
+        ],
+        [
+          "Plocha",
+          "asi 16 ha",
+          "asi 63 ha"
+        ],
+        [
+          "Největší hloubka",
+          "4 m",
+          "až 60 m"
+        ],
+        [
+          "Čistá voda za 5 let",
+          "{reliability} %",
+          "{otherReliability} %"
+        ],
+        [
+          "Psi",
+          "zákaz",
+          "pravidla neuvedena"
+        ],
+        [
+          "Ubytování",
+          "autokemp a chatky",
+          "Eurocamp Barbora"
+        ]
       ]
     }
   ],
   "faq": [
-    ["Kolik stojí vstup na Kamencové jezero?", "Dospělý zaplatí za celý den 70 Kč, děti od 3 do 15 let 50 Kč a děti do 3 let mají vstup zdarma. Od 17 hodin stojí vstup 50 Kč, rodina 2 + 2 zaplatí 200 Kč."],
-    ["Kdy se otevírá Kamencové jezero?", "Koupací sezóna trvá od 1. května do 30. září. Běžně je otevřeno od 9 do 19 hodin, v červenci a srpnu 2026 už od 7.30."],
-    ["Jak hluboké je Kamencové jezero?", "Nejhlubší místo má 4 m, průměrná hloubka je jen 2 m. Proto se voda v létě rychle prohřeje."],
-    ["Proč v Kamencovém jezeře nežijí ryby?", "Voda je kvůli kamenci a kyselině sírové z uhelné sloje kyselá, má pH kolem 3. Ryby, sinice ani většina dalších organismů v ní nepřežijí."],
-    ["Jaká je kvalita vody v Kamencovém jezeře?", "Výborná. Při posledním odběru měla voda stupeň {lastQ} a ze všech 292 rozborů od roku 2006 nikdy nedostala horší stupeň než 2."],
-    ["Můžu ke Kamencovému jezeru se psem?", "Ne. Vstup se psy je do celého areálu zakázaný. Psi se mohou koupat ve vedlejším Velkém otvickém rybníku, kterému se říká Banda."],
-    ["Dá se u Kamencového jezera ubytovat?", "Ano, přímo u jezera je autokemp. Chatky stojí od 600 Kč za noc, místo pro stan od 150 Kč a hosté kempu mají vstup k jezeru zdarma."],
-    ["Má Kamencové jezero léčivé účinky?", "Historicky ano, u jezera fungovaly lázně Kamencová huť. Léčilo se tu třeba revma nebo kožní nemoci. Dnes jde o rekreační areál, léčebné účinky nikdo oficiálně netvrdí."],
-    ["Kde je Kamencové jezero?", "Na severovýchodním okraji Chomutova hned vedle Zooparku Chomutov. Hlavní vstup a recepce autokempu jsou z Mostecké ulice."]
+    [
+      "Kolik stojí vstup na Kamencové jezero?",
+      "Dospělý zaplatí za celý den 70 Kč, děti od 3 do 15 let 50 Kč a děti do 3 let mají vstup zdarma. Od 17 hodin stojí vstup 50 Kč, rodina 2 + 2 zaplatí 200 Kč."
+    ],
+    [
+      "Kdy se otevírá Kamencové jezero?",
+      "Koupací sezóna trvá od 1. května do 30. září. Běžně je otevřeno od 9 do 19 hodin, v červenci a srpnu 2026 už od 7.30."
+    ],
+    [
+      "Jak hluboké je Kamencové jezero?",
+      "Nejhlubší místo má 4 m, průměrná hloubka je jen 2 m. Proto se voda v létě rychle prohřeje."
+    ],
+    [
+      "Proč v Kamencovém jezeře nežijí ryby?",
+      "Voda je kvůli kamenci a kyselině sírové z uhelné sloje kyselá, má pH kolem 3. Ryby, sinice ani většina dalších organismů v ní nepřežijí."
+    ],
+    [
+      "Jaká je kvalita vody v Kamencovém jezeře?",
+      "Výborná. Při posledním odběru měla voda stupeň {lastQ} a ze všech 292 rozborů od roku 2006 nikdy nedostala horší stupeň než 2."
+    ],
+    [
+      "Můžu ke Kamencovému jezeru se psem?",
+      "Ne. Vstup se psy je do celého areálu zakázaný. Psi se mohou koupat ve vedlejším Velkém otvickém rybníku, kterému se říká Banda."
+    ],
+    [
+      "Dá se u Kamencového jezera ubytovat?",
+      "Ano, přímo u jezera je autokemp. Chatky stojí od 600 Kč za noc, místo pro stan od 150 Kč a hosté kempu mají vstup k jezeru zdarma."
+    ],
+    [
+      "Má Kamencové jezero léčivé účinky?",
+      "Historicky ano, u jezera fungovaly lázně Kamencová huť. Léčilo se tu třeba revma nebo kožní nemoci. Dnes jde o rekreační areál, léčebné účinky nikdo oficiálně netvrdí."
+    ],
+    [
+      "Kde je Kamencové jezero?",
+      "Na severovýchodním okraji Chomutova hned vedle Zooparku Chomutov. Hlavní vstup a recepce autokempu jsou z Mostecké ulice."
+    ]
   ],
   "schema": {
-    "address": { "streetAddress": "Mostecká 6102", "postalCode": "430 01", "addressLocality": "Chomutov", "addressRegion": "Ústecký kraj" },
+    "address": {
+      "streetAddress": "Mostecká 6102",
+      "postalCode": "430 01",
+      "addressLocality": "Chomutov",
+      "addressRegion": "Ústecký kraj"
+    },
     "telephone": "+420 777 187 843",
     "email": "recepce@kamencovejezero.cz",
-    "sameAs": ["https://kamencovejezero.cz/", "https://www.facebook.com/kamencakchomutov", "https://www.instagram.com/kamencovejezero/"],
+    "sameAs": [
+      "https://kamencovejezero.cz/",
+      "https://www.facebook.com/kamencakchomutov",
+      "https://www.instagram.com/kamencovejezero/"
+    ],
     "priceRange": "50 až 200 Kč",
     "pets": false,
     "operator": "Zoopark Chomutov, p. o."
   },
   "sources": [
-    { "nazev": "Kamencové jezero: ceník a provozní doba", "url": "https://kamencovejezero.cz/ceniky" },
-    { "nazev": "Kamencové jezero: aktuality", "url": "https://kamencovejezero.cz/aktuality" },
-    { "nazev": "Kamencové jezero: více informací", "url": "https://kamencovejezero.cz/vice-informaci" },
-    { "nazev": "Wikipedie: Kamencové jezero", "url": "https://cs.wikipedia.org/wiki/Kamencov%C3%A9_jezero" }
+    {
+      "nazev": "Kamencové jezero: ceník a provozní doba",
+      "url": "https://kamencovejezero.cz/ceniky"
+    },
+    {
+      "nazev": "Kamencové jezero: aktuality",
+      "url": "https://kamencovejezero.cz/aktuality"
+    },
+    {
+      "nazev": "Kamencové jezero: více informací",
+      "url": "https://kamencovejezero.cz/vice-informaci"
+    },
+    {
+      "nazev": "Wikipedie: Kamencové jezero",
+      "url": "https://cs.wikipedia.org/wiki/Kamencov%C3%A9_jezero"
+    }
   ]
 }

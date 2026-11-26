@@ -1,36 +1,99 @@
 {
   "id": 30122,
-  "h1": "Jezero Benedikt v Mostě: koupání a rekreační areál",
+  "h1": "Jezero Benedikt v Mostě: koupání v rekreačním areálu",
   "eyebrow": "Jezero v zatopeném lomu · Most, Vtelno",
   "weatherWhere": "na Benediktu",
   "faqName": "jezeře Benedikt",
   "nearbyH2": "Další koupání v okolí Mostu",
-  "lead": "Jezero Benedikt je koupaliště v rekreačním areálu na jihovýchodním okraji Mostu. Vzniklo v zatopeném lomu, který dlouhé roky sloužil jako oblíbené koupaliště. Při rekonstrukci v roce 2001 vodu rozdělili na dvě části: větší s písčitou pláží slouží ke koupání, menší rybářům. Kolem je in-line dráha, hřiště, restaurace a ubytování.",
+  "lead": "Jezero Benedikt je zelená oáza na jihovýchodním okraji Mostu, kam se Mostečané chodí koupat už celé generace. Ze zatopeného lomu se stal velký rekreační areál s písčitou pláží, in-line dráhou, hřišti a restaurací. Voda tu má téměř vždy nejlepší stupeň kvality a v létě sem jezdí městský autobus.",
   "updated": "2026-11-26",
   "keywords": {
     "primary": "jezero Benedikt",
-    "secondary": ["Benedikt jezero", "Benedikt Most", "vodní nádrž Benedikt", "Benedikt koupání", "Benedikt koupaliště", "jezero Benedikt hloubka", "areál Benedikt Most"]
+    "secondary": [
+      "Benedikt jezero",
+      "Benedikt Most",
+      "vodní nádrž Benedikt",
+      "jezero Benedikt hloubka",
+      "Benedikt koupání",
+      "areál Benedikt Most"
+    ]
   },
   "kpis": [
-    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
-    { "kind": "status" },
-    { "kind": "quality", "label": "rozborů za 5 let vyhovělo" },
-    { "icon": "bike", "value": "2", "unit": "km", "label": "měří in-line a běžecká dráha v areálu", "href": "#areal" },
-    { "icon": "bus", "value": "25", "pre": "linka", "unit": "MHD", "label": "jezdí na zastávku Most, Vtelno, Benedikt", "href": "#doprava" }
+    {
+      "kind": "lastq",
+      "label": "kvality vody naměřili hygienici {date}"
+    },
+    {
+      "kind": "status"
+    },
+    {
+      "kind": "quality",
+      "label": "rozborů za 5 let vyhovělo"
+    },
+    {
+      "icon": "bike",
+      "value": "2",
+      "unit": "km",
+      "label": "měří in-line a běžecká dráha v areálu",
+      "href": "#areal"
+    },
+    {
+      "icon": "bus",
+      "value": "25",
+      "pre": "linka",
+      "unit": "MHD",
+      "label": "jezdí na zastávku Most, Vtelno, Benedikt",
+      "href": "#doprava"
+    }
   ],
   "status": {
     "pool": [
-      { "from": "2026-01-01", "to": "2026-03-31", "open": "08:00", "close": "18:00" },
-      { "from": "2026-04-01", "to": "2026-10-31", "open": "07:00", "close": "22:00" },
-      { "from": "2026-11-01", "to": "2026-12-31", "open": "08:00", "close": "18:00" }
+      {
+        "from": "2026-01-01",
+        "to": "2026-03-31",
+        "open": "08:00",
+        "close": "18:00"
+      },
+      {
+        "from": "2026-04-01",
+        "to": "2026-10-31",
+        "open": "07:00",
+        "close": "22:00"
+      },
+      {
+        "from": "2026-11-01",
+        "to": "2026-12-31",
+        "open": "08:00",
+        "close": "18:00"
+      }
     ],
     "offText": "Areál je otevřený celý rok, v zimě od 8 do 18 hodin."
   },
   "links": [
-    { "icon": "list", "label": "Areál Benedikt", "sub": "Technické služby města Mostu", "url": "https://www.tsmost.cz/sluzby/benedikt" },
-    { "icon": "flask", "label": "Rozbory vody", "sub": "KHS Ústeckého kraje", "url": "https://old.khsusti.cz/php/koupani/kv.php?k=2" },
-    { "icon": "map", "label": "iMostecko", "sub": "parkování a doprava", "url": "https://www.imostecko.cz/benedikt" },
-    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=Benedikt+Most" }
+    {
+      "icon": "list",
+      "label": "Areál Benedikt",
+      "sub": "Technické služby města Mostu",
+      "url": "https://www.tsmost.cz/sluzby/benedikt"
+    },
+    {
+      "icon": "flask",
+      "label": "Rozbory vody",
+      "sub": "KHS Ústeckého kraje",
+      "url": "https://old.khsusti.cz/php/koupani/kv.php?k=2"
+    },
+    {
+      "icon": "map",
+      "label": "iMostecko",
+      "sub": "parkování a doprava",
+      "url": "https://www.imostecko.cz/benedikt"
+    },
+    {
+      "icon": "heart",
+      "label": "Recenze a fotky",
+      "sub": "na Google Mapách",
+      "url": "https://www.google.com/maps/search/?api=1&query=Benedikt+Most"
+    }
   ],
   "sections": [
     {
@@ -38,7 +101,7 @@
       "id": "kvalita-vody",
       "nav": "Kvalita vody",
       "h2": "Kvalita vody v jezeře Benedikt",
-      "html": "<p>Hygienici sledují Benedikt od roku {firstYear} a v sezóně odebírají vzorky každých 14 dní. {seasonVerdict} Ze 167 rozborů dostala voda 165krát nejlepší stupeň 1 a jen dvakrát stupeň 2. Za posledních pět sezón vyhovělo {reliability} % rozborů.</p>",
+      "html": "<p>Hygienici sledují Benedikt od roku {firstYear} a v sezóně odebírají vzorky každých 14 dní. {seasonVerdict} Ze 167 rozborů dostala voda 165krát nejlepší stupeň 1 a jen dvakrát stupeň 2. Za posledních pět sezón vyhovělo {reliability} % rozborů, takže se tu koupete v opravdu čisté vodě.</p>",
       "temp": "<p><b>Teplotu vody</b> provozovatel nezveřejňuje. Výsledky rozborů najdete na webu Krajské hygienické stanice Ústeckého kraje.</p>"
     },
     {
@@ -46,10 +109,18 @@
       "id": "oteviraci-doba",
       "nav": "Otevírací doba",
       "h2": "Otevírací doba areálu Benedikt",
-      "html": "<p>Areál Benedikt je otevřený celý rok a v noci se zavírá. Od dubna do října je otevřeno denně od 7 do 22 hodin, v zimě od 8 do 18 hodin. Toalety mají kratší provozní dobu.</p>",
+      "html": "<p>Areál Benedikt je otevřený celý rok, jen v noci se zavírá. Od dubna do října sem můžete denně od 7 do 22 hodin, v zimě od 8 do 18 hodin. Toalety mají kratší provozní dobu, s tím počítejte hlavně s dětmi.</p>",
       "rows": [
-        { "label": "Duben až říjen", "time": "areál denně 7 až 22 hodin, WC 9 až 20 hodin", "icon": "sun" },
-        { "label": "Listopad až březen", "time": "areál denně 8 až 18 hodin, WC 10 až 17 hodin", "icon": "leaf" }
+        {
+          "label": "Duben až říjen",
+          "time": "areál denně 7 až 22 hodin, WC 9 až 20 hodin",
+          "icon": "sun"
+        },
+        {
+          "label": "Listopad až březen",
+          "time": "areál denně 8 až 18 hodin, WC 10 až 17 hodin",
+          "icon": "leaf"
+        }
       ],
       "note": "Vstupné za koupání provozovatel na webu neuvádí. Platí se pronájem sportovišť, který se rezervuje na telefonech 602 611 415 nebo 725 260 019."
     },
@@ -57,38 +128,92 @@
       "type": "facilities",
       "id": "areal",
       "nav": "Areál",
-      "h2": "Co v areálu Benedikt najdete",
-      "html": "<p>Benedikt není jen koupaliště. V zalesněném údolí na okraji Mostu je celý rekreační a sportovní areál, který spravují Technické služby města Mostu. V létě se tu hraje letní kino a konají se koncerty v amfiteátru.</p>",
+      "h2": "Benedikt Most: co v areálu najdete",
+      "html": "<p>Benedikt není jen koupaliště. V zalesněném údolí na okraji Mostu je celý rekreační a sportovní areál, který spravují Technické služby města Mostu. Přes den si zaplavete a zahrajete volejbal, večer můžete zajít na letní kino nebo koncert v amfiteátru.</p>",
       "items": [
-        ["wave", "Písčitá pláž", "větší část jezera ke koupání, nafukovací atrakce"],
-        ["shower", "WC a sprchy", "v domě správce"],
-        ["cup", "Restaurace Benedikt", "jídlo, bowling a ubytování v penzionu i bungalovech"],
-        ["bike", "In-line dráha 2 km", "i pro běžce"],
-        ["child", "Pro děti", "dětská hřiště a vodní hřiště"],
-        ["sun", "Sport", "plážový volejbal, basketbal, fotbal, stolní tenis, venkovní posilovna"],
-        ["paw", "Agility pro psy", "hřiště na psí agility"],
-        ["leaf", "Menší část jezera", "vyhrazená rybářům"]
+        [
+          "wave",
+          "Písčitá pláž",
+          "větší část jezera ke koupání, nafukovací atrakce"
+        ],
+        [
+          "shower",
+          "WC a sprchy",
+          "v domě správce"
+        ],
+        [
+          "cup",
+          "Restaurace Benedikt",
+          "jídlo, bowling a ubytování v penzionu i bungalovech"
+        ],
+        [
+          "bike",
+          "In-line dráha 2 km",
+          "i pro běžce"
+        ],
+        [
+          "child",
+          "Pro děti",
+          "dětská hřiště a vodní hřiště"
+        ],
+        [
+          "sun",
+          "Sport",
+          "plážový volejbal, basketbal, fotbal, stolní tenis, venkovní posilovna"
+        ],
+        [
+          "paw",
+          "Agility pro psy",
+          "hřiště na psí agility"
+        ],
+        [
+          "leaf",
+          "Menší část jezera",
+          "vyhrazená rybářům"
+        ]
       ]
     },
     {
       "type": "kids",
       "id": "deti",
       "nav": "S dětmi",
-      "h2": "Benedikt s dětmi",
-      "html": "<p>Benedikt je dobrý výlet pro celou rodinu. Kromě písčité pláže tu jsou dětská hřiště, vodní hřiště a v létě rodinná odpoledne Mostík. Plavčíka provozovatel na webu neuvádí, děti proto mějte u vody pořád na očích.</p>",
-      "points": ["písčitá pláž a nafukovací atrakce", "dětské a vodní hřiště", "letní kino a rodinná odpoledne Mostík", "restaurace přímo v areálu"]
+      "h2": "Jezero Benedikt s dětmi",
+      "html": "<p>Benedikt je skvělý výlet pro celou rodinu. Kromě písčité pláže tu děti čekají dětská a vodní hřiště a v létě rodinná odpoledne Mostík. Plavčíka provozovatel na webu neuvádí, děti proto mějte u vody pořád na očích.</p>",
+      "points": [
+        "písčitá pláž a nafukovací atrakce",
+        "dětské a vodní hřiště",
+        "letní kino a rodinná odpoledne Mostík",
+        "restaurace přímo v areálu"
+      ]
     },
     {
       "type": "transport",
       "id": "doprava",
       "nav": "Doprava",
-      "h2": "Jak se na Benedikt dostat a kde parkovat",
-      "html": "<p>Areál leží na jihovýchodním okraji Mostu u Vtelna. Jezdí sem městský autobus a v létě je otevřené velké parkoviště.</p>",
+      "h2": "Jak se dostat k jezeru Benedikt",
+      "html": "<p>Areál leží na jihovýchodním okraji Mostu u Vtelna. Dojedete sem městským autobusem a v létě je otevřené i velké parkoviště.</p>",
       "address": "Rekreační, 434 01 Most",
       "tabs": [
-        { "mode": "bus", "label": "Autobusem", "lines": ["25"], "text": "Linka 25 MHD Most a Litvínov jezdí na zastávku Most, Vtelno, Benedikt." },
-        { "mode": "car", "label": "Autem", "lines": [], "text": "Od dubna do října je otevřené velké parkoviště z ulice I/27, část Rekreační ulice je v létě uzavřená. V zimě se parkuje na menším parkovišti u amfiteátru. Bezplatné parkoviště je podle Technických služeb na příjezdu od Vtelna z Vtelenské ulice." },
-        { "mode": "bike", "label": "Na kole", "lines": [], "text": "U areálu jsou bikeboxy s nabíjením elektrokol. V areálu vede in-line dráha dlouhá 2 km." }
+        {
+          "mode": "bus",
+          "label": "Autobusem",
+          "lines": [
+            "25"
+          ],
+          "text": "Linka 25 MHD Most a Litvínov jezdí na zastávku Most, Vtelno, Benedikt."
+        },
+        {
+          "mode": "car",
+          "label": "Autem",
+          "lines": [],
+          "text": "Od dubna do října je otevřené velké parkoviště z ulice I/27, část Rekreační ulice je v létě uzavřená. V zimě se parkuje na menším parkovišti u amfiteátru. Bezplatné parkoviště je podle Technických služeb na příjezdu od Vtelna z Vtelenské ulice."
+        },
+        {
+          "mode": "bike",
+          "label": "Na kole",
+          "lines": [],
+          "text": "U areálu jsou bikeboxy s nabíjením elektrokol. V areálu vede in-line dráha dlouhá 2 km."
+        }
       ]
     },
     {
@@ -96,14 +221,29 @@
       "id": "historie",
       "nav": "Historie",
       "icon": "calendar",
-      "h2": "Historie areálu Benedikt",
-      "html": "<p>Benedikt vznikl v zatopeném lomu, podle hygieniků jde o zbytkovou jámu dolu Benedikt. Lidé se tu koupali dlouhé roky. Při rekonstrukci v roce 2001 vodu rozdělili na dvě menší jezera a z koupaliště se postupně stal velký rekreační areál.</p>",
+      "h2": "Jak vznikla vodní nádrž Benedikt",
+      "html": "<p>Benedikt vznikl v zatopeném lomu, podle hygieniků jde o zbytkovou jámu dolu Benedikt. Lidé se tu koupali dlouhé roky. Při rekonstrukci v roce 2001 vodu rozdělili na dvě menší jezera a z koupaliště se postupně stal velký rekreační areál. Hloubku jezera provozovatel nezveřejňuje.</p>",
       "items": [
-        ["dříve", "Zatopený lom slouží jako oblíbené koupaliště Mostečanů."],
-        ["2001", "První etapa rekonstrukce, voda je rozdělena na dvě části."],
-        ["2006", "Hygienici začínají vodu pravidelně sledovat."],
-        ["2023", "Otevírá se zrekonstruovaný amfiteátr."],
-        ["dnes", "Koupání, sport, letní kino a festival Folkový Most v srpnu."]
+        [
+          "dříve",
+          "Zatopený lom slouží jako oblíbené koupaliště Mostečanů."
+        ],
+        [
+          "2001",
+          "První etapa rekonstrukce, voda je rozdělena na dvě části."
+        ],
+        [
+          "2006",
+          "Hygienici začínají vodu pravidelně sledovat."
+        ],
+        [
+          "2023",
+          "Otevírá se zrekonstruovaný amfiteátr."
+        ],
+        [
+          "dnes",
+          "Koupání, sport, letní kino a festival Folkový Most v srpnu."
+        ]
       ]
     },
     {
@@ -115,36 +255,103 @@
       "html": "<p>Oba areály v Mostě spravují Technické služby města Mostu a oba mají výbornou vodu. Benedikt je menší koupaliště s pláží, hřišti a restaurací. Matylda je větší jezero s kempem a rovným okruhem na brusle.</p>",
       "other": "30123",
       "rows": [
-        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
-        ["In-line dráha", "2 km", "4 km"],
-        ["Ubytování", "penzion a bungalovy", "kemp"],
-        ["Restaurace", "ano, s bowlingem", "kiosky v sezóně"],
-        ["MHD", "linka 25", "linky 12 a 22"]
+        [
+          "Čistá voda za 5 let",
+          "{reliability} %",
+          "{otherReliability} %"
+        ],
+        [
+          "In-line dráha",
+          "2 km",
+          "4 km"
+        ],
+        [
+          "Ubytování",
+          "penzion a bungalovy",
+          "kemp"
+        ],
+        [
+          "Restaurace",
+          "ano, s bowlingem",
+          "kiosky v sezóně"
+        ],
+        [
+          "MHD",
+          "linka 25",
+          "linky 12 a 22"
+        ]
       ]
     }
   ],
   "faq": [
-    ["Platí se na Benediktu vstupné?", "Vstupné za koupání provozovatel na webu neuvádí. Platí se pronájem sportovišť, ubytování a služby v restauraci."],
-    ["Jaká je otevírací doba areálu Benedikt?", "Od 1. dubna do 31. října denně od 7 do 22 hodin, v zimě od 8 do 18 hodin. V noci je areál zavřený."],
-    ["Jaká je kvalita vody na Benediktu?", "Výborná. Při posledním odběru měla voda stupeň {lastQ} a ze 167 rozborů od roku 2006 dostala jen dvakrát stupeň 2."],
-    ["Jak vzniklo jezero Benedikt?", "V zatopeném lomu, který byl dlouho koupalištěm. V roce 2001 vodu při rekonstrukci rozdělili na dvě části, větší je ke koupání a menší pro rybáře."],
-    ["Dá se na Benediktu rybařit?", "Ano, menší část vodní plochy je vyhrazená rybářům."],
-    ["Kde se na Benediktu parkuje?", "Od dubna do října na velkém parkovišti z ulice I/27, v zimě na menším parkovišti u amfiteátru. Bezplatné parkoviště je také na příjezdu od Vtelna."],
-    ["Jak se na Benedikt dostanu MHD?", "Linkou 25 MHD Most a Litvínov na zastávku Most, Vtelno, Benedikt."],
-    ["Je Benedikt vhodný pro děti?", "Ano. Je tu písčitá pláž, dětská a vodní hřiště a v létě rodinná odpoledne. Plavčíka ale provozovatel neuvádí."]
+    [
+      "Platí se na Benediktu vstupné?",
+      "Vstupné za koupání provozovatel na webu neuvádí. Platí se pronájem sportovišť, ubytování a služby v restauraci."
+    ],
+    [
+      "Jaká je otevírací doba areálu Benedikt?",
+      "Od 1. dubna do 31. října denně od 7 do 22 hodin, v zimě od 8 do 18 hodin. V noci je areál zavřený."
+    ],
+    [
+      "Jaká je kvalita vody na Benediktu?",
+      "Výborná. Při posledním odběru měla voda stupeň {lastQ} a ze 167 rozborů od roku 2006 dostala jen dvakrát stupeň 2."
+    ],
+    [
+      "Jak vzniklo jezero Benedikt?",
+      "V zatopeném lomu, který byl dlouho koupalištěm. V roce 2001 vodu při rekonstrukci rozdělili na dvě části, větší je ke koupání a menší pro rybáře."
+    ],
+    [
+      "Dá se na Benediktu rybařit?",
+      "Ano, menší část vodní plochy je vyhrazená rybářům."
+    ],
+    [
+      "Kde se na Benediktu parkuje?",
+      "Od dubna do října na velkém parkovišti z ulice I/27, v zimě na menším parkovišti u amfiteátru. Bezplatné parkoviště je také na příjezdu od Vtelna."
+    ],
+    [
+      "Jak se na Benedikt dostanu MHD?",
+      "Linkou 25 MHD Most a Litvínov na zastávku Most, Vtelno, Benedikt."
+    ],
+    [
+      "Je Benedikt vhodný pro děti?",
+      "Ano. Je tu písčitá pláž, dětská a vodní hřiště a v létě rodinná odpoledne. Plavčíka ale provozovatel neuvádí."
+    ]
   ],
   "schema": {
-    "type": ["LakeBodyOfWater", "TouristAttraction"],
-    "address": { "streetAddress": "Rekreační", "postalCode": "434 01", "addressLocality": "Most", "addressRegion": "Ústecký kraj" },
+    "type": [
+      "LakeBodyOfWater",
+      "TouristAttraction"
+    ],
+    "address": {
+      "streetAddress": "Rekreační",
+      "postalCode": "434 01",
+      "addressLocality": "Most",
+      "addressRegion": "Ústecký kraj"
+    },
     "telephone": "+420 800 444 488",
     "email": "info@tsmost.cz",
-    "sameAs": ["https://www.tsmost.cz/sluzby/benedikt", "https://www.imostecko.cz/benedikt"],
+    "sameAs": [
+      "https://www.tsmost.cz/sluzby/benedikt",
+      "https://www.imostecko.cz/benedikt"
+    ],
     "operator": "Technické služby města Mostu a.s."
   },
   "sources": [
-    { "nazev": "Technické služby města Mostu: Benedikt", "url": "https://www.tsmost.cz/sluzby/benedikt" },
-    { "nazev": "iMostecko: Benedikt", "url": "https://www.imostecko.cz/benedikt" },
-    { "nazev": "KHS Ústeckého kraje: Benedikt", "url": "https://old.khsusti.cz/php/koupani/kv.php?k=2" },
-    { "nazev": "IDOS: MHD Most a Litvínov", "url": "https://idos.cz/most/odjezdy/" }
+    {
+      "nazev": "Technické služby města Mostu: Benedikt",
+      "url": "https://www.tsmost.cz/sluzby/benedikt"
+    },
+    {
+      "nazev": "iMostecko: Benedikt",
+      "url": "https://www.imostecko.cz/benedikt"
+    },
+    {
+      "nazev": "KHS Ústeckého kraje: Benedikt",
+      "url": "https://old.khsusti.cz/php/koupani/kv.php?k=2"
+    },
+    {
+      "nazev": "IDOS: MHD Most a Litvínov",
+      "url": "https://idos.cz/most/odjezdy/"
+    }
   ]
 }

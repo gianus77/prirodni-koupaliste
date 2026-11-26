@@ -1,22 +1,57 @@
 {
   "id": 30123,
-  "h1": "Jezero Matylda v Mostě: koupání, kemp a in-line okruh",
+  "h1": "Jezero Matylda v Mostě: koupání, kemp a brusle",
   "eyebrow": "Vodní nádrž Vrbenský · Most, Souš",
   "weatherWhere": "u jezera Matylda",
   "faqName": "jezeře Matylda",
   "nearbyH2": "Další koupání v okolí Mostu",
-  "lead": "Jezero Matylda, oficiálně vodní nádrž Vrbenský, leží na okraji Mostu v Souši. Vstup je zdarma po celý rok. Kolem vody vede asfaltový okruh dlouhý 4 km pro brusle i kola a u pláže je kemp. Jezero má 38,7 ha, je mělké, hluboké asi do 4 m, a hygienici tu skoro vždy naměří nejlepší stupeň kvality vody.",
+  "lead": "Jezero Matylda, oficiálně vodní nádrž Vrbenský, je oblíbené místo na koupání na okraji Mostu v Souši. Vstup je zdarma po celý rok, voda je mělká a v létě příjemně teplá. Kolem jezera se vine rovný asfaltový okruh dlouhý 4 km, který si zamilují bruslaři i cyklisté, a přímo u pláže je kemp.",
   "updated": "2026-11-26",
   "keywords": {
     "primary": "jezero Matylda",
-    "secondary": ["Matylda jezero", "kemp Matylda", "vodní nádrž Matylda", "vodní nádrž Vrbenský", "Matylda koupání", "jezero Matylda okruh", "jezero Matylda brusle", "jezero Matylda vstupné", "jezero Matylda hloubka", "jezero Matylda teplota vody", "jezero Matylda rybolov", "Matylda šlapadla"]
+    "secondary": [
+      "Matylda jezero",
+      "kemp Matylda",
+      "vodní nádrž Matylda",
+      "jezero Matylda vstupné",
+      "jezero Matylda okruh",
+      "jezero Matylda brusle",
+      "jezero Matylda rybolov",
+      "jezero Matylda hloubka",
+      "jezero Matylda teplota vody",
+      "Matylda šlapadla"
+    ]
   },
   "kpis": [
-    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
-    { "kind": "quality", "label": "rozborů za 5 let vyhovělo" },
-    { "icon": "ticket", "value": "0", "unit": "Kč", "label": "stojí vstup k jezeru, celý rok", "href": "#pravidla" },
-    { "icon": "bike", "value": "4", "unit": "km", "label": "měří asfaltový okruh pro brusle a kola", "href": "#okruh" },
-    { "icon": "wave", "value": "38,7", "unit": "ha", "label": "má plocha jezera", "href": "#historie" }
+    {
+      "kind": "lastq",
+      "label": "kvality vody naměřili hygienici {date}"
+    },
+    {
+      "kind": "quality",
+      "label": "rozborů za 5 let vyhovělo"
+    },
+    {
+      "icon": "ticket",
+      "value": "0",
+      "unit": "Kč",
+      "label": "stojí vstup k jezeru, celý rok",
+      "href": "#pravidla"
+    },
+    {
+      "icon": "bike",
+      "value": "4",
+      "unit": "km",
+      "label": "měří asfaltový okruh pro brusle a kola",
+      "href": "#okruh"
+    },
+    {
+      "icon": "wave",
+      "value": "38,7",
+      "unit": "ha",
+      "label": "má plocha jezera",
+      "href": "#historie"
+    }
   ],
   "status": {
     "pool": [],
@@ -24,12 +59,36 @@
     "offTitle": "Areál přístupný celý rok",
     "offText": "Kemp, půjčovna a sprchy fungují v sezóně, kemp od 1. května do 30. září."
   },
-  "bar": { "href": "#kemp", "icon": "tent", "label": "Kemp" },
+  "bar": {
+    "href": "#kemp",
+    "icon": "tent",
+    "label": "Kemp"
+  },
   "links": [
-    { "icon": "tent", "label": "Kemp Matylda", "sub": "ceník a rezervace", "url": "https://www.matyldamost.cz/" },
-    { "icon": "list", "label": "Provozní řády", "sub": "mola, in-line dráha, tábořiště", "url": "https://www.matyldamost.cz/" },
-    { "icon": "bus", "label": "Odjezdy MHD", "sub": "zastávka Most, Souš, Matylda", "url": "https://idos.cz/most/odjezdy/" },
-    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=Kemp+Matylda+Most" }
+    {
+      "icon": "tent",
+      "label": "Kemp Matylda",
+      "sub": "ceník a rezervace",
+      "url": "https://www.matyldamost.cz/"
+    },
+    {
+      "icon": "list",
+      "label": "Provozní řády",
+      "sub": "mola, in-line dráha, tábořiště",
+      "url": "https://www.matyldamost.cz/"
+    },
+    {
+      "icon": "bus",
+      "label": "Odjezdy MHD",
+      "sub": "zastávka Most, Souš, Matylda",
+      "url": "https://idos.cz/most/odjezdy/"
+    },
+    {
+      "icon": "heart",
+      "label": "Recenze a fotky",
+      "sub": "na Google Mapách",
+      "url": "https://www.google.com/maps/search/?api=1&query=Kemp+Matylda+Most"
+    }
   ],
   "sections": [
     {
@@ -37,23 +96,51 @@
       "id": "kvalita-vody",
       "nav": "Kvalita vody",
       "h2": "Kvalita vody v jezeře Matylda",
-      "html": "<p>Hygienici sledují Matyldu od roku {firstYear} a v sezóně odebírají vzorky každých 14 dní. {seasonVerdict} Ze všech 167 rozborů dostala voda 164krát nejlepší stupeň 1 a jen třikrát stupeň 2. Za posledních pět sezón vyhovělo {reliability} % rozborů.</p><p>Nádrž napustili vodou z Nechranické přehrady. Je ale mělká, takže se v létě prohřeje rychleji než sousední jezero Most.</p>",
+      "html": "<p>Hygienici sledují Matyldu od roku {firstYear} a v sezóně odebírají vzorky každých 14 dní. {seasonVerdict} Ze všech 167 rozborů dostala voda 164krát nejlepší stupeň 1 a jen třikrát stupeň 2. Za posledních pět sezón vyhovělo {reliability} % rozborů, takže se tu můžete koupat s klidnou hlavou.</p><p>Nádrž napustili vodou z Nechranické přehrady. Je mělká, a proto se v létě prohřeje rychleji než sousední hluboké jezero Most.</p>",
       "temp": "<p><b>Teplotu vody</b> provozovatel na webu nezveřejňuje. Matylda je hluboká jen asi 3,5 až 4 m, a proto bývá v létě teplejší než hluboká jezera po těžbě uhlí.</p>"
     },
     {
       "type": "facilities",
       "id": "areal",
       "nav": "Areál",
-      "h2": "Co u jezera Matylda najdete",
-      "html": "<p>Areál spravují Technické služby města Mostu. Břeh je kamenito písčitý, do vody vedou betonové panely a plovoucí mola. Na východní straně jsou i travnaté plochy na deku. Kiosky u vody provozují soukromníci a zavírají nejpozději ve 20 hodin.</p>",
+      "h2": "Pláž a areál u jezera Matylda",
+      "html": "<p>Areál spravují Technické služby města Mostu. Břeh je kamenito písčitý a do vody se pohodlně dostanete po betonových panelech nebo z plovoucích mol. Na východní straně jsou i travnaté plochy, kde se dá v klidu rozložit deka. Kiosky u vody provozují soukromníci a zavírají nejpozději ve 20 hodin.</p>",
       "items": [
-        ["wave", "Pláž a mola", "kamenito písčitý břeh, plovoucí mola"],
-        ["shower", "WC a sprchy", "1. 5. až 31. 10. denně 8 až 20 hodin, sprcha 10 Kč za 4 minuty"],
-        ["cup", "Kiosky", "v sezóně u vody"],
-        ["buoy", "Půjčovna", "paddleboardy a šlapadla, v létě denně 9 až 19 hodin"],
-        ["bike", "In-line okruh a pumptrack", "asfaltový okruh 4 km"],
-        ["sun", "Sport", "venkovní posilovna, pétanque, griloviště"],
-        ["tent", "Kemp Matylda", "stany, karavany a obytná auta"]
+        [
+          "wave",
+          "Pláž a mola",
+          "kamenito písčitý břeh, plovoucí mola"
+        ],
+        [
+          "shower",
+          "WC a sprchy",
+          "1. 5. až 31. 10. denně 8 až 20 hodin, sprcha 10 Kč za 4 minuty"
+        ],
+        [
+          "cup",
+          "Kiosky",
+          "v sezóně u vody"
+        ],
+        [
+          "buoy",
+          "Půjčovna",
+          "paddleboardy a šlapadla, v létě denně 9 až 19 hodin"
+        ],
+        [
+          "bike",
+          "In-line okruh a pumptrack",
+          "asfaltový okruh 4 km"
+        ],
+        [
+          "sun",
+          "Sport",
+          "venkovní posilovna, pétanque, griloviště"
+        ],
+        [
+          "tent",
+          "Kemp Matylda",
+          "stany, karavany a obytná auta"
+        ]
       ]
     },
     {
@@ -62,11 +149,88 @@
       "nav": "Kemp a ceník",
       "icon": "tent",
       "h2": "Kemp Matylda a ceník",
-      "html": "<p>Kemp je otevřený od 1. května do 30. září, recepce funguje od 8 do 20 hodin. Psi mohou do kempu zdarma. Kdo přijede po zavření recepce, ohlásí se další den mezi 8. a 10. hodinou.</p>",
+      "html": "<p>Kemp Matylda leží kousek od vody a je otevřený od 1. května do 30. září. Recepce funguje od 8 do 20 hodin. Pejsky si klidně vezměte s sebou, do kempu smějí zdarma. Kdo dorazí po zavření recepce, ohlásí se další den mezi 8. a 10. hodinou.</p>",
       "tabs": [
-        { "label": "Kemp", "cols": ["Položka", "Cena za noc"], "rows": [["Dospělý", "100 Kč"], ["Dítě 6 až 15 let", "60 Kč"], ["Stan", "85 Kč"], ["Auto", "100 Kč"], ["Karavan", "130 Kč"], ["Obytné auto", "160 Kč"], ["Motorka", "55 Kč"], ["Elektřina", "150 Kč"]], "note": "Lidé nad 18 let platí navíc rekreační poplatek 10 Kč za noc." },
-        { "label": "Půjčovna", "cols": ["Co", "Hodina", "Další půlhodina"], "rows": [["Paddleboard", "150 Kč", "50 Kč"], ["Šlapadlo", "200 Kč", "100 Kč"]], "note": "Vratná záloha je 200 Kč." },
-        { "label": "Parkování", "cols": ["Kde", "Cena"], "rows": [["Sezónní parkoviště u recepce", "20 Kč za hodinu, 100 Kč za den"], ["Příjezdová cesta z Tvrzovy ulice", "zdarma"]] }
+        {
+          "label": "Kemp",
+          "cols": [
+            "Položka",
+            "Cena za noc"
+          ],
+          "rows": [
+            [
+              "Dospělý",
+              "100 Kč"
+            ],
+            [
+              "Dítě 6 až 15 let",
+              "60 Kč"
+            ],
+            [
+              "Stan",
+              "85 Kč"
+            ],
+            [
+              "Auto",
+              "100 Kč"
+            ],
+            [
+              "Karavan",
+              "130 Kč"
+            ],
+            [
+              "Obytné auto",
+              "160 Kč"
+            ],
+            [
+              "Motorka",
+              "55 Kč"
+            ],
+            [
+              "Elektřina",
+              "150 Kč"
+            ]
+          ],
+          "note": "Lidé nad 18 let platí navíc rekreační poplatek 10 Kč za noc."
+        },
+        {
+          "label": "Půjčovna",
+          "cols": [
+            "Co",
+            "Hodina",
+            "Další půlhodina"
+          ],
+          "rows": [
+            [
+              "Paddleboard",
+              "150 Kč",
+              "50 Kč"
+            ],
+            [
+              "Šlapadlo",
+              "200 Kč",
+              "100 Kč"
+            ]
+          ],
+          "note": "Vratná záloha je 200 Kč."
+        },
+        {
+          "label": "Parkování",
+          "cols": [
+            "Kde",
+            "Cena"
+          ],
+          "rows": [
+            [
+              "Sezónní parkoviště u recepce",
+              "20 Kč za hodinu, 100 Kč za den"
+            ],
+            [
+              "Příjezdová cesta z Tvrzovy ulice",
+              "zdarma"
+            ]
+          ]
+        }
       ],
       "source": "Ceník podle <a href=\"https://www.matyldamost.cz/\" target=\"_blank\" rel=\"noopener\">webu Kempu Matylda</a>. Rok platnosti provozovatel neuvádí."
     },
@@ -75,12 +239,46 @@
       "id": "okruh",
       "nav": "Okruh",
       "icon": "bike",
-      "h2": "Okruh kolem jezera Matylda: 4 km pro brusle a kola",
-      "html": "<p>Kolem Matyldy vede asfaltová dráha dlouhá 4 km a široká asi 5 m. Je skoro rovná a jezdí se po ní jedním směrem, proto patří k nejlepším místům na brusle v Ústeckém kraji. V zimě tu vzniká běžkařská stopa a při silném ledu se bruslí i na jezeře.</p>",
-      "stats": [["4 km", "in-line okruh"], ["5 m", "šířka dráhy"], ["2009", "rok otevření dráhy"], ["38,7 ha", "plocha jezera"]],
+      "h2": "Okruh kolem jezera Matylda",
+      "html": "<p>Kolem Matyldy vede asfaltová dráha dlouhá 4 km a široká asi 5 m. Je skoro rovná a jezdí se po ní jedním směrem, takže patří k nejlepším místům na brusle v Ústeckém kraji. V zimě se tu dělá běžkařská stopa a když led pořádně zamrzne, bruslí se i přímo na jezeře.</p>",
+      "stats": [
+        [
+          "4 km",
+          "in-line okruh"
+        ],
+        [
+          "5 m",
+          "šířka dráhy"
+        ],
+        [
+          "2009",
+          "rok otevření dráhy"
+        ],
+        [
+          "38,7 ha",
+          "plocha jezera"
+        ]
+      ],
       "cards": [
-        { "icon": "bike", "title": "In-line a kolo", "text": "Rovný asfalt bez aut, jednosměrný provoz.", "points": ["bikebox a nabíjení", "pumptrack u jezera"] },
-        { "icon": "sun", "title": "V zimě", "text": "Areál je otevřený celý rok.", "points": ["běžkařská stopa", "otužilci z klubu Rampouch", "bruslení na ledu, když je dost silný"] }
+        {
+          "icon": "bike",
+          "title": "In-line a kolo",
+          "text": "Rovný asfalt bez aut, jednosměrný provoz.",
+          "points": [
+            "bikebox a nabíjení",
+            "pumptrack u jezera"
+          ]
+        },
+        {
+          "icon": "sun",
+          "title": "V zimě",
+          "text": "Areál je otevřený celý rok.",
+          "points": [
+            "běžkařská stopa",
+            "otužilci z klubu Rampouch",
+            "bruslení na ledu, když je dost silný"
+          ]
+        }
       ]
     },
     {
@@ -88,33 +286,88 @@
       "id": "pravidla",
       "nav": "Pravidla",
       "icon": "list",
-      "h2": "Vstup a pravidla na Matyldě",
-      "html": "<p>Areál je volně přístupný a vstupné se neplatí. Platí se jen kemp, půjčovna, sprchy a parkoviště u recepce. Plavčíka provozovatel neuvádí, koupe se na vlastní nebezpečí.</p>",
+      "h2": "Vstupné a rybolov na jezeře Matylda",
+      "html": "<p>Vstupné na Matyldě neplatíte, areál je volně přístupný celý rok. Peníze si připravte jen na kemp, půjčovnu, sprchy a parkoviště u recepce. Rybáři mohou chytat na zalesněném západním břehu v lovné sezóně. Plavčíka provozovatel neuvádí, koupe se na vlastní nebezpečí.</p>",
       "cards": [
-        { "icon": "check", "title": "Co se smí", "text": "Koupání, sport i rybaření.", "points": ["koupání zdarma z pláže a mol", "rybaření na zalesněném západním břehu v lovné sezóně", "vodní lyže, kiting, paddleboard", "grilování na vyhrazeném místě"] },
-        { "icon": "cross", "title": "Na co si dát pozor", "text": "Pravidla v kempu a u vody.", "negative": true, "points": ["noční klid od 22 do 6 hodin", "závora ke kempu je od 22 do 6 hodin zamčená", "oheň jen po domluvě", "mytí aut je zakázané"] }
+        {
+          "icon": "check",
+          "title": "Co se smí",
+          "text": "Koupání, sport i rybaření.",
+          "points": [
+            "koupání zdarma z pláže a mol",
+            "rybaření na zalesněném západním břehu v lovné sezóně",
+            "vodní lyže, kiting, paddleboard",
+            "grilování na vyhrazeném místě"
+          ]
+        },
+        {
+          "icon": "cross",
+          "title": "Na co si dát pozor",
+          "text": "Pravidla v kempu a u vody.",
+          "negative": true,
+          "points": [
+            "noční klid od 22 do 6 hodin",
+            "závora ke kempu je od 22 do 6 hodin zamčená",
+            "oheň jen po domluvě",
+            "mytí aut je zakázané"
+          ]
+        }
       ]
     },
     {
       "type": "kids",
       "id": "deti",
       "nav": "S dětmi a psem",
-      "h2": "Jezero Matylda s dětmi a se psem",
-      "html": "<p>Mělká voda a rovný okruh bez aut se hodí pro rodiny. Na odrážedlech nebo bruslích tu děti objedou celé jezero. Do vody se vchází po betonových panelech a molech, malým dětem se proto hodí boty do vody. Psi mohou do kempu zdarma. Pravidla pro psy na pláži provozovatel na webu neuvádí.</p>",
-      "depth": [["3,5 m", "průměrná hloubka", 88], ["4 m", "nejhlubší místo", 100]],
-      "points": ["rovný okruh bez aut pro odrážedla", "šlapadla a paddleboardy", "kemp, kde jsou psi zdarma", "betonové panely, hodí se boty do vody"]
+      "h2": "Matylda jezero s dětmi a se psem",
+      "html": "<p>Mělká teplá voda a rovný okruh bez aut jsou pro rodiny jako stvořené. Na odrážedlech nebo bruslích tu děti objedou celé jezero a vy je máte pořád na dohled. Do vody se vchází po betonových panelech a molech, malým dětem se proto hodí boty do vody. Psi mohou do kempu zdarma, pravidla pro psy na pláži provozovatel na webu neuvádí.</p>",
+      "depth": [
+        [
+          "3,5 m",
+          "průměrná hloubka",
+          88
+        ],
+        [
+          "4 m",
+          "nejhlubší místo",
+          100
+        ]
+      ],
+      "points": [
+        "rovný okruh bez aut pro odrážedla",
+        "šlapadla a paddleboardy",
+        "kemp, kde jsou psi zdarma",
+        "betonové panely, hodí se boty do vody"
+      ]
     },
     {
       "type": "transport",
       "id": "doprava",
       "nav": "Doprava",
-      "h2": "Jak se k jezeru Matylda dostat",
-      "html": "<p>Matylda leží na severozápadním okraji Mostu v Souši, severně od autodromu. Jezdí sem městské autobusy a u areálu je placené i bezplatné parkování.</p>",
+      "h2": "Jak se dostat k jezeru Matylda",
+      "html": "<p>Matylda leží na severozápadním okraji Mostu v Souši, severně od autodromu. Dojedete sem pohodlně městským autobusem a u areálu je placené i bezplatné parkování.</p>",
       "address": "Národního odboje, Most-Souš",
       "tabs": [
-        { "mode": "bus", "label": "Autobusem", "lines": ["12", "22"], "text": "Linky 12 a 22 MHD Most a Litvínov jezdí na zastávku Most, Souš, Matylda." },
-        { "mode": "car", "label": "Autem", "lines": [], "text": "Zdarma se parkuje na příjezdové cestě z Tvrzovy ulice, kterou hlídá kamera městské policie. Sezónní parkoviště u recepce stojí 20 Kč za hodinu nebo 100 Kč za den." },
-        { "mode": "bike", "label": "Na kole", "lines": [], "text": "Z centra Mostu je to k jezeru asi 3 km. Kolem vody pak vede asfaltový okruh 4 km." }
+        {
+          "mode": "bus",
+          "label": "Autobusem",
+          "lines": [
+            "12",
+            "22"
+          ],
+          "text": "Linky 12 a 22 MHD Most a Litvínov jezdí na zastávku Most, Souš, Matylda."
+        },
+        {
+          "mode": "car",
+          "label": "Autem",
+          "lines": [],
+          "text": "Zdarma se parkuje na příjezdové cestě z Tvrzovy ulice, kterou hlídá kamera městské policie. Sezónní parkoviště u recepce stojí 20 Kč za hodinu nebo 100 Kč za den."
+        },
+        {
+          "mode": "bike",
+          "label": "Na kole",
+          "lines": [],
+          "text": "Z centra Mostu je to k jezeru asi 3 km. Kolem vody pak vede asfaltový okruh 4 km."
+        }
       ]
     },
     {
@@ -122,15 +375,33 @@
       "id": "historie",
       "nav": "Historie",
       "icon": "calendar",
-      "h2": "Jak vzniklo jezero Matylda",
-      "html": "<p>Jezero se jmenuje podle dolu Matylda z dob první republiky. Po válce důl přejmenovali na Vrbenský, a proto se nádrž oficiálně jmenuje Vrbenský. Je dlouhá asi 1,9 km a široká 300 m.</p>",
+      "h2": "Jak vznikla vodní nádrž Matylda",
+      "html": "<p>Jezero dostalo jméno podle dolu Matylda z dob první republiky. Po válce důl přejmenovali na Vrbenský, a proto se nádrž oficiálně jmenuje Vrbenský. Je dlouhá asi 1,9 km, široká 300 m a hluboká jen do 4 m.</p>",
       "items": [
-        ["první republika", "V místě se těží uhlí v dole Matylda."],
-        ["po roce 1945", "Důl dostává jméno Vrbenský."],
-        ["1986", "Začíná stavba vodní nádrže."],
-        ["1992", "Nádrž se začíná napouštět vodou z Nechranic."],
-        ["2009", "Otevírá se in-line okruh kolem jezera."],
-        ["dnes", "Areál spravují Technické služby města Mostu."]
+        [
+          "první republika",
+          "V místě se těží uhlí v dole Matylda."
+        ],
+        [
+          "po roce 1945",
+          "Důl dostává jméno Vrbenský."
+        ],
+        [
+          "1986",
+          "Začíná stavba vodní nádrže."
+        ],
+        [
+          "1992",
+          "Nádrž se začíná napouštět vodou z Nechranic."
+        ],
+        [
+          "2009",
+          "Otevírá se in-line okruh kolem jezera."
+        ],
+        [
+          "dnes",
+          "Areál spravují Technické služby města Mostu."
+        ]
       ]
     },
     {
@@ -142,42 +413,126 @@
       "html": "<p>Obě jezera jsou v Mostě, obě jsou zdarma a obě mají výbornou vodu. Matylda je malá, mělká a teplejší, s kempem a rovným okruhem na brusle. Most je velké hluboké jezero s hlavní pláží a vlastními plážemi pro psy.</p>",
       "other": "1109057",
       "rows": [
-        ["Vstup", "zdarma", "zdarma"],
-        ["Plocha", "38,7 ha", "309 ha"],
-        ["Hloubka", "do 4 m", "až 71 m"],
-        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
-        ["Kemp", "ano", "ne"],
-        ["Okruh", "4 km, ideální na brusle", "zhruba 9 km, na brusle se nehodí"],
-        ["Rybaření", "povolené", "zakázané"]
+        [
+          "Vstup",
+          "zdarma",
+          "zdarma"
+        ],
+        [
+          "Plocha",
+          "38,7 ha",
+          "309 ha"
+        ],
+        [
+          "Hloubka",
+          "do 4 m",
+          "až 71 m"
+        ],
+        [
+          "Čistá voda za 5 let",
+          "{reliability} %",
+          "{otherReliability} %"
+        ],
+        [
+          "Kemp",
+          "ano",
+          "ne"
+        ],
+        [
+          "Okruh",
+          "4 km, ideální na brusle",
+          "zhruba 9 km, na brusle se nehodí"
+        ],
+        [
+          "Rybaření",
+          "povolené",
+          "zakázané"
+        ]
       ]
     }
   ],
   "faq": [
-    ["Platí se na jezeře Matylda vstupné?", "Ne. Areál je volně přístupný celý rok. Platí se jen kemp, půjčovna, sprchy a parkoviště u recepce."],
-    ["Kolik km má okruh kolem jezera Matylda?", "Asfaltový okruh měří 4 km. Je široký asi 5 m, skoro rovný a jezdí se po něm jedním směrem, takže se hodí na brusle i kola."],
-    ["Jak hluboké je jezero Matylda?", "Průměrně 3,5 až 4 m. Jezero je mělké, a proto se v létě rychle prohřeje."],
-    ["Jaká je kvalita vody v jezeře Matylda?", "Výborná. Při posledním odběru měla voda stupeň {lastQ} a ze 167 rozborů od roku 2006 dostala jen třikrát stupeň 2."],
-    ["Kolik stojí kemp Matylda?", "Dospělý zaplatí 100 Kč za noc, dítě od 6 do 15 let 60 Kč. Stan stojí 85 Kč, auto 100 Kč, karavan 130 Kč a elektřina 150 Kč."],
-    ["Dá se na Matyldě rybařit?", "Ano. Rybaří se hlavně na zalesněném západním břehu v lovné sezóně, potřebujete platnou povolenku."],
-    ["Kde se u jezera Matylda parkuje?", "Zdarma na příjezdové cestě z Tvrzovy ulice, nebo na sezónním parkovišti u recepce za 20 Kč za hodinu nebo 100 Kč za den."],
-    ["Můžu na Matyldu se psem?", "Do kempu psi smějí a neplatí se za ně. Pravidla pro psy na pláži provozovatel na webu neuvádí."],
-    ["Jak se k jezeru Matylda dostanu MHD?", "Autobusy 12 a 22 MHD Most a Litvínov na zastávku Most, Souš, Matylda."],
-    ["Je jezero Matylda vhodné pro malé děti?", "Ano. Voda je mělká a teplá a kolem jezera vede rovný okruh bez aut. Do vody se ale vchází po betonových panelech, hodí se boty do vody."]
+    [
+      "Platí se na jezeře Matylda vstupné?",
+      "Ne. Areál je volně přístupný celý rok. Platí se jen kemp, půjčovna, sprchy a parkoviště u recepce."
+    ],
+    [
+      "Kolik km má okruh kolem jezera Matylda?",
+      "Asfaltový okruh měří 4 km. Je široký asi 5 m, skoro rovný a jezdí se po něm jedním směrem, takže se hodí na brusle i kola."
+    ],
+    [
+      "Jak hluboké je jezero Matylda?",
+      "Průměrně 3,5 až 4 m. Jezero je mělké, a proto se v létě rychle prohřeje."
+    ],
+    [
+      "Jaká je kvalita vody v jezeře Matylda?",
+      "Výborná. Při posledním odběru měla voda stupeň {lastQ} a ze 167 rozborů od roku 2006 dostala jen třikrát stupeň 2."
+    ],
+    [
+      "Kolik stojí kemp Matylda?",
+      "Dospělý zaplatí 100 Kč za noc, dítě od 6 do 15 let 60 Kč. Stan stojí 85 Kč, auto 100 Kč, karavan 130 Kč a elektřina 150 Kč."
+    ],
+    [
+      "Dá se na Matyldě rybařit?",
+      "Ano. Rybaří se hlavně na zalesněném západním břehu v lovné sezóně, potřebujete platnou povolenku."
+    ],
+    [
+      "Kde se u jezera Matylda parkuje?",
+      "Zdarma na příjezdové cestě z Tvrzovy ulice, nebo na sezónním parkovišti u recepce za 20 Kč za hodinu nebo 100 Kč za den."
+    ],
+    [
+      "Můžu na Matyldu se psem?",
+      "Do kempu psi smějí a neplatí se za ně. Pravidla pro psy na pláži provozovatel na webu neuvádí."
+    ],
+    [
+      "Jak se k jezeru Matylda dostanu MHD?",
+      "Autobusy 12 a 22 MHD Most a Litvínov na zastávku Most, Souš, Matylda."
+    ],
+    [
+      "Je jezero Matylda vhodné pro malé děti?",
+      "Ano. Voda je mělká a teplá a kolem jezera vede rovný okruh bez aut. Do vody se ale vchází po betonových panelech, hodí se boty do vody."
+    ]
   ],
   "schema": {
-    "type": ["LakeBodyOfWater", "TouristAttraction"],
+    "type": [
+      "LakeBodyOfWater",
+      "TouristAttraction"
+    ],
     "free": true,
-    "address": { "streetAddress": "Národního odboje", "addressLocality": "Most-Souš", "postalCode": "435 02", "addressRegion": "Ústecký kraj" },
+    "address": {
+      "streetAddress": "Národního odboje",
+      "addressLocality": "Most-Souš",
+      "postalCode": "435 02",
+      "addressRegion": "Ústecký kraj"
+    },
     "telephone": "+420 602 306 347",
     "email": "info@matyldamost.cz",
-    "sameAs": ["https://www.matyldamost.cz/", "https://www.imostecko.cz/matylda"],
+    "sameAs": [
+      "https://www.matyldamost.cz/",
+      "https://www.imostecko.cz/matylda"
+    ],
     "operator": "Technické služby města Mostu a.s."
   },
   "sources": [
-    { "nazev": "Kemp Matylda", "url": "https://www.matyldamost.cz/" },
-    { "nazev": "iMostecko: Matylda", "url": "https://www.imostecko.cz/matylda" },
-    { "nazev": "Kudy z nudy", "url": "https://www.kudyznudy.cz/aktivity/jezero-matylda-u-mostu" },
-    { "nazev": "Wikipedie: Matylda (jezero)", "url": "https://cs.wikipedia.org/wiki/Matylda_(jezero)" },
-    { "nazev": "IDOS: MHD Most a Litvínov", "url": "https://idos.cz/most/odjezdy/" }
+    {
+      "nazev": "Kemp Matylda",
+      "url": "https://www.matyldamost.cz/"
+    },
+    {
+      "nazev": "iMostecko: Matylda",
+      "url": "https://www.imostecko.cz/matylda"
+    },
+    {
+      "nazev": "Kudy z nudy",
+      "url": "https://www.kudyznudy.cz/aktivity/jezero-matylda-u-mostu"
+    },
+    {
+      "nazev": "Wikipedie: Matylda (jezero)",
+      "url": "https://cs.wikipedia.org/wiki/Matylda_(jezero)"
+    },
+    {
+      "nazev": "IDOS: MHD Most a Litvínov",
+      "url": "https://idos.cz/most/odjezdy/"
+    }
   ]
 }

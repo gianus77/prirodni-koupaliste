@@ -68,7 +68,7 @@ Odstavce max. 3–4 věty, první věta nese hlavní myšlenku. Seznamy tam, kde
 - Nezlomitelná mezera (`&nbsp;`) za jednopísmennými předložkami a spojkami (v, k, s, z, o, u, a, i) a mezi
   číslem a jednotkou („21&nbsp;°C“, „8&nbsp;míst“, „5&nbsp;km“).
 - Datum „24. 8. 2026“, čas „9.00“ nebo „9:00“ jednotně, procenta „90 %“.
-- Vykání, malým písmenem („vás“, „vaše“). Nepoužívat tykání.
+- Vykání, malým písmenem („vás“, „vaše“). Nepoužívat tykání. Tón přesto kamarádský a nadšený (viz 11.4).
 
 **Zakázané obraty a vzorce** (typické pro strojový text)
 - „V dnešní době“, „v neposlední řadě“, „je důležité zmínit/poznamenat“, „pojďme se podívat“,
@@ -190,40 +190,105 @@ Po zápisu doplňků spustit `npm run fotky` (stáhne ručně zvolené fotky) a 
 ## 11. Detail koupaliště (šablona místa) a rychlý režim
 
 Detaily míst mají vlastní šablonu: `data/obsah/mista/{slug}.json`, vykresluje `src/place.mjs`.
+Metadata a slug jsou v `data/doplnky.json` (`seoTitle`, `seoDescription`, `slug`, `oldSlugs`, `photo`, `photoAlt`).
 Vzory: `chlumecky-rybnik.json` (volný břeh), `jezero-milada.json`, `jezero-most.json` (velká jezera),
-`koupaliste-lhotka.json` (placený areál s ceníkem a otevírací dobou), `seberak.json` (sinice).
+`koupaliste-lhotka.json` a `kamencove-jezero.json` (placený areál s ceníkem a otevírací dobou), `seberak.json` (sinice).
 
-**Rychlý režim (výchozí od 11/2026):** uživatel pošle pro dávku 3 až 5 míst export klíčových slov (CSV),
-screenshoty SERP a našeptávače, PAA a odkazy na Otterly. Návrh se neposílá ke schválení:
-1. Paralelně spustit rešerši (jeden web-fetch agent na místo s konkrétními URL: web provozovatele a jeho ceník,
-   provozní/návštěvní řád, Wikipedie, Kudy z nudy, profil MZe, stránka KHS). Otterly a IDOS číst v prohlížeči.
-2. Rozbory vždy z `data/raw/mzcr-hodnoceni.json` (počet rozborů, stupně po letech, nejhorší výsledek).
-3. Fotku z Commons prohlédnout (náhled 800 px), ověřit souřadnice nebo popis, vybrat tu, kde je vidět voda a pláž.
-4. Postavit všechny stránky, ověřit build, desktop i mobil (žádný horizontální scroll), nasadit jedním commitem.
-5. Uživateli poslat přehled: URL, title, description, H1, H2 a seznam neověřených údajů. Opravy pak přijdou najednou.
+### 11.1 Signály pro Google: primární a sekundární klíčová slova
 
-**URL:** krátká podle hlavní fráze z CSV (`/koupaliste/jezero-matylda/` místo `vn-vrbensky-kemp-matylda`),
-starý slug do `oldSlugs` (301). Opravit všechny interní odkazy (`grep -rn starý-slug data/`).
+Z CSV od uživatele vybrat **jedno primární klíčové slovo** (nejvyšší hledanost, odpovídá záměru stránky)
+a **4 až 8 sekundárních** (modifikátory: vstupné, ceník, otevírací doba, kemp, ubytování, hloubka, teplota vody,
+parkování, se psem, s dětmi, okruh, kvalita vody). Fráze s nízkou hledaností, které jen opakují jiné, sloučit.
+Rozložení po stránce:
 
-**Metadata:** title ≤ 60 znaků, hlavní fráze na začátku, obě varianty názvu, pokud mají hledanost
-(„Jezero Most (Mostecké jezero): …“). Description 130 až 155 znaků bez „Vyberte si.“ a podobných vycpávek.
+| Prvek | Klíčové slovo |
+|---|---|
+| URL | primární, bez diakritiky (`/koupaliste/jezero-matylda/`) |
+| SEO title | primární na začátku |
+| Meta description | aspoň jedno, ideálně dvě sekundární, přirozeně ve větě |
+| H1 | primární (jiné znění než title) |
+| H2 a H3 | každý nadpis jedno sekundární klíčové slovo, které odpovídá obsahu sekce |
+| Úvodní odstavec (lead) | primární v první větě, jedno sekundární |
+| Alt fotky | primární nebo jeho varianta |
+| FAQ | otázky postavené na sekundárních frázích a PAA |
+| `keywords` v JSON | `primary` a `secondary` přesně podle CSV |
 
-**Struktura sekcí (podle typu místa):** quality (vždy první u volných vod), pláže nebo areál (cards / facilities),
-ceník a otevírací doba (prices, hours) u placených areálů, pravidla „co se smí a nesmí“ (cards, druhá karta `negative`),
-pes, děti (kids), okruh nebo aktivity, doprava (transport s linkami ověřenými v IDOS), kemp a ubytování, historie (story),
-srovnání s podobným místem (versus). FAQ 8 až 11 otázek, přednostně PAA a dotazy z Otterly přeložené do češtiny.
+Druhý název místa s vlastní hledaností (Mostecké jezero, vodní nádrž Vrbenský) patří do title nebo leadu
+a do jednoho H2, aby Google spojil obě varianty s jednou stránkou.
 
-**KPI karty se čtou jako věta:** hodnota + jednotka + popisek navazují („**0 Kč** stojí vstup i parkování“,
-„**asi 11 ha** má plocha Nového rybníka“, „**linka 81 MHD** jezdí z Hlavního nádraží v Ústí“).
-U `lastq` a `quality` použít `label` („kvality vody naměřili hygienici {date}“, „rozborů za 5 let vyhovělo“).
+### 11.2 Metadata (část 1)
 
-**Styl uživatele (z jeho oprav, dodržovat od prvního návrhu):**
-- Krátké věty. Dlouhé souvětí s čárkami a vsuvkou rozdělit na dvě nebo tři věty.
+- **Konverzační, lákavá čeština**, ne strohý výčet. Cíl: odlišit se v SERPu a navnadit k prokliku i k návštěvě místa.
+  Obsahuje konkrétní lákadlo (čistá voda, vstup zdarma, teplá mělčina, kemp u vody, okruh pro brusle).
+- **Žádné pomlčky** (–, —, „ - “). Místo nich dvojtečka, čárka nebo věta.
+- **Title:** 50 až 60 znaků, primární klíčové slovo na začátku, pak dvojtečka a lákavá část ve větě.
+  Vzor: „Jezero Matylda: koupání zdarma a okruh, na kterém si užijete brusle“.
+- **Description:** 140 až 155 znaků, dvě krátké věty nebo otázka a odpověď, sekundární klíčová slova
+  (vstupné, kemp, hloubka…) a jemná výzva na konci („Mrkněte, co vás čeká.“). Bez vycpávek typu „Vyberte si.“
+- Délky vždy spočítat skriptem (`seoTitle.length`, `seoDescription.length`) před nasazením.
+
+### 11.3 Nadpisy (část 2)
+
+- **Jeden H1** na stránce, s primárním klíčovým slovem, jiné znění než title.
+- **H2 a H3 krátké** (ideálně do 50 znaků), každý s jedním sekundárním klíčovým slovem
+  („Vstupné na Kamencové jezero“, „Kamencové jezero s dětmi“, „Kemp a chatky u Kamencového jezera“).
+- **Nadpis slibuje přesně obsah sekce.** Sekce „Vstupné…“ mluví jen o vstupném, otevírací doba má vlastní H2.
+  Když text sekce odbíhá k jinému tématu, rozdělit ji nebo text přesunout.
+- Žádné dlouhé nadpisy se dvěma tématy spojenými dvojtečkou, pokud to není nutné kvůli klíčovému slovu.
+- Ve dvojicích nadpisů střídat oba názvy místa („Mostecké jezero s dětmi“ vedle „Jezero Most se psem“).
+
+### 11.4 Obsah (část 3)
+
+- **Tón:** jako když kamarád nadšeně vypráví kamarádovi, proč stojí za to na místo vyrazit. Přitom **vykání**
+  (rozhodnutí uživatele 11/2026: „vezměte, mějte, vyrazte“, ne „vezmi“).
+- **Bohatší, živá čeština:** popisná přídavná jména, která říkají něco konkrétního („průzračná pramenitá voda“,
+  „teplá mělčina“, „rovný asfaltový okruh“, „klidná travnatá pláž“). Ne prázdné fráze z bodu 4 („skrytý klenot“, „ráj“).
+- **Užitečnost na prvním místě:** každý odstavec odpoví na otázku, kterou má návštěvník (kolik, kdy, kde, jak, pro koho).
+- **Věty spíš kratší** (do 20 až 25 slov), ale ne úsečné. Střídat delší popisnou větu s krátkou pointou.
+- V úvodu nejdřív přímá odpověď („V Chlumeckém rybníku se lze koupat zdarma.“), pak kde to je, pak co tam čeká.
 - Plné tvary míst: „v Ústeckém kraji“, ne „v kraji“; „Chlumecký rybník vznikl…“, ne „Rybník vznikl…“.
-- V úvodu nejdřív přímá odpověď („V Chlumeckém rybníku se lze koupat zdarma.“), pak kde to je, pak fakta.
 - Žádné zbytečné upřesnění, které je jasné z kontextu („mějte pořád na očích“, ne „mějte ve vodě pořád na očích“).
-- „stanovuje“, „nachází se“, „neočekávejte“, „buďte ohleduplní“; zdvořilé vykání s jemným doporučením.
-- Ve dvojicích nadpisů střídat názvy („Mostecké jezero s dětmi“ vedle „Jezero Most se psem“).
-- Nepřidávat rozcestníky na jiná místa stejného jména, pokud o to uživatel nežádá (vyhodit, nechat jen FAQ).
-- Gramatické chyby v textu uživatele opravit a v odpovědi na to krátce upozornit.
-- Neověřené údaje psát s původem („podle webu místních“, „náš odhad podle délky“), nikdy jako jistotu.
+- Oblíbené obraty uživatele: „stanovuje“, „nachází se“, „neočekávejte“, „buďte ohleduplní“.
+- **KPI karty se čtou jako věta:** „**0 Kč** stojí vstup i parkování“, „**asi 11 ha** má plocha Nového rybníka“.
+  U `lastq` a `quality` použít `label` („kvality vody naměřili hygienici {date}“, „rozborů za 5 let vyhovělo“).
+- Neověřené údaje psát s původem („podle Kudy z nudy“, „náš odhad podle délky“), nikdy jako jistotu.
+- Nepřidávat rozcestníky na jiná místa stejného jména, pokud o to uživatel nežádá.
+- Gramatické chyby v textu, který uživatel pošle k opravě, opravit a v odpovědi na to krátce upozornit.
+
+**Struktura sekcí (podle typu místa):** quality (u volných vod první), ceník a otevírací doba (prices, hours)
+u placených areálů, pláže nebo areál (cards / facilities), pravidla „co se smí a nesmí“ (cards, druhá karta `negative`),
+pes, děti (kids), okruh nebo aktivity, doprava (transport s linkami ověřenými v IDOS), kemp a ubytování,
+historie (story), srovnání s podobným místem (versus). FAQ 8 až 11 otázek z PAA a Otterly přeložených do češtiny.
+
+### 11.5 Postup dávky a revize (část 4, rychlý režim)
+
+Uživatel vyvolá skill (`/seo-kraj-klastr`) a pošle seznam 5 až 10 míst. Návrh se neposílá ke schválení.
+
+1. **Kontrola podkladů po místech.** Pro každé místo zjistit, co chybí, a zeptat se jednou zprávou,
+   rozděleně podle míst. Potřebné podklady na místo:
+   - CSV z plánovače klíčových slov (hledanost primární a sekundárních frází),
+   - screenshot SERP pro hlavní frázi a screenshot našeptávače,
+   - otázky „Lidé se také ptají“ (PAA),
+   - odkaz na Otterly fan-out.
+   Místa s kompletními podklady se mezitím zpracovávají, na chybějící se nečeká.
+2. **Rešerše paralelně:** jeden web-fetch agent na místo s konkrétními URL (web provozovatele a ceník,
+   provozní nebo návštěvní řád, Wikipedie, Kudy z nudy, profil MZe, KHS). Otterly a IDOS číst v prohlížeči.
+   PDF, které web-fetch nepřečte, zkusit v prohlížeči přes pdf.js.
+3. **Data:** rozbory z `data/raw/mzcr-hodnoceni.json` (počet, stupně po letech, nejhorší výsledek).
+4. **Fotky** z Commons prohlédnout (náhled 500 až 800 px), ověřit, že ukazují správné místo.
+5. **URL:** krátká podle primárního klíčového slova, starý slug do `oldSlugs` (301),
+   opravit interní odkazy (`grep -rn starý-slug data/`).
+6. **Postavit všechny stránky**, spustit kontrolní seznam 11.6, ověřit build, desktop i mobil, nasadit jedním commitem.
+7. **Přehled pro uživatele:** tabulka URL, title, description, H1 a seznam neověřených údajů.
+   Opravy uživatel pošle najednou, nasadí se zase jedním commitem.
+
+### 11.6 Kontrolní seznam detailu místa
+
+- [ ] Title 50 až 60 znaků, primární slovo na začátku, konverzační, bez pomlček
+- [ ] Description 140 až 155 znaků, sekundární slova, výzva, bez pomlček
+- [ ] Jeden H1 s primárním slovem, každý H2 s jedním sekundárním slovem a obsahem, který mu odpovídá
+- [ ] Lead: přímá odpověď, primární slovo v první větě, živý tón, vykání
+- [ ] Žádné „ – “ ani „ — “ v JSON ani ve vygenerovaném HTML
+- [ ] Fakta a čísla ověřená, neověřené s uvedeným zdrojem
+- [ ] KPI karty se čtou jako věty, FAQ 8 až 11 otázek
+- [ ] Interní odkazy vedou na nové slugy, 301 ze starých funguje na živém webu

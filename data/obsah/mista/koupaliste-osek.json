@@ -1,35 +1,90 @@
 {
   "id": 1032501,
-  "h1": "Koupaliště Osek: přírodní koupaliště pod Krušnými horami",
+  "h1": "Koupaliště Osek: přírodní koupaliště u Duchcova",
   "eyebrow": "Přírodní koupaliště · Osek u Duchcova",
   "weatherWhere": "v Oseku",
   "faqName": "koupališti Osek",
   "nearbyH2": "Další koupání v okolí Oseka a Teplic",
-  "lead": "Přírodní koupaliště Osek leží u Duchcova pod Krušnými horami, hned vedle autokempu, 3D bludiště a minigolfu. Otevřelo se v roce 2018 a provozuje ho město Osek. Sezóna trvá od června do září, denně od 9 do 19 hodin. Dospělý zaplatí za celý den 130 Kč, od 17 hodin 80 Kč.",
+  "lead": "Koupaliště Osek leží v zeleni pod Krušnými horami, hned vedle autokempu, 3D bludiště a minigolfu. Přírodní koupaliště otevřelo v roce 2018 a provozuje ho město Osek. Sezóna trvá od června do září, denně od 9 do 19 hodin. Dospělý zaplatí za celý den 130 Kč, od 17 hodin jen 80 Kč.",
   "updated": "2026-11-26",
   "keywords": {
     "primary": "koupaliště Osek",
-    "secondary": ["přírodní koupaliště Osek", "kemp Osek koupaliště", "osek koupání", "koupaliště Osek vstupné", "koupaliště Osek ceník", "koupaliště Osek otevírací doba", "koupaliště Osek 2026", "koupaliště Osek u Duchcova", "koupaliště Osek recenze"]
+    "secondary": [
+      "přírodní koupaliště Osek",
+      "kemp Osek koupaliště",
+      "koupaliště Osek vstupné",
+      "koupaliště Osek ceník",
+      "koupaliště Osek otevírací doba",
+      "koupaliště Osek u Duchcova",
+      "koupaliště Osek recenze",
+      "osek koupání"
+    ]
   },
   "kpis": [
-    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
-    { "kind": "status" },
-    { "icon": "ticket", "value": "130", "unit": "Kč", "label": "zaplatí dospělý za celý den, od 17 hodin 80 Kč", "href": "#cenik" },
-    { "icon": "calendar", "value": "2018", "pre": "od", "unit": "", "label": "je koupaliště otevřené", "href": "#historie" },
-    { "kind": "quality", "label": "rozborů za 5 let vyhovělo" }
+    {
+      "kind": "lastq",
+      "label": "kvality vody naměřili hygienici {date}"
+    },
+    {
+      "kind": "status"
+    },
+    {
+      "icon": "ticket",
+      "value": "130",
+      "unit": "Kč",
+      "label": "zaplatí dospělý za celý den, od 17 hodin 80 Kč",
+      "href": "#cenik"
+    },
+    {
+      "icon": "calendar",
+      "value": "2018",
+      "pre": "od",
+      "unit": "",
+      "label": "je koupaliště otevřené",
+      "href": "#historie"
+    },
+    {
+      "kind": "quality",
+      "label": "rozborů za 5 let vyhovělo"
+    }
   ],
   "status": {
     "pool": [
-      { "from": "2026-06-01", "to": "2026-09-30", "open": "09:00", "close": "19:00" }
+      {
+        "from": "2026-06-01",
+        "to": "2026-09-30",
+        "open": "09:00",
+        "close": "19:00"
+      }
     ],
     "poolSeasonEnd": "2026-09-30",
     "offText": "Koupaliště je otevřené od června do září, denně od 9 do 19 hodin."
   },
   "links": [
-    { "icon": "ticket", "label": "Ceník a provozní řád", "sub": "web města Osek", "url": "https://www.osek.cz/volny-cas/koupaliste/koupaliste" },
-    { "icon": "tent", "label": "Autocamp Osek", "sub": "hned vedle koupaliště", "url": "https://www.autocamposek.cz/" },
-    { "icon": "sun", "label": "FrýTajm Osek", "sub": "bludiště, minigolf, permanentky", "url": "https://www.frytajmosek.cz/sport/koupaliste" },
-    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=P%C5%99%C3%ADrodn%C3%AD+koupali%C5%A1t%C4%9B+Osek" }
+    {
+      "icon": "ticket",
+      "label": "Ceník a provozní řád",
+      "sub": "web města Osek",
+      "url": "https://www.osek.cz/volny-cas/koupaliste/koupaliste"
+    },
+    {
+      "icon": "tent",
+      "label": "Autocamp Osek",
+      "sub": "hned vedle koupaliště",
+      "url": "https://www.autocamposek.cz/"
+    },
+    {
+      "icon": "sun",
+      "label": "FrýTajm Osek",
+      "sub": "bludiště, minigolf, permanentky",
+      "url": "https://www.frytajmosek.cz/sport/koupaliste"
+    },
+    {
+      "icon": "heart",
+      "label": "Recenze a fotky",
+      "sub": "na Google Mapách",
+      "url": "https://www.google.com/maps/search/?api=1&query=P%C5%99%C3%ADrodn%C3%AD+koupali%C5%A1t%C4%9B+Osek"
+    }
   ],
   "sections": [
     {
@@ -37,11 +92,68 @@
       "id": "cenik",
       "nav": "Ceník",
       "icon": "ticket",
-      "h2": "Ceník: kolik stojí vstup na koupaliště Osek",
-      "html": "<p>Celý den na koupališti stojí dospělého 130 Kč, studenty a seniory 70 Kč a děti od 3 do 15 let 60 Kč. Od 17 hodin je vstup levnější, dospělý zaplatí 80 Kč. Děti do 3 let a lidé s průkazem ZTP/P s doprovodem mají vstup zdarma.</p>",
+      "h2": "Ceník koupaliště Osek",
+      "html": "<p>Celý den na koupališti stojí dospělého 130 Kč, studenty a seniory 70 Kč a děti od 3 do 15 let 60 Kč. Kdo přijde až po 17. hodině, ušetří: dospělý pak zaplatí 80 Kč. Děti do 3 let a lidé s průkazem ZTP/P s doprovodem mají vstup zdarma.</p>",
       "tabs": [
-        { "label": "Celý den", "cols": ["Kdo", "Cena"], "rows": [["Dospělí a děti od 15 let", "130 Kč"], ["Studenti do 26 let, senioři od 65 let", "70 Kč"], ["Děti 3 až 15 let", "60 Kč"], ["Hosté Autocampu Osek", "50 Kč"], ["Školy, tábory a skupiny", "50 Kč na osobu"], ["ZTP/P a doprovod", "zdarma"]], "note": "Skupiny se objednávají na telefonu 417 838 328." },
-        { "label": "Od 17 hodin", "cols": ["Kdo", "Cena"], "rows": [["Dospělí a děti od 15 let", "80 Kč"], ["Studenti a senioři", "50 Kč"], ["Děti 3 až 15 let", "40 Kč"], ["Děti do 3 let", "zdarma"]] }
+        {
+          "label": "Celý den",
+          "cols": [
+            "Kdo",
+            "Cena"
+          ],
+          "rows": [
+            [
+              "Dospělí a děti od 15 let",
+              "130 Kč"
+            ],
+            [
+              "Studenti do 26 let, senioři od 65 let",
+              "70 Kč"
+            ],
+            [
+              "Děti 3 až 15 let",
+              "60 Kč"
+            ],
+            [
+              "Hosté Autocampu Osek",
+              "50 Kč"
+            ],
+            [
+              "Školy, tábory a skupiny",
+              "50 Kč na osobu"
+            ],
+            [
+              "ZTP/P a doprovod",
+              "zdarma"
+            ]
+          ],
+          "note": "Skupiny se objednávají na telefonu 417 838 328."
+        },
+        {
+          "label": "Od 17 hodin",
+          "cols": [
+            "Kdo",
+            "Cena"
+          ],
+          "rows": [
+            [
+              "Dospělí a děti od 15 let",
+              "80 Kč"
+            ],
+            [
+              "Studenti a senioři",
+              "50 Kč"
+            ],
+            [
+              "Děti 3 až 15 let",
+              "40 Kč"
+            ],
+            [
+              "Děti do 3 let",
+              "zdarma"
+            ]
+          ]
+        }
       ],
       "tip": "Bydlíte v autokempu hned vedle? Hosté Autocampu Osek platí za celý den jen 50 Kč.",
       "source": "Ceník podle <a href=\"https://www.osek.cz/volny-cas/koupaliste/koupaliste\" target=\"_blank\" rel=\"noopener\">webu města Osek</a>. Držitelé permanentní karty FrýTajm mají vstup zdarma."
@@ -51,11 +163,23 @@
       "id": "oteviraci-doba",
       "nav": "Otevírací doba",
       "h2": "Otevírací doba koupaliště Osek",
-      "html": "<p>Koupaliště Osek je otevřené od června do září, každý den od 9 do 19 hodin. Mezi 5. a 9. hodinou ranní platí zákaz koupání, protože se koupaliště udržuje.</p>",
+      "html": "<p>Koupaliště Osek je otevřené od června do září, každý den od 9 do 19 hodin. Ráno mezi 5. a 9. hodinou platí zákaz koupání, protože se koupaliště udržuje.</p>",
       "rows": [
-        { "label": "Červen až září", "time": "denně 9 až 19 hodin", "icon": "sun" },
-        { "label": "Každé ráno", "time": "5 až 9 hodin zákaz koupání kvůli údržbě", "icon": "alert" },
-        { "label": "Mimo sezónu", "time": "koupaliště je zavřené", "icon": "temp" }
+        {
+          "label": "Červen až září",
+          "time": "denně 9 až 19 hodin",
+          "icon": "sun"
+        },
+        {
+          "label": "Každé ráno",
+          "time": "5 až 9 hodin zákaz koupání kvůli údržbě",
+          "icon": "alert"
+        },
+        {
+          "label": "Mimo sezónu",
+          "time": "koupaliště je zavřené",
+          "icon": "temp"
+        }
       ],
       "note": "Přesný začátek sezóny oznamuje město Osek na webu a na Facebooku."
     },
@@ -71,15 +195,40 @@
       "type": "facilities",
       "id": "areal",
       "nav": "Areál",
-      "h2": "Co na koupališti Osek a v okolí najdete",
-      "html": "<p>Koupaliště je součástí rekreační zóny na okraji Oseka. Hned vedle je autokemp, 3D bludiště v korunách stromů a adventure minigolf. Restaurace Hora stojí u hlavního vstupu do kempu.</p>",
+      "h2": "Přírodní koupaliště Osek a okolí",
+      "html": "<p>Koupaliště je součástí příjemné rekreační zóny na okraji Oseka. Hned vedle je autokemp, 3D bludiště v korunách stromů a adventure minigolf, takže o program na celý den máte postaráno. Restaurace Hora stojí u hlavního vstupu do kempu.</p>",
       "items": [
-        ["wave", "Přírodní koupaliště", "otevřené od roku 2018"],
-        ["tent", "Autocamp Osek", "hned vedle koupaliště, hosté mají slevu"],
-        ["sun", "3D bludiště a minigolf", "v těsné blízkosti koupaliště"],
-        ["cup", "Restaurace Hora", "u vstupu do autokempu"],
-        ["child", "Hřiště v kempu", "volejbal, antukový kurt, ping pong, dětské hřiště"],
-        ["alert", "Ranní údržba", "od 5 do 9 hodin se nekoupe", true]
+        [
+          "wave",
+          "Přírodní koupaliště",
+          "otevřené od roku 2018"
+        ],
+        [
+          "tent",
+          "Autocamp Osek",
+          "hned vedle koupaliště, hosté mají slevu"
+        ],
+        [
+          "sun",
+          "3D bludiště a minigolf",
+          "v těsné blízkosti koupaliště"
+        ],
+        [
+          "cup",
+          "Restaurace Hora",
+          "u vstupu do autokempu"
+        ],
+        [
+          "child",
+          "Hřiště v kempu",
+          "volejbal, antukový kurt, ping pong, dětské hřiště"
+        ],
+        [
+          "alert",
+          "Ranní údržba",
+          "od 5 do 9 hodin se nekoupe",
+          true
+        ]
       ]
     },
     {
@@ -87,19 +236,34 @@
       "id": "deti",
       "nav": "S dětmi",
       "h2": "Koupaliště Osek s dětmi",
-      "html": "<p>Osek je dobrý tip na rodinný výlet. Děti od 3 do 15 let platí 60 Kč, odpoledne od 17 hodin jen 40 Kč, a menší děti mají vstup zdarma. Po koupání můžete hned vedle do 3D bludiště nebo na minigolf. Velikost a hloubku bazénu ani pravidla pro psy provozovatel na webu neuvádí.</p>",
-      "points": ["děti do 3 let zdarma, do 15 let 60 Kč", "3D bludiště a minigolf hned vedle", "dětské hřiště v autokempu", "levnější vstup od 17 hodin"]
+      "html": "<p>Osek je ideální tip na rodinný výlet. Děti od 3 do 15 let platí 60 Kč, odpoledne od 17 hodin jen 40 Kč, a ti nejmenší mají vstup zdarma. Po koupání můžete hned vedle zabloudit ve 3D bludišti nebo si zahrát minigolf. Velikost a hloubku bazénu ani pravidla pro psy provozovatel na webu neuvádí.</p>",
+      "points": [
+        "děti do 3 let zdarma, do 15 let 60 Kč",
+        "3D bludiště a minigolf hned vedle",
+        "dětské hřiště v autokempu",
+        "levnější vstup od 17 hodin"
+      ]
     },
     {
       "type": "transport",
       "id": "doprava",
       "nav": "Doprava",
-      "h2": "Jak se na koupaliště Osek dostat",
-      "html": "<p>Koupaliště leží v rekreační zóně u Autocampu Osek na Nelsonské ulici, asi 10 km od Teplic a kousek od Duchcova. Nejsnazší je přijet autem.</p>",
+      "h2": "Jak se dostat na koupaliště Osek u Duchcova",
+      "html": "<p>Koupaliště leží v rekreační zóně u Autocampu Osek na Nelsonské ulici, asi 10 km od Teplic a kousek od Duchcova. Nejpohodlněji sem dojedete autem.</p>",
       "address": "Nelsonská, 417 05 Osek",
       "tabs": [
-        { "mode": "car", "label": "Autem", "lines": [], "text": "Navigujte na Autocamp Osek, Nelsonská 669. Koupaliště je hned vedle kempu." },
-        { "mode": "walk", "label": "Pěšky", "lines": [], "text": "Kolem koupaliště vede naučná stezka Přírodou a dějinami Oseka, koupání se dá spojit s procházkou ke klášteru nebo na hrad Osek." }
+        {
+          "mode": "car",
+          "label": "Autem",
+          "lines": [],
+          "text": "Navigujte na Autocamp Osek, Nelsonská 669. Koupaliště je hned vedle kempu."
+        },
+        {
+          "mode": "walk",
+          "label": "Pěšky",
+          "lines": [],
+          "text": "Kolem koupaliště vede naučná stezka Přírodou a dějinami Oseka, koupání se dá spojit s procházkou ke klášteru nebo na hrad Osek."
+        }
       ]
     },
     {
@@ -110,9 +274,18 @@
       "h2": "Historie koupaliště Osek",
       "html": "<p>Přírodní koupaliště v Oseku otevřelo své brány poprvé v roce 2018. Od roku 2024 ho provozují Služby města Oseka.</p>",
       "items": [
-        ["2018", "Přírodní koupaliště se otevírá a hygienici začínají sledovat vodu."],
-        ["2024", "Provoz přebírají Služby města Oseka."],
-        ["2026", "Sezóna od června do září, vstup pro dospělé 130 Kč."]
+        [
+          "2018",
+          "Přírodní koupaliště se otevírá a hygienici začínají sledovat vodu."
+        ],
+        [
+          "2024",
+          "Provoz přebírají Služby města Oseka."
+        ],
+        [
+          "2026",
+          "Sezóna od června do září, vstup pro dospělé 130 Kč."
+        ]
       ]
     },
     {
@@ -124,35 +297,100 @@
       "html": "<p>Obě místa jsou placená a hodí se pro rodiny. Osek je menší koupaliště s bludištěm a minigolfem vedle. Kamencové jezero v Chomutově je velké jezero s unikátní vodou, autokempem a zooparkem hned vedle.</p>",
       "other": "30219",
       "rows": [
-        ["Vstup pro dospělého", "130 Kč", "70 Kč"],
-        ["Od 17 hodin", "80 Kč", "50 Kč"],
-        ["Sezóna", "červen až září", "květen až září"],
-        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
-        ["Kemp", "Autocamp Osek vedle", "autokemp u jezera"],
-        ["Atrakce vedle", "3D bludiště, minigolf", "zoopark, adventure golf"]
+        [
+          "Vstup pro dospělého",
+          "130 Kč",
+          "70 Kč"
+        ],
+        [
+          "Od 17 hodin",
+          "80 Kč",
+          "50 Kč"
+        ],
+        [
+          "Sezóna",
+          "červen až září",
+          "květen až září"
+        ],
+        [
+          "Čistá voda za 5 let",
+          "{reliability} %",
+          "{otherReliability} %"
+        ],
+        [
+          "Kemp",
+          "Autocamp Osek vedle",
+          "autokemp u jezera"
+        ],
+        [
+          "Atrakce vedle",
+          "3D bludiště, minigolf",
+          "zoopark, adventure golf"
+        ]
       ]
     }
   ],
   "faq": [
-    ["Kolik stojí vstup na koupaliště Osek?", "Dospělý zaplatí za celý den 130 Kč, studenti a senioři 70 Kč a děti od 3 do 15 let 60 Kč. Od 17 hodin stojí vstup pro dospělé 80 Kč a děti do 3 let mají vstup zdarma."],
-    ["Jaká je otevírací doba koupaliště Osek?", "Od června do září denně od 9 do 19 hodin. Mezi 5. a 9. hodinou ranní je koupání zakázané kvůli údržbě."],
-    ["Jaká je kvalita vody na koupališti Osek?", "Při posledním odběru měla voda stupeň {lastQ}. Za pět let vyhovělo {reliability} % rozborů, horší výsledek přišel v létě 2024 a 2025."],
-    ["Dá se u koupaliště Osek kempovat?", "Ano, hned vedle je Autocamp Osek. Jeho hosté platí na koupališti za celý den jen 50 Kč."],
-    ["Co dělat v Oseku po koupání?", "Hned vedle koupaliště je 3D bludiště v korunách stromů a adventure minigolf. Ve městě stojí cisterciácký klášter a nad ním zřícenina hradu Osek."],
-    ["Kdo provozuje koupaliště Osek?", "Od roku 2024 Služby města Oseka. Skupiny se objednávají na telefonu 417 838 328."],
-    ["Platí permanentka FrýTajm na koupališti Osek?", "Ano, držitelé permanentní karty FrýTajm mají vstup na koupaliště zdarma."],
-    ["Kde je koupaliště Osek?", "V Oseku u Duchcova na Teplicku, hned vedle Autocampu Osek na Nelsonské ulici."]
+    [
+      "Kolik stojí vstup na koupaliště Osek?",
+      "Dospělý zaplatí za celý den 130 Kč, studenti a senioři 70 Kč a děti od 3 do 15 let 60 Kč. Od 17 hodin stojí vstup pro dospělé 80 Kč a děti do 3 let mají vstup zdarma."
+    ],
+    [
+      "Jaká je otevírací doba koupaliště Osek?",
+      "Od června do září denně od 9 do 19 hodin. Mezi 5. a 9. hodinou ranní je koupání zakázané kvůli údržbě."
+    ],
+    [
+      "Jaká je kvalita vody na koupališti Osek?",
+      "Při posledním odběru měla voda stupeň {lastQ}. Za pět let vyhovělo {reliability} % rozborů, horší výsledek přišel v létě 2024 a 2025."
+    ],
+    [
+      "Dá se u koupaliště Osek kempovat?",
+      "Ano, hned vedle je Autocamp Osek. Jeho hosté platí na koupališti za celý den jen 50 Kč."
+    ],
+    [
+      "Co dělat v Oseku po koupání?",
+      "Hned vedle koupaliště je 3D bludiště v korunách stromů a adventure minigolf. Ve městě stojí cisterciácký klášter a nad ním zřícenina hradu Osek."
+    ],
+    [
+      "Kdo provozuje koupaliště Osek?",
+      "Od roku 2024 Služby města Oseka. Skupiny se objednávají na telefonu 417 838 328."
+    ],
+    [
+      "Platí permanentka FrýTajm na koupališti Osek?",
+      "Ano, držitelé permanentní karty FrýTajm mají vstup na koupaliště zdarma."
+    ],
+    [
+      "Kde je koupaliště Osek?",
+      "V Oseku u Duchcova na Teplicku, hned vedle Autocampu Osek na Nelsonské ulici."
+    ]
   ],
   "schema": {
-    "address": { "streetAddress": "Nelsonská", "postalCode": "417 05", "addressLocality": "Osek", "addressRegion": "Ústecký kraj" },
+    "address": {
+      "streetAddress": "Nelsonská",
+      "postalCode": "417 05",
+      "addressLocality": "Osek",
+      "addressRegion": "Ústecký kraj"
+    },
     "telephone": "+420 417 838 328",
-    "sameAs": ["https://www.osek.cz/volny-cas/koupaliste/koupaliste", "https://www.facebook.com/mestoosek"],
+    "sameAs": [
+      "https://www.osek.cz/volny-cas/koupaliste/koupaliste",
+      "https://www.facebook.com/mestoosek"
+    ],
     "priceRange": "40 až 130 Kč",
     "operator": "Služby města Oseka"
   },
   "sources": [
-    { "nazev": "Město Osek: koupaliště", "url": "https://www.osek.cz/volny-cas/koupaliste/koupaliste" },
-    { "nazev": "FrýTajm Osek: koupaliště", "url": "https://www.frytajmosek.cz/sport/koupaliste" },
-    { "nazev": "Autocamp Osek", "url": "https://www.autocamposek.cz/" }
+    {
+      "nazev": "Město Osek: koupaliště",
+      "url": "https://www.osek.cz/volny-cas/koupaliste/koupaliste"
+    },
+    {
+      "nazev": "FrýTajm Osek: koupaliště",
+      "url": "https://www.frytajmosek.cz/sport/koupaliste"
+    },
+    {
+      "nazev": "Autocamp Osek",
+      "url": "https://www.autocamposek.cz/"
+    }
   ]
 }
