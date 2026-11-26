@@ -186,3 +186,44 @@ Po zápisu doplňků spustit `npm run fotky` (stáhne ručně zvolené fotky) a 
 - [ ] FAQ 4–6 otázek, odpovědi s fakty
 - [ ] Interní odkazy na všechna místa a relevantní okresy, žádné rozbité odkazy
 - [ ] Build bez chyb, stránka zkontrolovaná na mobilu
+
+## 11. Detail koupaliště (šablona místa) a rychlý režim
+
+Detaily míst mají vlastní šablonu: `data/obsah/mista/{slug}.json`, vykresluje `src/place.mjs`.
+Vzory: `chlumecky-rybnik.json` (volný břeh), `jezero-milada.json`, `jezero-most.json` (velká jezera),
+`koupaliste-lhotka.json` (placený areál s ceníkem a otevírací dobou), `seberak.json` (sinice).
+
+**Rychlý režim (výchozí od 11/2026):** uživatel pošle pro dávku 3 až 5 míst export klíčových slov (CSV),
+screenshoty SERP a našeptávače, PAA a odkazy na Otterly. Návrh se neposílá ke schválení:
+1. Paralelně spustit rešerši (jeden web-fetch agent na místo s konkrétními URL: web provozovatele a jeho ceník,
+   provozní/návštěvní řád, Wikipedie, Kudy z nudy, profil MZe, stránka KHS). Otterly a IDOS číst v prohlížeči.
+2. Rozbory vždy z `data/raw/mzcr-hodnoceni.json` (počet rozborů, stupně po letech, nejhorší výsledek).
+3. Fotku z Commons prohlédnout (náhled 800 px), ověřit souřadnice nebo popis, vybrat tu, kde je vidět voda a pláž.
+4. Postavit všechny stránky, ověřit build, desktop i mobil (žádný horizontální scroll), nasadit jedním commitem.
+5. Uživateli poslat přehled: URL, title, description, H1, H2 a seznam neověřených údajů. Opravy pak přijdou najednou.
+
+**URL:** krátká podle hlavní fráze z CSV (`/koupaliste/jezero-matylda/` místo `vn-vrbensky-kemp-matylda`),
+starý slug do `oldSlugs` (301). Opravit všechny interní odkazy (`grep -rn starý-slug data/`).
+
+**Metadata:** title ≤ 60 znaků, hlavní fráze na začátku, obě varianty názvu, pokud mají hledanost
+(„Jezero Most (Mostecké jezero): …“). Description 130 až 155 znaků bez „Vyberte si.“ a podobných vycpávek.
+
+**Struktura sekcí (podle typu místa):** quality (vždy první u volných vod), pláže nebo areál (cards / facilities),
+ceník a otevírací doba (prices, hours) u placených areálů, pravidla „co se smí a nesmí“ (cards, druhá karta `negative`),
+pes, děti (kids), okruh nebo aktivity, doprava (transport s linkami ověřenými v IDOS), kemp a ubytování, historie (story),
+srovnání s podobným místem (versus). FAQ 8 až 11 otázek, přednostně PAA a dotazy z Otterly přeložené do češtiny.
+
+**KPI karty se čtou jako věta:** hodnota + jednotka + popisek navazují („**0 Kč** stojí vstup i parkování“,
+„**asi 11 ha** má plocha Nového rybníka“, „**linka 81 MHD** jezdí z Hlavního nádraží v Ústí“).
+U `lastq` a `quality` použít `label` („kvality vody naměřili hygienici {date}“, „rozborů za 5 let vyhovělo“).
+
+**Styl uživatele (z jeho oprav, dodržovat od prvního návrhu):**
+- Krátké věty. Dlouhé souvětí s čárkami a vsuvkou rozdělit na dvě nebo tři věty.
+- Plné tvary míst: „v Ústeckém kraji“, ne „v kraji“; „Chlumecký rybník vznikl…“, ne „Rybník vznikl…“.
+- V úvodu nejdřív přímá odpověď („V Chlumeckém rybníku se lze koupat zdarma.“), pak kde to je, pak fakta.
+- Žádné zbytečné upřesnění, které je jasné z kontextu („mějte pořád na očích“, ne „mějte ve vodě pořád na očích“).
+- „stanovuje“, „nachází se“, „neočekávejte“, „buďte ohleduplní“; zdvořilé vykání s jemným doporučením.
+- Ve dvojicích nadpisů střídat názvy („Mostecké jezero s dětmi“ vedle „Jezero Most se psem“).
+- Nepřidávat rozcestníky na jiná místa stejného jména, pokud o to uživatel nežádá (vyhodit, nechat jen FAQ).
+- Gramatické chyby v textu uživatele opravit a v odpovědi na to krátce upozornit.
+- Neověřené údaje psát s původem („podle webu místních“, „náš odhad podle délky“), nikdy jako jistotu.

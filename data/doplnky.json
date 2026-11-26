@@ -136,6 +136,57 @@
     "mhd": "Autobus z Prahy-Smíchova do Křečovic",
     "parking": "Parkoviště u rekreačního areálu"
   },
+  "30120": {
+    "overeno": true,
+    "overenoDatum": "2026-11-26",
+    "slug": "jezero-barbora",
+    "oldSlugs": [
+      "zbytkova-jama-dolu-barbora"
+    ],
+    "displayName": "Jezero Barbora",
+    "seoTitle": "Jezero Barbora u Teplic: vstupné, hloubka a koupání",
+    "seoDescription": "Jezero Barbora u Teplic vzniklo v zatopeném dole. Má hloubku až 60 m, průzračnou vodu a dvě písčité pláže. Vstup 80 Kč, sezóna od června do září.",
+    "description": "Jezero Barbora u Oldřichova vzniklo v 70. letech zatopením hnědouhelného lomu. Má asi 63 ha, hloubku až 60 m, dvě písčité pláže a kemp. V sezóně se platí vstup 80 Kč.",
+    "photo": "File:Oldřichov (Ullersdorf) u Duchcova - jezero Barbora (1).jpg",
+    "photoAlt": "Hladina jezera Barbora u Oldřichova s rákosím na břehu",
+    "nameLoc": "na jezeře Barbora",
+    "fee": "80 Kč",
+    "depth": "až 60 m"
+  },
+  "30122": {
+    "overeno": true,
+    "overenoDatum": "2026-11-26",
+    "slug": "jezero-benedikt",
+    "oldSlugs": [
+      "zbytkova-jama-dolu-benedikt"
+    ],
+    "displayName": "Jezero Benedikt",
+    "seoTitle": "Jezero Benedikt v Mostě: koupání, areál a parkování",
+    "seoDescription": "Jezero Benedikt v Mostě je koupaliště v zatopeném lomu s písčitou pláží, hřišti, in-line dráhou a restaurací. Areál je otevřený celý rok, jezdí sem bus 25.",
+    "description": "Benedikt je rekreační areál na okraji Mostu se zatopeným lomem, písčitou pláží, hřišti, in-line dráhou a restaurací. Voda má téměř vždy nejlepší stupeň kvality.",
+    "photo": "File:Most Benedikt 03.jpg",
+    "photoAlt": "Areál Benedikt v Mostě s jezerem v zeleni a Krušnými horami v pozadí",
+    "nameLoc": "na Benediktu",
+    "web": "https://www.tsmost.cz/sluzby/benedikt"
+  },
+  "30123": {
+    "overeno": true,
+    "overenoDatum": "2026-11-26",
+    "slug": "jezero-matylda",
+    "oldSlugs": [
+      "vn-vrbensky-kemp-matylda"
+    ],
+    "displayName": "Jezero Matylda",
+    "seoTitle": "Jezero Matylda: koupání zdarma, kemp a in-line okruh 4 km",
+    "seoDescription": "Jezero Matylda v Mostě má vstup zdarma celý rok, teplou mělkou vodu a 4km asfaltový okruh pro brusle. Kemp od 100 Kč za noc, paddleboardy i šlapadla.",
+    "description": "Jezero Matylda (vodní nádrž Vrbenský) v Mostě-Souši je volně přístupné celý rok. Má 38,7 ha, hloubku do 4 m, kemp a asfaltový okruh dlouhý 4 km pro brusle a kola.",
+    "photo": "File:Nádrž Matylda.JPG",
+    "photoAlt": "Jezero Matylda v Mostě z výšky, za ním Krušné hory",
+    "nameLoc": "na jezeře Matylda",
+    "fee": null,
+    "depth": "do 4 m",
+    "web": "https://www.matyldamost.cz/"
+  },
   "30140": {
     "overeno": false,
     "description": "Největší rybník Vysočiny v CHKO Žďárské vrchy. Písčité pláže, rašelinné okolí a typická tmavší voda.",
@@ -262,6 +313,19 @@
     "season": "červen–srpen",
     "mhd": "Autobus z Ostravy do Hlučína",
     "parking": "Placené parkoviště u areálu"
+  },
+  "30219": {
+    "overeno": true,
+    "overenoDatum": "2026-11-26",
+    "seoTitle": "Kamencové jezero: vstupné, otevírací doba a autokemp",
+    "seoDescription": "Kamencové jezero v Chomutově má kyselou vodu bez ryb i sinic a teplou mělčinu pro děti. Vstup 70 Kč, sezóna od května do září, u vody autokemp s chatkami.",
+    "description": "Kamencové jezero v Chomutově má kvůli kamenci kyselou vodu, ve které nežijí ryby ani sinice. Je mělké, rychle se prohřeje a u vody je autokemp s chatkami. Dospělý zaplatí 70 Kč za den.",
+    "photoAlt": "Kamencové jezero v Chomutově s plážemi a stromy na břehu",
+    "nameLoc": "na Kamencovém jezeře",
+    "fee": "70 Kč",
+    "dog": false,
+    "depth": "do 4 m",
+    "web": "https://kamencovejezero.cz/"
   },
   "30238": {
     "displayName": "Hostivařská přehrada",
@@ -613,6 +677,21 @@
     ],
     "nameLoc": "na koupališti Lhotka",
     "dog": false
+  },
+  "1032501": {
+    "overeno": true,
+    "overenoDatum": "2026-11-26",
+    "slug": "koupaliste-osek",
+    "oldSlugs": [
+      "prirodni-koupaliste-osek"
+    ],
+    "displayName": "Koupaliště Osek",
+    "seoTitle": "Koupaliště Osek: vstupné, otevírací doba a kemp vedle",
+    "seoDescription": "Přírodní koupaliště Osek u Duchcova je otevřené od června do září, denně 9 až 19 hodin. Vstup 130 Kč, od 17 hodin 80 Kč. Hned vedle je kemp i minigolf.",
+    "description": "Přírodní koupaliště Osek u Duchcova je otevřené od června do září, denně od 9 do 19 hodin. Vedle je autokemp, 3D bludiště a minigolf. Dospělý zaplatí za den 130 Kč.",
+    "nameLoc": "na koupališti Osek",
+    "fee": "130 Kč",
+    "web": "https://www.osek.cz/volny-cas/koupaliste/koupaliste"
   },
   "1047853": {
     "displayName": "Koupaliště Šeberák",

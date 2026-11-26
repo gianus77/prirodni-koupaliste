@@ -38,14 +38,14 @@
           "text": "Jezero o rozloze 309 ha leží na místě starého Mostu, který ustoupil těžbě uhlí. Veřejnosti se otevřelo v září 2020, nejhlubší místo má 71 m. Jezdí sem městský autobus 16 a psi mají vlastní pláže."
         },
         {
-          "slug": "zbytkova-jama-dolu-barbora",
+          "slug": "jezero-barbora",
           "title": "Jezero Barbora",
-          "fee": "asi 50 Kč",
+          "fee": "80 Kč",
           "typeLabel": "jezero po dole",
           "text": "Zatopený hnědouhelný důl u Oldřichova nedaleko Teplic s hlavní a Australskou pláží. U vody je kemp a parkoviště u hlavní pláže je placené a v létě se rychle plní."
         },
         {
-          "slug": "zbytkova-jama-dolu-benedikt",
+          "slug": "jezero-benedikt",
           "title": "Benedikt",
           "fee": "na webu neuvedeno",
           "typeLabel": "jezero po dole",
@@ -54,11 +54,11 @@
         {
           "slug": "kamencove-jezero",
           "title": "Kamencové jezero",
-          "fee": "asi 50 Kč",
-          "text": "Jezero v Chomutově má vodu s vysokým obsahem kamence, takže v ní nežijí ryby ani sinice a rychle se prohřeje. Koupe se z písečné pláže, hned vedle je Podkrušnohorský zoopark. Sezóna začíná v květnu."
+          "fee": "70 Kč",
+          "text": "Jezero v Chomutově má vodu s vysokým obsahem kamence, takže v ní nežijí ryby ani sinice a rychle se prohřeje. Koupe se z travnaté i písčité pláže, hned vedle je Zoopark Chomutov. Sezóna trvá od května do září."
         },
         {
-          "slug": "vn-vrbensky-kemp-matylda",
+          "slug": "jezero-matylda",
           "title": "Matylda u Mostu",
           "fee": "zdarma",
           "typeLabel": "vodní nádrž",
@@ -86,9 +86,9 @@
           "text": "Koupání u kempu poblíž hráze Nechranické přehrady. Parkovat se dá u hráze a v kempech, přírodní pláže jsou i na jižním břehu u Vikletic."
         },
         {
-          "slug": "prirodni-koupaliste-osek",
+          "slug": "koupaliste-osek",
           "title": "Přírodní koupaliště Osek",
-          "fee": "na webu neuvedeno",
+          "fee": "130 Kč",
           "text": "Koupaliště na Oseckém rybníku pod Krušnými horami, hned vedle autokempu Osek. Hygienici ho sledují od roku 2018 a v létě 2026 měla voda vždy stupeň 1."
         },
         {
@@ -140,20 +140,20 @@
           "jezero-milada",
           "jezero-most",
           [
-            "zbytkova-jama-dolu-barbora",
+            "jezero-barbora",
             "Barbora"
           ],
           [
-            "zbytkova-jama-dolu-benedikt",
+            "jezero-benedikt",
             "Benedikt"
           ],
           "kamencove-jezero",
           [
-            "vn-vrbensky-kemp-matylda",
+            "jezero-matylda",
             "Matylda"
           ],
           [
-            "prirodni-koupaliste-osek",
+            "koupaliste-osek",
             "Osek"
           ],
           [
@@ -214,7 +214,7 @@
             "u Ústí nad Labem"
           ],
           [
-            "vn-vrbensky-kemp-matylda",
+            "jezero-matylda",
             "u autodromu Most"
           ],
           [
@@ -273,8 +273,8 @@
             "paw"
           ],
           [
-            "zbytkova-jama-dolu-barbora",
-            "samostatná psí pláž",
+            "jezero-matylda",
+            "psi smějí do kempu zdarma",
             "paw"
           ],
           [
@@ -289,7 +289,7 @@
           ]
         ]
       },
-      "html": "<p>Se psem se v Ústeckém kraji vykoupete líp než v Praze. Jezero Most má pro pejskaře vlastní pláže a na Barboře i Chmelaři najdete pláž, kam psi smějí.</p><p>Na Miladě platí na hlavní, Trmické a Roudnické pláži zákaz psů, výjimku mají jen asistenční psi. Do areálu Kamencového jezera psi nesmějí. Pravidla se mohou změnit, proto si je před cestou ověřte u provozovatele.</p>"
+      "html": "<p>Se psem se v Ústeckém kraji vykoupete líp než v Praze. Jezero Most má pro pejskaře vlastní pláže a u Chmelaře najdete pláž, kam psi smějí. Do kempu u jezera Matylda smějí psi zdarma.</p><p>Na Miladě platí na hlavní, Trmické a Roudnické pláži zákaz psů, výjimku mají jen asistenční psi. Do areálu Kamencového jezera psi nesmějí. Pravidla se mohou změnit, proto si je před cestou ověřte u provozovatele.</p>"
     },
     {
       "type": "transit",
@@ -350,11 +350,11 @@
           "Píšťany u Lovosic"
         ],
         [
-          "zbytkova-jama-dolu-barbora",
+          "jezero-barbora",
           "Oldřichov u Teplic"
         ],
         [
-          "prirodni-koupaliste-osek",
+          "koupaliste-osek",
           "Osek u Teplic"
         ]
       ],
@@ -380,7 +380,7 @@
     ],
     [
       "Kde se v Ústeckém kraji můžu koupat se psem?",
-      "Jezero Most má pro psy vlastní pláže, psí pláž najdete i na Barboře a u Chmelaře. Na hlavní, Trmické a Roudnické pláži Milady psi nesmějí, do areálu Kamencového jezera také ne."
+      "Jezero Most má pro psy vlastní pláže a psí pláž najdete i u Chmelaře. Na hlavní, Trmické a Roudnické pláži Milady psi nesmějí, do areálu Kamencového jezera také ne."
     ],
     [
       "Je na jezeře Milada vstup zdarma?",

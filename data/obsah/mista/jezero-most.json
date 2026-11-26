@@ -100,7 +100,7 @@
       "nav": "Okruh",
       "icon": "bike",
       "h2": "Okruh kolem jezera Most: zhruba 9 km",
-      "html": "<p>Kolem jezera vede okruh dlouhý zhruba 9 km, zpevněný asfaltovým recyklátem. Pěšky ho obejdete asi za 2 hodiny (náš odhad podle délky), na kole zhruba za půl hodiny. Cesta je ale úzká a v létě rušná, na brusle se proto víc hodí okruh u nedaleké <a href=\"/koupaliste/vn-vrbensky-kemp-matylda/\">Matyldy</a>.</p>",
+      "html": "<p>Kolem jezera vede okruh dlouhý zhruba 9 km, zpevněný asfaltovým recyklátem. Pěšky ho obejdete asi za 2 hodiny (náš odhad podle délky), na kole zhruba za půl hodiny. Cesta je ale úzká a v létě rušná, na brusle se proto víc hodí okruh u nedaleké <a href=\"/koupaliste/jezero-matylda/\">Matyldy</a>.</p>",
       "stats": [["9 km", "okruh kolem jezera"], ["2,5 km", "naučná stezka"], ["399 m", "vrch Hněvín nad jezerem"], ["251 ha", "ptačí park"]],
       "cards": [
         { "icon": "leaf", "title": "Naučná stezka", "text": "Stezka na jižních svazích ukazuje, jak se jezero napouštělo.", "points": ["délka 2,5 km", "výhled na jezero a Hněvín"] },
