@@ -87,7 +87,7 @@ export function loadSites() {
     pts.sort((a, b) => a.id - b.id);
     // doplňky jsou klíčované oficiálním ID prvního odběrového bodu (stabilní i při změně názvu)
     const extra = pts.map((p) => extras[p.id]).find(Boolean) || null;
-    const name = extra?.name || cap(groupName(pts.map((p) => p.title)));
+    const name = extra?.name || cap(groupName(pts.map((p) => p.title))).replace(/ [-–] /g, ', ');
     let slug = extra?.slug || slugify(name);
     if (usedSlugs.has(slug)) slug += '-' + slugify(pts[0].district);
     usedSlugs.add(slug);
@@ -95,7 +95,7 @@ export function loadSites() {
     const points = pts.map((p) => {
       const h = byPlace.get(p.id) || [];
       const last = h[h.length - 1] || null;
-      return { id: p.id, title: cap(p.title.trim().replace(/\s+/g, ' ')), lat: p.lat, lng: p.lng, last };
+      return { id: p.id, title: cap(p.title.trim().replace(/\s+/g, ' ').replace(/ [-–] /g, ', ')), lat: p.lat, lng: p.lng, last };
     });
     // poslední výsledek místa = nejhorší z posledních měření bodů v aktuální sezóně
     const current = points.map((p) => p.last).filter((l) => l && +l.date.slice(0, 4) === season);

@@ -1,0 +1,160 @@
+{
+  "id": 249253,
+  "h1": "Biotop Bohuslavice u Kyjova: přírodní koupaliště bez chloru",
+  "eyebrow": "Koupací biotop · Bohuslavice u Kyjova, okres Hodonín",
+  "weatherWhere": "v Bohuslavicích",
+  "faqName": "biotopu Bohuslavice",
+  "nearbyH2": "Další koupání na Slovácku a v okolí Kyjova",
+  "lead": "Biotop Bohuslavice je přírodní koupaliště bez chloru asi 5 km od Kyjova. Vodu tu čistí rostliny v laguně ve tvaru potoka, plavci mají hloubku až 2,85 m a nejmenší brouzdaliště. Dospělý zaplatí za den 50 Kč, po 19. hodině jen 30 Kč. Voda dostává od hygieniků téměř vždy nejlepší známku.",
+  "updated": "2026-11-27",
+  "keywords": {
+    "primary": "biotop Bohuslavice",
+    "secondary": ["biotop Bohuslavice u Kyjova", "biotop Kyjov", "biotop Bohuslavice cena", "biotop Bohuslavice otevírací doba", "přírodní koupací biotop Bohuslavice", "koupací biotop Bohuslavice", "biotop Bohuslavice Kyjov"]
+  },
+  "kpis": [
+    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
+    { "kind": "status" },
+    { "icon": "ticket", "value": "50", "unit": "Kč", "label": "zaplatí dospělý za den, po 19 hodině 30 Kč", "href": "#cenik" },
+    { "icon": "depth", "value": "2,85", "pre": "až", "unit": "m", "label": "je hloubka pro plavce", "href": "#biotop" },
+    { "kind": "quality", "label": "rozborů za 5 let vyhovělo" }
+  ],
+  "status": {
+    "pool": [
+      { "from": "2026-06-18", "to": "2026-06-30", "days": { "1": ["13:00", "20:00"], "2": ["13:00", "20:00"], "3": ["13:00", "20:00"], "4": ["13:00", "20:00"], "5": ["13:00", "20:00"], "6": ["10:00", "20:00"], "0": ["10:00", "20:00"] } },
+      { "from": "2026-07-01", "to": "2026-07-31", "open": "10:00", "close": "21:00" },
+      { "from": "2026-08-01", "to": "2026-08-31", "open": "10:00", "close": "20:00" }
+    ],
+    "poolSeasonEnd": "2026-08-31",
+    "offText": "Biotop je otevřený v létě, sezóna 2026 začala 18. června."
+  },
+  "links": [
+    { "icon": "ticket", "label": "Ceník a otevírací doba", "sub": "Technické služby Kyjov", "url": "https://www.tskyjov.cz/sprava-biotopu-bohuslavice/" },
+    { "icon": "flask", "label": "Rozbory vody", "sub": "KHS Jihomoravského kraje", "url": "https://www.khsbrno.cz/index.php?stav_menu=koupaliste_bohuslavice" },
+    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=Biotop+Bohuslavice+Kyjov" }
+  ],
+  "sections": [
+    {
+      "type": "prices",
+      "id": "cenik",
+      "nav": "Ceník",
+      "icon": "ticket",
+      "h2": "Biotop Bohuslavice: cena vstupného",
+      "html": "<p>Koupání v Bohuslavicích vyjde levně. Dospělý zaplatí za celý den 50 Kč, děti od 6 do 15 let a studenti 25 Kč a rodina 100 Kč. Po 19. hodině je vstup ještě levnější a děti do 6 let i držitelé průkazu ZTP/P mají vstup zdarma.</p>",
+      "tabs": [
+        { "label": "Celý den", "cols": ["Kdo", "Cena"], "rows": [["Dospělý", "50 Kč"], ["Dítě 6 až 15 let, student", "25 Kč"], ["Rodina (2 + 2 nebo 1 + 3)", "100 Kč"], ["Dítě do 6 let, ZTP/P", "zdarma"]] },
+        { "label": "Po 19 hodině", "cols": ["Kdo", "Cena"], "rows": [["Dospělý", "30 Kč"], ["Dítě, student", "15 Kč"], ["Rodina", "50 Kč"]] },
+        { "label": "Permanentka", "cols": ["Kdo", "Na sezónu"], "rows": [["Dospělý", "800 Kč"], ["Dítě, student", "400 Kč"]] }
+      ],
+      "source": "Ceník podle <a href=\"https://www.tskyjov.cz/sprava-biotopu-bohuslavice/\" target=\"_blank\" rel=\"noopener\">Technických služeb Kyjov</a>."
+    },
+    {
+      "type": "hours",
+      "id": "oteviraci-doba",
+      "nav": "Otevírací doba",
+      "h2": "Biotop Bohuslavice: otevírací doba",
+      "html": "<p>Biotop je otevřený v létě, sezóna 2026 začala 18. června. V červnu se ve všední dny otevírá až ve 13 hodin, v červenci je otevřeno každý den do 21 hodin. Aktuální změny kvůli počasí oznamují Technické služby Kyjov na Facebooku.</p>",
+      "rows": [
+        { "label": "Červen", "time": "po až pá 13 až 20, so a ne 10 až 20 hodin", "icon": "leaf" },
+        { "label": "Červenec", "time": "denně 10 až 21 hodin", "icon": "sun" },
+        { "label": "Srpen", "time": "denně 10 až 20 hodin", "icon": "sun" }
+      ],
+      "note": "Provozovatel: Technické služby Kyjov, telefon 518 697 437 (všední dny 7.00 až 15.30)."
+    },
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Kvalita vody v biotopu Bohuslavice",
+      "html": "<p>Hygienici sledují biotop od roku {firstYear}. {seasonVerdict} Ze 101 rozborů dostala voda 96krát nejlepší stupeň 1. Za posledních pět sezón vyhovělo {reliability} % rozborů, takže se tu koupete v opravdu čisté vodě.</p>",
+      "temp": "<p><b>Teplotu vody</b> provozovatel nezveřejňuje. Aktuální stav vody najdete v rozborech hygieniků.</p>"
+    },
+    {
+      "type": "howitworks",
+      "id": "biotop",
+      "nav": "Biotop",
+      "h2": "Jak funguje koupací biotop Bohuslavice",
+      "html": "<p>Voda v Bohuslavicích se nečistí chlorem, ale vodními rostlinami a mikroorganismy v laguně ve tvaru potoka dlouhé asi 80 m. Takové koupání je šetrné k pokožce i očím a ocení ho i alergici. Koupací plocha má podle hygieniků 405 m², podle provozovatele 25 × 20 m.</p>",
+      "diagram": { "a": ["Koupací plocha", "až 2,85 m, brouzdaliště 0,4 m"], "b": ["Čisticí laguna", "ve tvaru potoka, asi 80 m"] },
+      "steps": [
+        ["drop", "Koupací plocha", "plavci až 2,85 m"],
+        ["leaf", "Laguna ve tvaru potoka", "rostliny čistí vodu"],
+        ["flask", "Bez chemie", "žádný chlor"]
+      ]
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi",
+      "h2": "Biotop Bohuslavice s dětmi",
+      "html": "<p>Pro rodiny jsou Bohuslavice výborný tip. Brouzdaliště má hloubku do 40 cm a pozvolný vstup, na suchu čeká dětské hřiště se skluzavkou. Děti do 6 let mají vstup zdarma a rodina zaplatí za celý den jen 100 Kč. Část pro plavce je ale hluboká až 2,85 m.</p>",
+      "depth": [["0,4 m", "brouzdaliště", 14], ["2,85 m", "plavci", 100]],
+      "points": ["brouzdaliště s pozvolným vstupem", "dětské hřiště a skluzavka", "děti do 6 let zdarma", "rodinné vstupné 100 Kč"]
+    },
+    {
+      "type": "facilities",
+      "id": "areal",
+      "nav": "Areál",
+      "h2": "Co v areálu biotopu Bohuslavice najdete",
+      "html": "<p>Areál biotopu leží v severozápadní části obce Bohuslavice, asi 5 km severně od Kyjova. Nahradil staré letní koupaliště, které tu dlouho chátralo. Kapacita je zhruba 150 lidí.</p>",
+      "items": [
+        ["cup", "Bufet", "občerstvení v sezóně"],
+        ["shower", "Šatny, WC a sprchy", "venkovní sprchy"],
+        ["child", "Dětské hřiště", "se skluzavkou"],
+        ["sun", "Hry", "závěsné kuželky a stolní tenis"],
+        ["bike", "Stojany na kola", "u vstupu"]
+      ]
+    },
+    {
+      "type": "story",
+      "id": "historie",
+      "nav": "Historie",
+      "icon": "calendar",
+      "h2": "Biotop Bohuslavice: jak vznikl",
+      "html": "<p>Na místě biotopu dřív stálo letní koupaliště, které bylo dlouho zavřené a chátralo. Stavba biotopu stála skoro 7 milionů korun a zhruba 70 % pokryly evropské peníze. Šlo o čtvrtý koupací biotop v Jihomoravském kraji.</p>",
+      "items": [
+        ["2009", "Na podzim začíná stavba biotopu místo starého koupaliště."],
+        ["2010", "V polovině června přicházejí první návštěvníci."],
+        ["2012", "Hygienici začínají pravidelně sledovat kvalitu vody."],
+        ["2026", "Sezóna začíná 18. června, provoz zajišťují Technické služby Kyjov."]
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Bohuslavice, nebo Bantice",
+      "icon": "wave",
+      "h2": "Biotop Bohuslavice, nebo biotop Bantice?",
+      "html": "<p>Oba biotopy jsou malá vesnická koupaliště bez chloru s výbornou vodou a nízkým vstupným. Bohuslavice mají hlubší část pro plavce a večer levnější vstup, Bantice u Znojma zase neplaveckou část se schody a víceúčelové hřiště.</p>",
+      "other": "249251",
+      "rows": [
+        ["Vstup pro dospělého", "50 Kč", "60 Kč"],
+        ["Hloubka pro plavce", "až 2,85 m", "1,6 m"],
+        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
+        ["Levnější vstup", "po 19 hodině 30 Kč", "po 17 hodině 50 Kč"],
+        ["Odkud", "5 km od Kyjova", "12 km od Znojma"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kolik stojí vstup do biotopu Bohuslavice?", "Dospělý zaplatí za celý den 50 Kč, děti od 6 do 15 let a studenti 25 Kč, rodina 100 Kč. Po 19. hodině stojí vstup 30 Kč, děti 15 Kč a rodina 50 Kč."],
+    ["Jaká je otevírací doba biotopu Bohuslavice?", "V červnu ve všední dny od 13 do 20 hodin a o víkendu od 10 do 20 hodin, v červenci denně od 10 do 21 hodin a v srpnu od 10 do 20 hodin."],
+    ["Jak funguje čištění vody v biotopu Bohuslavice?", "Vodu čistí vodní rostliny a mikroorganismy v laguně ve tvaru potoka, chlor ani jiná chemie se nepoužívá."],
+    ["Je biotop Bohuslavice vhodný pro alergiky?", "Ano, voda je bez chloru a chemie, takže je šetrná k pokožce i očím."],
+    ["Jaká je kvalita vody v biotopu Bohuslavice?", "Výborná. Při posledním odběru měla voda stupeň {lastQ} a ze 101 rozborů dostala 96krát nejlepší stupeň 1."],
+    ["Jak hluboký je biotop Bohuslavice?", "Část pro plavce má hloubku až 2,85 m, brouzdaliště do 40 cm."],
+    ["Je biotop Bohuslavice vhodný pro děti?", "Ano, je tu brouzdaliště s pozvolným vstupem, dětské hřiště se skluzavkou a děti do 6 let mají vstup zdarma."],
+    ["Kde leží biotop Bohuslavice?", "V severozápadní části obce Bohuslavice u Kyjova, asi 5 km severně od Kyjova v okrese Hodonín."]
+  ],
+  "schema": {
+    "address": { "addressLocality": "Bohuslavice u Kyjova", "addressRegion": "Jihomoravský kraj" },
+    "telephone": "+420 518 697 437",
+    "sameAs": ["https://www.tskyjov.cz/sprava-biotopu-bohuslavice/"],
+    "priceRange": "15 až 100 Kč",
+    "operator": "Technické služby Kyjov, příspěvková organizace"
+  },
+  "sources": [
+    { "nazev": "Technické služby Kyjov: správa biotopu Bohuslavice", "url": "https://www.tskyjov.cz/sprava-biotopu-bohuslavice/" },
+    { "nazev": "KHS Jihomoravského kraje: biotop Bohuslavice", "url": "https://www.khsbrno.cz/index.php?stav_menu=koupaliste_bohuslavice" },
+    { "nazev": "ČT24: V Kyjově dokončili biokoupaliště (2010)", "url": "https://ct24.ceskatelevize.cz/clanek/archiv/v-kyjove-dokoncili-biokoupaliste-uz-ctvrte-v-kraji-249371" }
+  ]
+}

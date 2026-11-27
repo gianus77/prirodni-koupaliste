@@ -1,0 +1,168 @@
+{
+  "id": 39916,
+  "h1": "Koupaliště Luleč U Libuše: koupání v zatopeném lomu u Vyškova",
+  "eyebrow": "Přírodní koupaliště v lomu · Luleč, okres Vyškov",
+  "weatherWhere": "v Lulči",
+  "faqName": "koupališti Luleč",
+  "nearbyH2": "Další koupání v okolí Vyškova a Brna",
+  "lead": "Koupaliště Luleč, kterému místní říkají U Libuše, je zatopený kamenolom 7 km od Vyškova s průzračnou vodou hlubokou až 14 m. Na koupání se tu chodí už od roku 1939 a dodnes tu funguje legendární žulová skluzavka, dva skokanské můstky a brouzdaliště pro nejmenší. Dospělý zaplatí za den 100 Kč a voda dostává od hygieniků skoro vždy nejlepší známku.",
+  "updated": "2026-11-27",
+  "keywords": {
+    "primary": "koupaliště Luleč",
+    "secondary": ["Luleč koupaliště", "koupaliště U Libuše Luleč", "koupaliště Luleč otevírací doba", "koupaliště Luleč teplota vody", "lom Luleč koupaliště", "Luleč koupání", "Luleč koupaliště ceník", "koupaliště Luleč historie", "koupaliště Luleč parkování"]
+  },
+  "kpis": [
+    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
+    { "kind": "quality", "label": "rozborů za 5 let vyhovělo" },
+    { "icon": "ticket", "value": "100", "unit": "Kč", "label": "zaplatí dospělý za celý den, od 16 hodin 60 Kč", "href": "#cenik" },
+    { "icon": "depth", "value": "14", "pre": "až", "unit": "m", "label": "je hluboký zatopený lom", "href": "#areal" },
+    { "icon": "calendar", "value": "1939", "pre": "od", "unit": "", "label": "se tu koupe", "href": "#historie" }
+  ],
+  "status": {
+    "pool": [
+      { "from": "2026-06-01", "to": "2026-08-31", "open": "08:00", "close": "20:00" }
+    ],
+    "poolSeasonEnd": "2026-08-31",
+    "offText": "Koupaliště je otevřené v létě, denně od 8 do 20 hodin. Začátek sezóny oznamuje obec Luleč."
+  },
+  "links": [
+    { "icon": "ticket", "label": "Ceník 2026", "sub": "web koupaliště U Libuše", "url": "https://www.ulibuse.info/cenik/" },
+    { "icon": "flask", "label": "Rozbory vody", "sub": "KHS Jihomoravského kraje", "url": "https://www.khsbrno.cz/index.php?stav_menu=koupaliste_lulec" },
+    { "icon": "list", "label": "Historie koupaliště", "sub": "od lomu po plovárnu", "url": "https://www.ulibuse.info/o-nas/" },
+    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=Koupali%C5%A1t%C4%9B+U+Libu%C5%A1e+Lule%C4%8D" }
+  ],
+  "sections": [
+    {
+      "type": "prices",
+      "id": "cenik",
+      "nav": "Ceník",
+      "icon": "ticket",
+      "h2": "Luleč koupaliště: ceník 2026",
+      "html": "<p>Celý den U Libuše stojí dospělého 100 Kč, děti od 6 do 15 let a senioři od 60 let zaplatí 60 Kč. Rodina se vejde do 240 Kč. Kdo přijde až po 16. hodině, zaplatí za dospělého jen 60 Kč. Pokud do Lulče jezdíte často, vyplatí se permanentka na celé léto.</p>",
+      "tabs": [
+        { "label": "Celý den", "cols": ["Kdo", "Cena"], "rows": [["Dospělý", "100 Kč"], ["Dítě 6 až 15 let", "60 Kč"], ["Senior od 60 let", "60 Kč"], ["Rodina (rodiče a děti)", "240 Kč"]] },
+        { "label": "Od 16 hodin", "cols": ["Kdo", "Cena"], "rows": [["Dospělý", "60 Kč"], ["Dítě a senior", "60 Kč"]] },
+        { "label": "Permanentka", "cols": ["Kdo", "Na celé léto"], "rows": [["Dospělý", "1 000 Kč"], ["Dítě nebo senior", "650 Kč"]] }
+      ],
+      "tip": "Chodíte do Lulče každý týden? Permanentka za 1 000 Kč se dospělému vrátí už po desáté návštěvě.",
+      "source": "Ceník 2026 podle <a href=\"https://www.ulibuse.info/cenik/\" target=\"_blank\" rel=\"noopener\">webu koupaliště U Libuše</a>."
+    },
+    {
+      "type": "hours",
+      "id": "oteviraci-doba",
+      "nav": "Otevírací doba",
+      "h2": "Koupaliště Luleč: otevírací doba",
+      "html": "<p>Koupaliště je v létě otevřené každý den od 8 do 20 hodin. Vstupenky se podle ceníku prodávají do 18.30. Přesný začátek a konec sezóny oznamuje obec Luleč, hygienici v roce 2026 odebírali vzorky od poloviny května do konce srpna.</p>",
+      "rows": [
+        { "label": "Léto", "time": "denně 8 až 20 hodin", "icon": "sun" },
+        { "label": "Prodej vstupenek", "time": "do 18.30", "icon": "ticket" },
+        { "label": "Mimo sezónu", "time": "koupaliště je zavřené", "icon": "leaf" }
+      ],
+      "note": "Správce koupaliště: Josef Vlach, telefon 606 259 813."
+    },
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Kvalita vody na koupališti Luleč",
+      "html": "<p>Voda v lulečském lomu patří k nejčistším v Jihomoravském kraji. Hygienici ji sledují od roku {firstYear} na čtyřech místech, u schůdků, u zábradlí, u skluzavky i u betonového můstku. {seasonVerdict} Ze 546 rozborů dostala voda 542krát nejlepší stupeň 1. Lom napájí podzemní puklinová voda, a proto je čistá a průzračná.</p>",
+      "temp": "<p><b>Teplotu vody</b> měří hygienici při každém odběru. V roce 2026 měla voda v polovině května kolem 13 °C, v červenci a srpnu přes 23 °C. Lom je hluboký, takže voda je osvěžující i v horkém létě.</p>"
+    },
+    {
+      "type": "facilities",
+      "id": "areal",
+      "nav": "Areál",
+      "h2": "Lom Luleč: co na koupališti najdete",
+      "html": "<p>Koupaliště U Libuše je hotový skvost předválečných plováren. Vodní plocha má 6 400 m², hloubku až 14 m a šest neoddělených drah dlouhých 50 m. Na deku si vyberete jednu ze tří travnatých pláží s plochou skoro 5 000 m². Restaurace s občerstvením stojí hned vedle areálu.</p>",
+      "items": [
+        ["wave", "Žulová skluzavka", "kamenná, z 30. let 20. století"],
+        ["buoy", "Skokanské můstky", "3 m a 1 m"],
+        ["child", "Brouzdaliště", "pro nejmenší děti"],
+        ["shower", "Šatny a sprchy", "dřevěné převlékárny, sprchy a WC"],
+        ["ticket", "Uzamykatelné boxy", "na cennosti"],
+        ["sun", "Hřiště", "čtyři antuková hřiště a houpačky"],
+        ["cup", "Restaurace", "hned vedle areálu"],
+        ["paw", "Psi do vody ne", "podle ceníku psi do vln nesmějí", true]
+      ]
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi",
+      "h2": "Koupaliště U Libuše Luleč s dětmi",
+      "html": "<p>Pro rodiny je Luleč skvělý výlet. Nejmenší se vyřádí v brouzdališti, větší děti nadchne kamenná skluzavka a houpačky. Lom je ale hluboký až 14 m, a proto mějte děti, které neumí dobře plavat, pořád na očích. Rodinné vstupné stojí 240 Kč.</p>",
+      "depth": [["brouzdaliště", "nejmenší", 8], ["až 14 m", "zatopený lom", 100]],
+      "points": ["brouzdaliště a houpačky", "kamenná skluzavka", "rodinné vstupné 240 Kč", "lom je hluboký, neplavce nespouštějte z očí"]
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Koupaliště Luleč: parkování a doprava",
+      "html": "<p>Luleč leží asi 7 km od Vyškova. Koupaliště najdete v obci, parkovat se dá u areálu. Kola nechte před branou, do areálu se s nimi nesmí.</p>",
+      "address": "Koupaliště U Libuše, 683 03 Luleč",
+      "tabs": [
+        { "mode": "car", "label": "Autem", "lines": [], "text": "Z Vyškova je to do Lulče asi 7 km. Parkoviště je u koupaliště, cenu provozovatel na webu neuvádí." },
+        { "mode": "bus", "label": "Autobusem", "lines": [], "text": "Nejbližší zastávka je Luleč, obecní úřad. Spojení z Vyškova i Brna najdete v IDOS." },
+        { "mode": "bike", "label": "Na kole", "lines": [], "text": "Kola se nechávají před branou koupaliště, do areálu se s nimi nesmí." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "historie",
+      "nav": "Historie",
+      "icon": "calendar",
+      "h2": "Koupaliště Luleč: historie zatopeného lomu",
+      "html": "<p>Koupaliště vzniklo v kamenolomu, kde se těžil kámen až do roku 1935. Toho léta narazili dělníci v hloubce asi 25 m na pramen a lom se za tři dny zaplavil vodou. Jméno U Libuše má podle pověsti, že tu u pramene napájela koně kněžna Libuše.</p>",
+      "items": [
+        ["1935", "V červenci dělníci narazí na pramen a lom se za tři dny zaplaví."],
+        ["1935 až 1939", "Členové TJ Sokol Luleč s pomocí místních staví plovárnu."],
+        ["5. 7. 1939", "Koupaliště U Libuše se otevírá veřejnosti."],
+        ["2001", "Obec Luleč kupuje koupaliště od TJ Sokol."],
+        ["2002", "V areálu přibývají nové toalety."],
+        ["2006", "Hygienici začínají pravidelně sledovat kvalitu vody."]
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Luleč, nebo Brno-jih",
+      "icon": "wave",
+      "h2": "Koupaliště Luleč, nebo biotop Brno-jih?",
+      "html": "<p>Obě místa mají výbornou vodu a hodí se pro rodiny. Luleč je historický zatopený lom s hlubokou průzračnou vodou, skluzavkou a můstky. Biotop Brno-jih je moderní koupaliště bez chemie s mělkými částmi, plavčíkem a tramvají až k bráně.</p>",
+      "other": "334317",
+      "rows": [
+        ["Vstup pro dospělého", "100 Kč", "230 Kč"],
+        ["Hloubka", "až 14 m", "do 3 m"],
+        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
+        ["Atrakce", "žulová skluzavka, můstky 3 a 1 m", "brouzdaliště s herními prvky"],
+        ["Odkud", "7 km od Vyškova", "přímo v Brně"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kolik stojí vstup na koupaliště Luleč?", "Dospělý zaplatí za celý den 100 Kč, děti od 6 do 15 let a senioři 60 Kč, rodina 240 Kč. Od 16 hodin stojí vstup pro dospělého 60 Kč."],
+    ["Jaká je otevírací doba koupaliště Luleč?", "V létě denně od 8 do 20 hodin, vstupenky se prodávají do 18.30. Začátek sezóny oznamuje obec Luleč."],
+    ["Jak hluboké je koupaliště Luleč?", "Zatopený lom je hluboký přibližně 14 m. Pro nejmenší je v areálu samostatné brouzdaliště."],
+    ["Jaká je kvalita vody v Lulči?", "Výborná. Při posledním odběru měla voda stupeň {lastQ} a ze 546 rozborů od roku 2006 dostala 542krát nejlepší stupeň 1."],
+    ["Jaká je teplota vody na koupališti Luleč?", "Hygienici ji měří při každém odběru. V roce 2026 měla voda v červenci a srpnu přes 23 °C, v polovině května kolem 13 °C."],
+    ["Proč se koupaliště jmenuje U Libuše?", "Podle pověsti tu u pramene napájela koně kněžna Libuše. Koupaliště v zatopeném lomu otevřeli 5. července 1939."],
+    ["Můžu na koupaliště Luleč se psem?", "Psi se podle ceníku nesmějí koupat. Pravidla pro vstup psů do areálu najdete v provozním řádu koupaliště."],
+    ["Je koupaliště Luleč vhodné pro malé děti?", "Ano, je tu brouzdaliště a houpačky. Lom je ale hluboký až 14 m, neplavce proto nespouštějte z očí."],
+    ["Kde se u koupaliště Luleč parkuje?", "Parkoviště je přímo u areálu. Kola se nechávají před branou."]
+  ],
+  "schema": {
+    "address": { "streetAddress": "Luleč 310", "postalCode": "683 03", "addressLocality": "Luleč", "addressRegion": "Jihomoravský kraj" },
+    "telephone": "+420 606 259 813",
+    "email": "podatelna@lulec.eu",
+    "sameAs": ["https://www.ulibuse.info/", "https://cs.wikipedia.org/wiki/Koupali%C5%A1t%C4%9B_U_Libu%C5%A1e"],
+    "priceRange": "60 až 240 Kč",
+    "operator": "Obec Luleč"
+  },
+  "sources": [
+    { "nazev": "Koupaliště U Libuše: ceník 2026", "url": "https://www.ulibuse.info/cenik/" },
+    { "nazev": "Koupaliště U Libuše: historie", "url": "https://www.ulibuse.info/o-nas/" },
+    { "nazev": "KHS Jihomoravského kraje: Luleč", "url": "https://www.khsbrno.cz/index.php?stav_menu=koupaliste_lulec" },
+    { "nazev": "Wikipedie: Koupaliště U Libuše", "url": "https://cs.wikipedia.org/wiki/Koupali%C5%A1t%C4%9B_U_Libu%C5%A1e" }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "keywords": {
+    "primary": "koupaliště jižní Morava",
+    "secondary": [
+      "přírodní koupání jižní Morava",
+      "koupání jižní Morava",
+      "přírodní koupaliště jižní Morava",
+      "koupaliště na jižní Moravě",
+      "nejlepší koupaliště jižní Morava",
+      "biotop jižní Morava",
+      "zatopené lomy na jižní Moravě",
+      "lomy na koupání v okolí Brna",
+      "koupaliště Jihomoravský kraj"
+    ]
+  },
+  "updated": "2026-11-27",
+  "title": "Koupaliště jižní Morava: kam vyrazit za přírodním koupáním",
+  "description": "Přírodní koupání na jižní Moravě: biotopy bez chloru, zatopené lomy i přehrady. Poradíme, kde je nejčistší voda, kolik stojí vstup a kam s dětmi.",
+  "h1": "Přírodní koupaliště na jižní Moravě: biotopy, lomy a přehrady",
+  "intro": "<p>Na jižní Moravě hygienici sledují 19 míst ke koupání v přírodě a u dvou dalších jezírek měří vodu provozovatel sám. Nejčistší vodu mají koupací biotopy a zatopené lomy: Luleč, Janičův vrch u Mikulova, Bantice, Bohuslavice nebo Brno-jih měly za posledních pět let všechny rozbory v pořádku. Velké přehrady jako Nové Mlýny nebo Brněnská přehrada v horkém létě trápí sinice.</p>",
+  "sections": [
+    {
+      "type": "places",
+      "h2": "Koupaliště na jižní Moravě: biotopy, lomy a přehrady",
+      "html": "<p>Jižní Morava je krajem koupacích biotopů. Vodu v nich bez chloru čistí rostliny a hygienici tu skoro vždy naměří nejlepší známku. K tomu přidejte zatopené lomy s průzračnou vodou, jako je Luleč nebo Janičův vrch, a velké přehrady, na kterých se dá i plachtit.</p>",
+      "note": "Vstupné pro dospělého na celý den podle webů provozovatelů v sezóně 2026. Čistá voda: podíl rozborů ve stupni 1 nebo 2 za posledních pět let podle Krajské hygienické stanice Jihomoravského kraje.",
+      "items": [
+        { "slug": "koupaliste-lulec", "title": "Koupaliště Luleč U Libuše", "fee": "100 Kč", "typeLabel": "zatopený lom", "text": "Zatopený kamenolom 7 km od Vyškova s průzračnou vodou hlubokou až 14 m. Koupe se tu od roku 1939 a dodnes tu funguje žulová skluzavka, dva skokanské můstky a brouzdaliště." },
+        { "slug": "lom-janicuv-vrch", "title": "Lom Janičův vrch", "fee": "80 Kč za hodinu", "typeLabel": "zatopený lom", "text": "Tyrkysový zatopený vápencový lom u Mikulova a přírodní památka. Od 15. června do 15. září se platí vstup a u vody smí být najednou nejvýš 100 lidí." },
+        { "slug": "prirodni-biotop-bantice", "title": "Přírodní koupací biotop Bantice", "fee": "60 Kč", "text": "Vesnický biotop bez chloru 12 km od Znojma s částí pro plavce i neplavce a brouzdalištěm. Patří k nejlevnějším na jižní Moravě." },
+        { "slug": "biotop-bohuslavice", "title": "Biotop Bohuslavice", "fee": "50 Kč", "text": "Biotop u Kyjova s hloubkou pro plavce až 2,85 m, brouzdalištěm a dětským hřištěm. Po 19. hodině stojí vstup jen 30 Kč." },
+        { "slug": "prirodni-biotop-brno-jih", "title": "Biotop Brno-jih", "fee": "230 Kč", "text": "První brněnský veřejný koupací biotop z roku 2014 s plavčíkem, brouzdalištěm a částí pro plavce hlubokou až 3 m. Tramvají 12 dojedete až na Komárov." },
+        { "slug": "prirodni-biotop-kovalovice", "title": "Biotop Kovalovice", "fee": "100 Kč", "text": "Biotop kousek za Brnem s brouzdalištěm, plážovým volejbalem a parkovištěm pro 70 aut. Psi do areálu nesmějí." },
+        { "slug": "prirodni-biotop-oslavany", "title": "Biotop Oslavany", "fee": "80 Kč", "text": "Koupací jezero v zámecké zahradě s dětským vodním světem a brouzdalištěm. Denně sem smí nejvýš 500 návštěvníků." },
+        { "slug": "rosice-prirodni-biotop-zatoka", "title": "Biotop Zátoka Rosice", "fee": "na webu neuvedeno", "text": "Nový koupací biotop v Rosicích u Brna, který se po rekonstrukci otevřel v roce 2026. Všech 43 rozborů v první sezóně dostalo nejlepší stupeň 1." },
+        { "slug": "vranovska-prehrada-plaz-vranov", "title": "Vranovská přehrada", "fee": "na webu neuvedeno", "typeLabel": "přehrada", "text": "Pláž ve Vranově nad Dyjí s písčitým pozvolným vstupem, půjčovnou loděk a lodní dopravou po přehradě. Za pět let tu vyhověly všechny rozbory." },
+        { "slug": "vn-lucina", "title": "VN Lučina", "fee": "na webu neuvedeno", "typeLabel": "vodní nádrž", "text": "Nádrž u Tvarožné Lhoty v CHKO Bílé Karpaty s autokempem a travnatými plážemi. Za pět let tu vyhověly všechny rozbory vody." },
+        { "slug": "brnenska-prehrada-rokle-a-osada", "title": "Brněnská přehrada: Rokle a Osada", "fee": "na webu neuvedeno", "typeLabel": "přehrada", "text": "Největší vodní plocha u Brna v Bystrci. Na jaře bývá voda výborná, v srpnu 2026 se ale kvůli sinicím zhoršila až na stupeň 4." },
+        { "slug": "brno-kninicky-vn-brnenska-prehrada-sokolske-koupaliste-molo", "title": "Brněnská přehrada: Sokolské koupaliště", "fee": "na webu neuvedeno", "typeLabel": "přehrada", "text": "Koupaliště na kníničském břehu Brněnské přehrady. Za pět let vyhovělo 83 % rozborů, v srpnu se voda zhoršuje." },
+        { "slug": "brno-bystrc-vn-brnenska-prehrada-kozi-horka-breh", "title": "Brněnská přehrada: Kozí horka", "fee": "na webu neuvedeno", "typeLabel": "přehrada", "text": "Oblíbený břeh u Kozí horky v Bystrci. V srpnu 2026 tu hygienici naměřili stupeň 4." },
+        { "slug": "brno-bystrc-vn-brnenska-prehrada-rakovec-molo", "title": "Brněnská přehrada: Rakovec", "fee": "na webu neuvedeno", "typeLabel": "přehrada", "text": "Molo v zátoce Rakovec na bystrckém břehu přehrady. Za pět let vyhovělo 75 % rozborů." },
+        { "slug": "suchy-rybnik", "title": "Suchý rybník", "fee": "na webu neuvedeno", "typeLabel": "rybník", "text": "Rybník v okrese Blansko, kde za pět let vyhovělo 72 % rozborů. V létě 2026 měla voda při všech odběrech stupeň 1." },
+        { "slug": "vn-palava", "title": "VN Pálava", "fee": "na webu neuvedeno", "typeLabel": "vodní nádrž", "text": "Vodní nádrž v okrese Blansko. V sezóně 2026 se tu kvalita vody neměřila, za předchozích pět let vyhovělo 74 % rozborů." },
+        { "slug": "vn-letovice-vranova", "title": "VN Letovice", "fee": "na webu neuvedeno", "typeLabel": "přehrada", "text": "Přehrada u Letovic se slabší vodou. V létě 2026 dostala dvakrát stupeň 4 a za pět let vyhovělo jen 46 % rozborů." },
+        { "slug": "vn-nove-mlyny-horni-nadrz-laguna-1-plaz", "title": "Nové Mlýny: Laguna 1", "fee": "na webu neuvedeno", "typeLabel": "přehrada", "text": "Pláž na horní nádrži Nových Mlýnů pod Pálavou. V létě 2026 byla voda opakovaně nevhodná ke koupání, za pět let vyhovělo jen 30 % rozborů." },
+        { "slug": "vn-nove-mlyny-horni-nadrz-laguna-2", "title": "Nové Mlýny: Laguna 2", "fee": "na webu neuvedeno", "typeLabel": "přehrada", "text": "Druhá pláž na horní nádrži Nových Mlýnů. V srpnu 2026 tu voda dostávala stupeň 4, tedy nevhodná ke koupání." },
+        { "slug": "jezirko-atlantis-rozdrojovice", "title": "Jezírko Atlantis Rozdrojovice", "fee": "na webu neuvedeno", "rel": "měří provozovatel", "text": "Koupací jezírko v Rozdrojovicích u Brna. Kvalitu vody měří provozovatel sám, hygienici ji nesledují." },
+        { "slug": "jezirko-wellness-infinit-maximus", "title": "Jezírko Wellness Infinit Maximus", "fee": "na webu neuvedeno", "rel": "měří provozovatel", "text": "Koupací jezírko u wellness hotelu Infinit Maximus u Brněnské přehrady. Kvalitu vody měří provozovatel sám." }
+      ]
+    },
+    {
+      "type": "zigzag",
+      "side": "left",
+      "h2": "Kvalita vody na jižní Moravě: biotopy a lomy vedou",
+      "visual": {
+        "kind": "bars",
+        "icon": "flask",
+        "title": "Čistá voda za posledních 5 let",
+        "caption": "Podíl rozborů ve stupni 1 nebo 2",
+        "items": [
+          ["koupaliste-lulec", "Luleč"],
+          ["lom-janicuv-vrch", "Janičův vrch"],
+          ["prirodni-biotop-brno-jih", "Brno-jih"],
+          ["prirodni-biotop-bantice", "Bantice"],
+          ["vranovska-prehrada-plaz-vranov", "Vranov"],
+          ["brno-kninicky-vn-brnenska-prehrada-sokolske-koupaliste-molo", "Brněnská přehrada"],
+          ["suchy-rybnik", "Suchý rybník"],
+          ["vn-letovice-vranova", "Letovice"],
+          ["vn-nove-mlyny-horni-nadrz-laguna-1-plaz", "Nové Mlýny"]
+        ]
+      },
+      "html": "<p>Vodu odebírá v sezóně Krajská hygienická stanice Jihomoravského kraje, obvykle jednou za dva týdny. Výsledek se hodnotí na stupnici 1 až 5, kde 1 a 2 znamenají vodu vhodnou ke koupání.</p><ul><li><strong>Biotopy a lomy:</strong> Luleč, Janičův vrch, Bantice, Bohuslavice, Kovalovice, Brno-jih i nový biotop v Rosicích měly za pět let všechny rozbory v pořádku. Luleč dostala ze 546 rozborů 542krát nejlepší stupeň 1.</li><li><strong>Vranovská přehrada a Lučina:</strong> velké nádrže, které i přesto drží dlouhodobě čistou vodu.</li><li><strong>Brněnská přehrada:</strong> na jaře výborná voda, v srpnu 2026 se ale na všech plážích zhoršila až na stupeň 4.</li><li><strong>Nové Mlýny a Letovice:</strong> nejslabší místa kraje. Na horní nádrži Nových Mlýnů vyhovělo za pět let jen 30 % rozborů.</li></ul><p>Sinice se nejvíc množí při dlouhém vedru v červenci a srpnu. Víc najdete v <a href=\"/kvalita-vody/\">průvodci kvalitou vody</a>.</p>"
+    },
+    {
+      "type": "compare",
+      "h2": "Biotop, nebo lom a přehrada?",
+      "cols": [
+        { "icon": "leaf", "title": "Koupací biotop", "text": "Uměle postavená nádrž, kde vodu bez chloru čistí rostliny ve filtrační zóně.", "points": ["dlouhodobě čistá voda", "brouzdaliště a mělké části pro děti", "vstupné a omezená kapacita"] },
+        { "icon": "wave", "title": "Lom a přehrada", "text": "Zatopený lom nebo velká nádrž, kde se voda nijak neupravuje.", "points": ["hluboká a průzračná voda v lomech", "na přehradách víc místa a vodní sporty", "v horkém létě riziko sinic na přehradách"] }
+      ]
+    },
+    {
+      "type": "zigzag",
+      "side": "right",
+      "h2": "Levné koupání na jižní Moravě",
+      "visual": {
+        "kind": "tickets",
+        "items": [
+          ["biotop-bohuslavice", "50 Kč, po 19 hodině 30 Kč"],
+          ["prirodni-biotop-bantice", "60 Kč, po 17 hodině 50 Kč"],
+          ["prirodni-biotop-oslavany", "80 Kč, od 16 hodin 60 Kč"],
+          ["koupaliste-lulec", "100 Kč, od 16 hodin 60 Kč"]
+        ]
+      },
+      "html": "<p>Koupání v přírodě na jižní Moravě nemusí stát moc peněz. Vesnické biotopy v Bohuslavicích a Banticích vyjdou na 50 až 60 Kč za celý den a večer je to ještě levnější. Za historickou plovárnu v Lulči zaplatíte 100 Kč.</p><p>Biotopy mají omezenou kapacitu, v horkém víkendu proto vyrazte raději dopoledne.</p>"
+    },
+    {
+      "type": "zigzag",
+      "side": "left",
+      "h2": "Nejlepší koupaliště na jižní Moravě pro děti",
+      "visual": {
+        "kind": "features",
+        "icon": "child",
+        "title": "Kam s malými dětmi",
+        "items": [
+          ["prirodni-biotop-brno-jih", "brouzdaliště 200 m² a plavčík", "buoy"],
+          ["prirodni-biotop-oslavany", "dětský vodní svět s fontánou", "drop"],
+          ["prirodni-biotop-bantice", "brouzdaliště 40 cm a neplavci 90 cm", "leaf"],
+          ["koupaliste-lulec", "brouzdaliště a kamenná skluzavka", "sun"]
+        ]
+      },
+      "html": "<p>S malými dětmi se nejvíc vyplatí biotopy. Brno-jih má velké brouzdaliště s herními prvky a plavčíka, Oslavany dětský vodní svět s vodními střiky. Bantice a Bohuslavice nabízejí brouzdaliště za pár desetikorun.</p><p>Zatopené lomy jako Luleč nebo Janičův vrch jsou hluboké hned u břehu. S neplavci tam buďte opatrní.</p>"
+    },
+    {
+      "type": "transit",
+      "h2": "Jak se ke koupalištím dostat MHD",
+      "items": [
+        { "slug": "prirodni-biotop-brno-jih", "title": "Biotop Brno-jih", "mode": "tram", "lines": ["12"], "text": "Tramvají 12 na konečnou Komárov, autobusy 49 a 50 na zastávku Kšírova." },
+        { "slug": "prirodni-biotop-kovalovice", "title": "Biotop Kovalovice", "mode": "bus", "lines": ["702"], "text": "Autobusem 702 na zastávku Kovalovice u obecního úřadu, odtud asi 700 m pěšky." },
+        { "slug": "koupaliste-lulec", "title": "Koupaliště Luleč", "mode": "bus", "lines": [], "text": "Na zastávku Luleč, obecní úřad. Z Vyškova je to do Lulče asi 7 km." }
+      ]
+    },
+    {
+      "type": "nearby",
+      "h2": "Koupání u Brna: nejbližší místa s čistou vodou",
+      "from": { "lat": 49.1951, "lng": 16.6068 },
+      "html": "<p>Z Brna to máte k vodě blízko. Do 30 kilometrů od centra najdete několik biotopů, Brněnskou přehradu i zatopený lom v Lulči.</p>",
+      "items": [
+        ["prirodni-biotop-brno-jih", "Brno, Komárov"],
+        ["brnenska-prehrada-rokle-a-osada", "Brno, Bystrc"],
+        ["prirodni-biotop-kovalovice", "Kovalovice"],
+        ["rosice-prirodni-biotop-zatoka", "Rosice"],
+        ["prirodni-biotop-oslavany", "Oslavany"],
+        ["koupaliste-lulec", "Luleč u Vyškova"],
+        ["jezirko-atlantis-rozdrojovice", "Rozdrojovice"]
+      ],
+      "note": "Vzdálenost vzdušnou čarou od centra Brna."
+    }
+  ],
+  "faq": [
+    ["Kde se na jižní Moravě koupat v přírodě?", "Hygienici sledují 19 míst: koupací biotopy (Brno-jih, Kovalovice, Oslavany, Rosice, Bantice, Bohuslavice), zatopené lomy Luleč a Janičův vrch a přehrady Brněnská, Vranovská, Nové Mlýny, Letovice, Lučina a Pálava. Další dvě jezírka u Brna měří provozovatel sám."],
+    ["Kde je na jižní Moravě nejčistší voda ke koupání?", "V biotopech a zatopených lomech. Luleč, Janičův vrch, Bantice, Bohuslavice, Kovalovice i Brno-jih měly za posledních pět let všechny rozbory v pořádku."],
+    ["Jaké zatopené lomy na jižní Moravě jsou vhodné ke koupání?", "Koupaliště U Libuše v Lulči u Vyškova a lom Janičův vrch u Mikulova. Oba mají průzračnou vodu a hygienici v nich skoro vždy naměří nejlepší stupeň."],
+    ["Které lomy na koupání jsou v okolí Brna?", "Nejbližší je zatopený lom v Lulči u Vyškova, vzdušnou čarou asi 25 km od Brna. Má žulovou skluzavku, skokanské můstky a vodu hlubokou až 14 m."],
+    ["Kde se na jižní Moravě koupat levně?", "Ve vesnických biotopech. V Bohuslavicích u Kyjova stojí celý den 50 Kč, v Banticích u Znojma 60 Kč."],
+    ["Jaké je nejlepší koupaliště na jižní Moravě pro děti?", "Pro malé děti se nejvíc hodí biotopy s brouzdalištěm, třeba Brno-jih s plavčíkem, Oslavany s dětským vodním světem nebo Bantice."],
+    ["Je na Nových Mlýnech čistá voda?", "Ne vždy. Na horní nádrži Nových Mlýnů vyhovělo za posledních pět let jen 30 % rozborů a v srpnu 2026 byla voda opakovaně nevhodná ke koupání."]
+  ]
+}

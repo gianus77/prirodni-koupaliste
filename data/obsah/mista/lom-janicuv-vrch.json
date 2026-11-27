@@ -1,0 +1,158 @@
+{
+  "id": 1109090,
+  "h1": "Lom Janičův vrch u Mikulova: koupání v přírodní památce",
+  "eyebrow": "Zatopený vápencový lom · Mikulov, CHKO Pálava",
+  "weatherWhere": "v Mikulově",
+  "faqName": "lomu Janičův vrch",
+  "nearbyH2": "Další koupání na jižní Moravě",
+  "lead": "Lom Janičův vrch je zatopený vápencový lom kousek od Mikulova s tyrkysovou vodou, které se přezdívá mikulovský Karibik. Od roku 2014 je přírodní památkou, a proto se tu v létě koupe v omezeném režimu: od 15. června do 15. září smí k vodě najednou nejvýš 100 lidí a platí se vstup. Mimo sezónu je lom volně přístupný.",
+  "updated": "2026-11-27",
+  "keywords": {
+    "primary": "lom Janičův vrch",
+    "secondary": ["lom Mikulov", "přírodní památka lom na Janičově vrchu", "Janičův vrch", "lom Janičův vrch Mikulov", "zatopený lom Mikulov", "lom Mikulov koupání", "lom Janičův vrch vstupné", "lom Janičův vrch hloubka", "lom Janičův vrch otevírací doba", "Mariánský lom Mikulov"]
+  },
+  "kpis": [
+    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
+    { "kind": "status" },
+    { "icon": "ticket", "value": "80", "unit": "Kč", "label": "stojí hodina u vody, celý den 500 Kč", "href": "#vstupne" },
+    { "icon": "depth", "value": "10", "pre": "asi", "unit": "m", "label": "je lom hluboký", "href": "#lom" },
+    { "icon": "buoy", "value": "100", "pre": "max.", "unit": "lidí", "label": "smí v létě k vodě najednou", "href": "#pravidla" }
+  ],
+  "status": {
+    "pool": [
+      { "from": "2026-06-15", "to": "2026-09-15", "open": "09:00", "close": "19:00" }
+    ],
+    "poolSeasonEnd": "2026-09-15",
+    "offTitle": "Mimo sezónu volně přístupné",
+    "offText": "Placený režim s omezeným počtem lidí platí od 15. června do 15. září, denně od 9 do 19 hodin."
+  },
+  "links": [
+    { "icon": "ticket", "label": "Ceník a pravidla", "sub": "Lom Mikulov, provozovatel", "url": "https://www.lommikulov.cz/" },
+    { "icon": "leaf", "label": "Přírodní památka", "sub": "Správa CHKO Pálava", "url": "https://palava.aopk.gov.cz/pp-lom-janicuv-vrch" },
+    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=Lom+Jani%C4%8D%C5%AFv+vrch" }
+  ],
+  "sections": [
+    {
+      "type": "prices",
+      "id": "vstupne",
+      "nav": "Vstupné",
+      "icon": "ticket",
+      "h2": "Lom Janičův vrch: vstupné",
+      "html": "<p>Od 15. června do 15. září se do lomu platí vstup a u vody smí být najednou nejvýš 100 lidí. Hodina stojí 80 Kč, tři hodiny 200 Kč a celý den 500 Kč. Děti do 15 let platí 50 Kč a děti menší než 1 m mají vstup zdarma. Parkování vyjde jednorázově na 100 Kč.</p>",
+      "tabs": [
+        { "label": "Vstupné", "cols": ["Vstupenka", "Cena"], "rows": [["1 hodina", "80 Kč"], ["3 hodiny", "200 Kč"], ["Celý den", "500 Kč"], ["Dítě do 15 let", "50 Kč"], ["Dítě do 1 m", "zdarma"], ["Parkování", "100 Kč"]] }
+      ],
+      "tip": "Vstupné jde na úklid, toalety a hlídání lomu. V horkém dni přijeďte raději brzy ráno, při plném počtu lidí můžete chvíli čekat.",
+      "source": "Ceník podle <a href=\"https://www.lommikulov.cz/\" target=\"_blank\" rel=\"noopener\">webu Lom Mikulov</a>, změna cen vyhrazena."
+    },
+    {
+      "type": "cards",
+      "id": "pravidla",
+      "nav": "Pravidla",
+      "icon": "list",
+      "h2": "Koupání v lomu Mikulov: pravidla",
+      "html": "<p>Lom Janičův vrch je přírodní památka a pravidla stanovuje Správa CHKO Pálava. Koupe se na vlastní nebezpečí, plavčík tu není. Děti do 15 let smějí do lomu jen s doprovodem staršího 18 let.</p>",
+      "cards": [
+        { "icon": "check", "title": "Co se smí", "text": "Koupání a potápění v čisté vodě.", "points": ["koupání na vlastní nebezpečí", "potápění, jednotlivce stačí nahlásit CHKO", "procházka po vyznačených cestách"] },
+        { "icon": "cross", "title": "Co se nesmí", "text": "Zákazy chrání vzácnou přírodu lomu.", "negative": true, "points": ["skákat do vody", "brát s sebou psy", "kouřit, pít alkohol a nosit sklo", "rozdělávat oheň a stanovat", "vjíždět autem a opouštět vyznačené cesty"] }
+      ]
+    },
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Kvalita vody v lomu Janičův vrch",
+      "html": "<p>Hygienici sledují lom od roku {firstYear} a všech 26 rozborů dostalo nejlepší stupeň 1. {seasonVerdict} Voda je neprůtočná a díky vápenci má typickou tyrkysovou barvu. Průhlednost se podle Wikipedie mění, kolem roku 2013 byla asi 4 m.</p>",
+      "temp": "<p><b>Teplotu vody</b> nikdo nezveřejňuje. Lom je hluboký asi 10 m, a proto zůstává voda příjemně svěží i v horkém létě.</p>"
+    },
+    {
+      "type": "cards",
+      "id": "lom",
+      "nav": "Lom",
+      "icon": "leaf",
+      "h2": "Zatopený lom Mikulov a jeho příroda",
+      "html": "<p>Přírodní památka má rozlohu 4 ha, z toho asi 2 ha zabírá jezero hluboké kolem 10 m. Vápencové stěny jsou staré asi 150 milionů let a najdete v nich i zkameněliny. Žijí tu vzácné druhy, kvůli kterým lom chrání zákon.</p>",
+      "cards": [
+        { "icon": "sun", "title": "Ptáci", "text": "Nad lomem hnízdí a loví vzácní ptáci.", "points": ["výr velký", "ledňáček říční", "vlha pestrá", "kvakoš noční"] },
+        { "icon": "leaf", "title": "Rostliny a zvířata", "text": "Stepní květena a obojživelníci u vody.", "points": ["kosatec nízký a kavyl sličný", "kudlanka nábožná", "kuňka ohnivá", "užovka obojková"] }
+      ]
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi",
+      "h2": "Lom Janičův vrch s dětmi",
+      "html": "<p>S malými dětmi je lom spíš na výlet než na celodenní koupání. Voda je hned u břehu hluboká, do vody se nesmí skákat a plavčík tu není. Děti do 15 let smějí do lomu jen s dospělým. Pro rodiny s malými dětmi se víc hodí koupaliště s mělkou částí.</p>",
+      "points": ["děti do 1 m zdarma, do 15 let 50 Kč", "děti jen s doprovodem staršího 18 let", "hluboká voda u břehu", "bez plavčíka"]
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se dostat k lomu Janičův vrch",
+      "html": "<p>Lom leží za Svatým kopečkem na okraji Mikulova. Z města vede k lomu modrá turistická značka, autem se parkuje u lomu za poplatek 100 Kč.</p>",
+      "address": "Lom Janičův vrch, Mikulov",
+      "tabs": [
+        { "mode": "walk", "label": "Pěšky", "lines": [], "text": "Z Mikulova jděte po modré turistické značce kolem Svatého kopečku až k lomu." },
+        { "mode": "car", "label": "Autem", "lines": [], "text": "Parkování u lomu stojí jednorázově 100 Kč. Do přírodní památky se autem nesmí." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "historie",
+      "nav": "Historie",
+      "icon": "calendar",
+      "h2": "Historie lomu na Janičově vrchu",
+      "html": "<p>Janičův vrch býval kopec vysoký přes 320 m, který stál vedle Svatého kopečku. Postupně ho celý vytěžili kvůli vápenci. Když se v roce 2004 přestala odčerpávat podzemní voda, lom se zaplavil a vzniklo tyrkysové jezero. Lom se podle blízkého mlýna jmenuje také Lom u Mariánského mlýna.</p>",
+      "items": [
+        ["20. století", "Na Janičově vrchu se těží vápenec."],
+        ["2004", "Končí čerpání podzemní vody a lom se začíná plnit."],
+        ["2005", "Vzniká jezero s tyrkysovou vodou."],
+        ["1. 5. 2014", "Lom se stává přírodní památkou."],
+        ["2020", "Začíná placený režim s omezeným počtem návštěvníků."],
+        ["2021", "Hygienici začínají sledovat kvalitu vody."]
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Janičův vrch, nebo Luleč",
+      "icon": "wave",
+      "h2": "Lom Janičův vrch, nebo koupaliště Luleč?",
+      "html": "<p>Obě místa jsou zatopené lomy s výbornou vodou. Janičův vrch je divoká přírodní památka s omezeným počtem lidí a bez zázemí. Luleč je upravené koupaliště se skluzavkou, můstky, brouzdalištěm a restaurací.</p>",
+      "other": "39916",
+      "rows": [
+        ["Vstup", "80 Kč za hodinu, 500 Kč den", "100 Kč den"],
+        ["Hloubka", "asi 10 m", "až 14 m"],
+        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
+        ["Zázemí", "toalety", "šatny, sprchy, restaurace"],
+        ["Skákání do vody", "zakázané", "skokanské můstky"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kolik stojí vstup do lomu Janičův vrch?", "Od 15. června do 15. září stojí hodina 80 Kč, tři hodiny 200 Kč a celý den 500 Kč. Děti do 15 let platí 50 Kč, parkování 100 Kč. Mimo sezónu je lom volně přístupný."],
+    ["Jaká je otevírací doba lomu Janičův vrch?", "V placeném režimu od 15. června do 15. září denně od 9 do 19 hodin. Mimo tuto dobu je lom volně přístupný, ale bez dozoru."],
+    ["Jak hluboký je lom Janičův vrch?", "Jezero je hluboké asi 10 m a zabírá kolem 2 ha."],
+    ["Proč je v lomu Janičův vrch omezený počet lidí?", "Lom je od roku 2014 přírodní památkou se vzácnými druhy. Aby se příroda neničila, smí v létě k vodě najednou nejvýš 100 lidí."],
+    ["Jaká je kvalita vody v lomu Mikulov?", "Výborná. Při posledním odběru měla voda stupeň {lastQ} a všech 26 rozborů od roku 2021 dostalo nejlepší stupeň 1."],
+    ["Můžu do lomu Janičův vrch se psem?", "Ne, vstup se psy je do přírodní památky zakázaný."],
+    ["Smí se v lomu Janičův vrch skákat do vody?", "Ne, skákání do vody je zakázané. Potápění je povolené, jednotlivci ho mají nahlásit Správě CHKO Pálava."],
+    ["Je lom Janičův vrch vhodný pro malé děti?", "Spíš na výlet. Voda je hned u břehu hluboká, plavčík tu není a děti do 15 let smějí jen s doprovodem dospělého."],
+    ["Kde zaparkovat u lomu Janičův vrch?", "U lomu se parkuje za jednorázový poplatek 100 Kč. Z Mikulova se dá dojít pěšky po modré značce kolem Svatého kopečku."]
+  ],
+  "schema": {
+    "type": ["LakeBodyOfWater", "TouristAttraction"],
+    "address": { "addressLocality": "Mikulov", "addressRegion": "Jihomoravský kraj" },
+    "telephone": "+420 721 707 417",
+    "sameAs": ["https://www.lommikulov.cz/", "https://palava.aopk.gov.cz/pp-lom-janicuv-vrch", "https://cs.wikipedia.org/wiki/Lom_Jani%C4%8D%C5%AFv_vrch"],
+    "pets": false,
+    "priceRange": "50 až 500 Kč"
+  },
+  "sources": [
+    { "nazev": "Lom Mikulov: ceník a pravidla", "url": "https://www.lommikulov.cz/" },
+    { "nazev": "Správa CHKO Pálava: PP Lom Janičův vrch", "url": "https://palava.aopk.gov.cz/pp-lom-janicuv-vrch" },
+    { "nazev": "Kudy z nudy: Lom U Mariánského mlýna", "url": "https://www.kudyznudy.cz/aktivity/lom-u-marianskeho-mlyna-nedaleko-mikulova" },
+    { "nazev": "Wikipedie: Lom Janičův vrch", "url": "https://cs.wikipedia.org/wiki/Lom_Jani%C4%8D%C5%AFv_vrch" }
+  ]
+}

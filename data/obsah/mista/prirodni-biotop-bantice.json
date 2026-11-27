@@ -1,0 +1,160 @@
+{
+  "id": 249251,
+  "h1": "Přírodní koupací biotop Bantice: koupání bez chloru u Znojma",
+  "eyebrow": "Koupací biotop · Bantice, okres Znojmo",
+  "weatherWhere": "v Banticích",
+  "faqName": "biotopu Bantice",
+  "nearbyH2": "Další koupání v okolí Znojma",
+  "lead": "Přírodní koupací biotop Bantice leží v klidném údolí potoka Únanovka, asi 12 km od Znojma. Voda ze studny se čistí jen rostlinami ve filtrační zóně, bez chloru a jiné chemie. Najdete tu část pro plavce i neplavce, brouzdaliště a hřiště, a celý den stojí jen 60 Kč. Hygienici tu skoro vždy naměří nejlepší stupeň kvality vody.",
+  "updated": "2026-11-27",
+  "keywords": {
+    "primary": "přírodní koupací biotop Bantice",
+    "secondary": ["biotop Bantice", "Bantice biotop", "koupaliště Bantice", "přírodní biotop Bantice", "přírodní koupací biotop Bantice fotky", "přírodní koupací biotop Bantice recenze", "biotop Znojmo"]
+  },
+  "kpis": [
+    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
+    { "kind": "status" },
+    { "icon": "ticket", "value": "60", "unit": "Kč", "label": "stojí celý den, od 17 hodin 50 Kč", "href": "#cenik" },
+    { "icon": "depth", "value": "1,6", "unit": "m", "label": "je hloubka v části pro plavce", "href": "#biotop" },
+    { "kind": "quality", "label": "rozborů za 5 let vyhovělo" }
+  ],
+  "status": {
+    "pool": [
+      { "from": "2026-06-26", "to": "2026-08-31", "open": "12:00", "close": "20:00" }
+    ],
+    "poolSeasonEnd": "2026-08-31",
+    "offText": "Biotop je otevřený v létě, denně od 12 do 20 hodin. Sezóna 2026 začala 26. června."
+  },
+  "links": [
+    { "icon": "ticket", "label": "Ceník a otevírací doba", "sub": "web obce Bantice", "url": "https://www.bantice.cz/koupaliste-a-sportovni-areal" },
+    { "icon": "flask", "label": "Rozbory vody", "sub": "KHS Jihomoravského kraje", "url": "https://www.khsbrno.cz/index.php?stav_menu=koupaliste_bantice" },
+    { "icon": "heart", "label": "Recenze a fotky", "sub": "na Google Mapách", "url": "https://www.google.com/maps/search/?api=1&query=P%C5%99%C3%ADrodn%C3%AD+koupac%C3%AD+biotop+Bantice" }
+  ],
+  "sections": [
+    {
+      "type": "prices",
+      "id": "cenik",
+      "nav": "Ceník",
+      "icon": "ticket",
+      "h2": "Koupaliště Bantice: ceník vstupného",
+      "html": "<p>Koupání v Banticích patří k nejlevnějším na jižní Moravě. Dospělý zaplatí za celý den 60 Kč, děti od 3 let 40 Kč a ti nejmenší do 3 let jdou dovnitř zdarma. Po 17. hodině stojí vstup jen 50 Kč, děti 30 Kč.</p>",
+      "tabs": [
+        { "label": "Celý den", "cols": ["Kdo", "Cena"], "rows": [["Dospělý", "60 Kč"], ["Dítě od 3 let", "40 Kč"], ["Dítě do 3 let", "zdarma"]] },
+        { "label": "Po 17 hodině", "cols": ["Kdo", "Cena"], "rows": [["Dospělý", "50 Kč"], ["Dítě od 3 let", "30 Kč"], ["Dítě do 3 let", "zdarma"]] }
+      ],
+      "source": "Ceník pro sezónu 2026 podle <a href=\"https://www.bantice.cz/koupaliste-a-sportovni-areal\" target=\"_blank\" rel=\"noopener\">webu obce Bantice</a>."
+    },
+    {
+      "type": "hours",
+      "id": "oteviraci-doba",
+      "nav": "Otevírací doba",
+      "h2": "Biotop Bantice: otevírací doba",
+      "html": "<p>Biotop je v létě otevřený každý den od 12 do 20 hodin. Sezóna 2026 začala 26. června a od 28. června běžel běžný provoz. Při špatném počasí se provoz může změnit.</p>",
+      "rows": [
+        { "label": "Léto", "time": "denně 12 až 20 hodin", "icon": "sun" },
+        { "label": "Mimo sezónu", "time": "biotop je zavřený", "icon": "leaf" }
+      ],
+      "note": "Kontakt na obec Bantice: 515 271 114 nebo 724 045 334, obec@bantice.cz."
+    },
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Kvalita vody v biotopu Bantice",
+      "html": "<p>Hygienici sledují biotop v Banticích od roku {firstYear}. {seasonVerdict} Ze 65 rozborů dostala voda 64krát nejlepší stupeň 1 a jen jednou stupeň 3. Za posledních pět sezón vyhovělo {reliability} % rozborů.</p>",
+      "temp": "<p><b>Teplotu vody</b> měří hygienici při každém odběru. V létě 2026 měla voda 24 až 26 °C, takže se tu koupe příjemně.</p>"
+    },
+    {
+      "type": "howitworks",
+      "id": "biotop",
+      "nav": "Biotop",
+      "h2": "Biotop Bantice: jak se čistí voda",
+      "html": "<p>Banticský biotop patří k průkopníkům přírodního koupání v Česku. Voda přitéká ze studny a čistí ji vodní rostliny a mikroorganismy ve filtrační zóně, žádný chlor ani jiná chemie. Proto je biotop šetrný i k citlivé pokožce.</p>",
+      "diagram": { "a": ["Koupací část", "plavci 1,6 m, neplavci 0,9 m"], "b": ["Filtrační zóna", "s vodními rostlinami"] },
+      "steps": [
+        ["drop", "Voda ze studny", "napájí koupací část"],
+        ["leaf", "Filtrační zóna", "rostliny a mikroorganismy čistí vodu"],
+        ["flask", "Bez chemie", "žádný chlor"]
+      ],
+      "compare": {
+        "h3": "Biotop, nebo bazén s chlorem?",
+        "a": { "title": "Biotop Bantice", "points": ["voda bez chloru", "šetrný k pokožce a očím", "teplota podle počasí"] },
+        "b": { "title": "Bazén s chlorem", "points": ["stálá teplota", "chlor může dráždit oči a kůži", "upravovaná voda"] }
+      }
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi",
+      "h2": "Bantice biotop s dětmi",
+      "html": "<p>Pro rodiny s malými dětmi jsou Bantice skvělý tip. Osmiúhelníkové brouzdaliště má hloubku jen 40 cm, neplavecká část 90 cm a do vody se v ní schází po schodech. Plavci mají k dispozici hloubku 1,6 m. Děti do 3 let mají vstup zdarma.</p>",
+      "depth": [["40 cm", "brouzdaliště", 25], ["90 cm", "neplavci", 56], ["1,6 m", "plavci", 100]],
+      "points": ["osmiúhelníkové brouzdaliště 40 cm", "neplavecká část se schody", "děti do 3 let zdarma", "travnaté plochy na deku"]
+    },
+    {
+      "type": "facilities",
+      "id": "areal",
+      "nav": "Areál",
+      "h2": "Co v areálu biotopu Bantice najdete",
+      "html": "<p>Biotop je součástí sportovního areálu na kraji obce směrem k Těšeticím. Kromě vody tu najdete travnaté plochy na deku, občerstvení a oplocené víceúčelové hřiště s umělým povrchem.</p>",
+      "items": [
+        ["wave", "Koupací biotop", "část pro plavce, neplavce a brouzdaliště"],
+        ["shower", "Převlékárny a WC", "přímo v areálu"],
+        ["cup", "Občerstvení", "v sezóně"],
+        ["sun", "Víceúčelové hřiště", "oplocené, s umělým povrchem"],
+        ["leaf", "Travnaté plochy", "na deku a slunění"]
+      ]
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se dostat k biotopu Bantice",
+      "html": "<p>Bantice leží asi 12 km severovýchodně od Znojma. Biotop najdete na kraji obce u silnice směrem na Těšetice, v údolí potoka Únanovka.</p>",
+      "address": "Bantice, 671 61 Prosiměřice",
+      "tabs": [
+        { "mode": "car", "label": "Autem", "lines": [], "text": "Ze Znojma je to do Bantic asi 12 km. Biotop je na konci obce směrem na Těšetice." },
+        { "mode": "bike", "label": "Na kole", "lines": [], "text": "Údolím Únanovky se dá k biotopu dojet i na kole." }
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Bantice, nebo Bohuslavice",
+      "icon": "wave",
+      "h2": "Biotop Bantice, nebo biotop Bohuslavice?",
+      "html": "<p>Oba biotopy jsou malá vesnická koupaliště bez chemie s výbornou vodou a nízkým vstupným. Bantice mají brouzdaliště a hřiště u Znojma, Bohuslavice u Kyjova lákají hlubší plaveckou částí a skluzavkou.</p>",
+      "other": "249253",
+      "rows": [
+        ["Vstup pro dospělého", "60 Kč", "50 Kč"],
+        ["Hloubka pro plavce", "1,6 m", "až 2,85 m"],
+        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
+        ["Otevřeno", "denně 12 až 20 hodin", "v červenci denně 10 až 21 hodin"],
+        ["Odkud", "12 km od Znojma", "5 km od Kyjova"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kolik stojí vstup do biotopu Bantice?", "Dospělý zaplatí za celý den 60 Kč, děti od 3 let 40 Kč a děti do 3 let mají vstup zdarma. Po 17. hodině stojí vstup 50 Kč, děti 30 Kč."],
+    ["Jaká je otevírací doba biotopu Bantice?", "V létě denně od 12 do 20 hodin. Sezóna 2026 začala 26. června."],
+    ["Jak se čistí voda v biotopu Bantice?", "Voda ze studny protéká filtrační zónou, kde ji čistí vodní rostliny a mikroorganismy. Chlor ani jiná chemie se nepoužívá."],
+    ["Jak hluboký je biotop Bantice?", "Část pro plavce má hloubku 1,6 m, neplavecká část 90 cm a brouzdaliště 40 cm."],
+    ["Jaká je kvalita vody v biotopu Bantice?", "Výborná. Při posledním odběru měla voda stupeň {lastQ} a ze 65 rozborů dostala 64krát nejlepší stupeň 1."],
+    ["Je biotop Bantice vhodný pro malé děti?", "Ano. Je tu brouzdaliště hluboké 40 cm, neplavecká část se schody a děti do 3 let mají vstup zdarma."],
+    ["Můžu do biotopu Bantice se psem?", "Pravidla pro psy najdete v provozním řádu biotopu na webu obce Bantice."],
+    ["Kde leží biotop Bantice?", "Na kraji obce Bantice směrem k Těšeticím, v údolí potoka Únanovka, asi 12 km od Znojma."]
+  ],
+  "schema": {
+    "address": { "streetAddress": "Bantice 14", "postalCode": "671 61", "addressLocality": "Bantice", "addressRegion": "Jihomoravský kraj" },
+    "telephone": "+420 515 271 114",
+    "email": "obec@bantice.cz",
+    "sameAs": ["https://www.bantice.cz/koupaliste-a-sportovni-areal"],
+    "priceRange": "30 až 60 Kč",
+    "operator": "Obec Bantice"
+  },
+  "sources": [
+    { "nazev": "Obec Bantice: koupaliště a sportovní areál", "url": "https://www.bantice.cz/koupaliste-a-sportovni-areal" },
+    { "nazev": "KHS Jihomoravského kraje: biotop Bantice", "url": "https://www.khsbrno.cz/index.php?stav_menu=koupaliste_bantice" },
+    { "nazev": "Kudy z nudy: Přírodní koupací biotop Bantice", "url": "https://www.kudyznudy.cz/aktivity/prirodni-koupaci-biotop-bantice" }
+  ]
+}

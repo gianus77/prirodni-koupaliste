@@ -21,6 +21,9 @@
     "mhd": "Autobus z Českého Krumlova",
     "parking": "Parkoviště u pláže (v sezóně placené)"
   },
+  "30023": {
+    "displayName": "VN Letovice"
+  },
   "30025": {
     "overeno": false,
     "description": "Rozlehlá nádrž pod Pálavou. V létě zde hygienici pravidelně hlásí přemnožení sinic – v době zhoršené kvality se koupání nedoporučuje.",
@@ -37,7 +40,11 @@
     "depth": "až 4 m",
     "season": "červen–září",
     "mhd": "Autobus z Brna do Pasohlávek",
-    "parking": "Parkoviště v Pasohlávkách"
+    "parking": "Parkoviště v Pasohlávkách",
+    "displayName": "Nové Mlýny, Laguna 1"
+  },
+  "30026": {
+    "displayName": "Nové Mlýny, Laguna 2"
   },
   "30069": {
     "overeno": false,
@@ -281,7 +288,8 @@
     "depth": "až 10 m",
     "season": "červen–srpen",
     "mhd": "Autobus ze Znojma",
-    "parking": "Placené parkoviště u pláže"
+    "parking": "Placené parkoviště u pláže",
+    "displayName": "Vranovská přehrada, pláž Vranov"
   },
   "30171": {
     "overeno": false,
@@ -462,6 +470,20 @@
     "mhd": "Vlak do Brandýsa nad Labem, dále autobus 401",
     "parking": "Velké placené parkoviště u vstupu"
   },
+  "39916": {
+    "overeno": true,
+    "overenoDatum": "2026-11-27",
+    "displayName": "Koupaliště Luleč U Libuše",
+    "seoTitle": "Koupaliště Luleč: koupání v lomu se žulovou skluzavkou",
+    "seoDescription": "Koupaliště U Libuše v Lulči láká průzračnou vodou ze zatopeného lomu, žulovou skluzavkou a můstky. Jaká je otevírací doba a teplota vody? Poradíme.",
+    "description": "Koupaliště Luleč U Libuše je zatopený kamenolom 7 km od Vyškova s průzračnou vodou hlubokou až 14 m, žulovou skluzavkou, můstky a brouzdalištěm. Celý den stojí 100 Kč.",
+    "photo": "File:Luleč, koupaliště (01).jpg",
+    "photoAlt": "Koupaliště Luleč U Libuše, zatopený lom s průzračnou vodou a zeleným svahem",
+    "nameLoc": "na koupališti Luleč",
+    "fee": "100 Kč",
+    "depth": "až 14 m",
+    "web": "https://www.ulibuse.info/"
+  },
   "84084": {
     "displayName": "Koupaliště Motol",
     "slug": "koupaliste-motol",
@@ -566,6 +588,33 @@
     "parking": "Parkoviště Rokle (v sezóně placené)",
     "name": "Brněnská přehrada – Rokle a Osada"
   },
+  "249251": {
+    "overeno": true,
+    "overenoDatum": "2026-11-27",
+    "displayName": "Přírodní koupací biotop Bantice",
+    "seoTitle": "Přírodní koupací biotop Bantice: koupání bez chloru u Znojma",
+    "seoDescription": "Biotop Bantice u Znojma vás čeká s čistou vodou bez chloru, brouzdalištěm a hřištěm. Celý den stojí jen 60 Kč, od 17 hodin 50 Kč. Mrkněte, co vás čeká.",
+    "description": "Přírodní koupací biotop Bantice u Znojma čistí vodu rostlinami bez chloru. Má část pro plavce a neplavce, brouzdaliště a hřiště. Celý den stojí 60 Kč.",
+    "nameLoc": "v biotopu Bantice",
+    "fee": "60 Kč",
+    "web": "https://www.bantice.cz/koupaliste-a-sportovni-areal"
+  },
+  "249253": {
+    "overeno": true,
+    "overenoDatum": "2026-11-27",
+    "slug": "biotop-bohuslavice",
+    "oldSlugs": [
+      "prirodni-biotop-bohuslavice-u-kyjova"
+    ],
+    "displayName": "Biotop Bohuslavice",
+    "seoTitle": "Biotop Bohuslavice: koupání bez chloru kousek od Kyjova",
+    "seoDescription": "Biotop Bohuslavice u Kyjova láká čistou vodou bez chloru, brouzdalištěm a nízkou cenou. Vstup za 50 Kč, večer jen 30 Kč. Mrkněte na otevírací dobu.",
+    "description": "Biotop Bohuslavice u Kyjova je přírodní koupaliště bez chloru s hloubkou až 2,85 m, brouzdalištěm a dětským hřištěm. Dospělý zaplatí 50 Kč, po 19. hodině 30 Kč.",
+    "photoAlt": "Biotop Bohuslavice u Kyjova s koupací plochou a travnatým břehem",
+    "nameLoc": "v biotopu Bohuslavice",
+    "fee": "50 Kč",
+    "web": "https://www.tskyjov.cz/sprava-biotopu-bohuslavice/"
+  },
   "312893": {
     "displayName": "Biotop Radotín",
     "slug": "biotop-radotin",
@@ -628,7 +677,8 @@
     "depth": "až 2 m",
     "season": "červen–srpen",
     "mhd": "Tramvaj 12 – Komárovské nábřeží",
-    "parking": "Parkoviště u areálu"
+    "parking": "Parkoviště u areálu",
+    "displayName": "Biotop Brno-jih"
   },
   "1001444": {
     "overeno": true,
@@ -833,22 +883,26 @@
     ]
   },
   "1109090": {
-    "overeno": false,
-    "description": "Zatopený vápencový lom na okraji Mikulova s tyrkysovou vodou a výhledem na Svatý kopeček.",
-    "fee": "70 Kč",
+    "overeno": true,
+    "description": "Lom Janičův vrch u Mikulova je zatopený vápencový lom s tyrkysovou vodou a přírodní památka. V létě se platí vstup a u vody smí být najednou nejvýš 100 lidí.",
+    "fee": "80 Kč",
     "dog": false,
-    "amenities": [
-      "wc",
-      "obcerstveni",
-      "parkovani",
-      "detske"
+    "bottom": "kamenité břehy",
+    "depth": "asi 10 m",
+    "season": "15. 6. až 15. 9. placený režim",
+    "parking": "U lomu za 100 Kč",
+    "overenoDatum": "2026-11-27",
+    "slug": "lom-janicuv-vrch",
+    "oldSlugs": [
+      "lom-janicuv-vrch-mikulov"
     ],
-    "bottom": "kamenité",
-    "entry": "prudký",
-    "depth": "až 12 m",
-    "season": "červen–srpen",
-    "mhd": "Vlak do Mikulova, 20 min pěšky",
-    "parking": "Parkoviště u areálu"
+    "displayName": "Lom Janičův vrch",
+    "seoTitle": "Lom Janičův vrch: tyrkysové koupání v zatopeném lomu Mikulov",
+    "seoDescription": "Zatopený lom Mikulov na Janičově vrchu je přírodní památka s tyrkysovou vodou. Kolik stojí vstup, kdy je otevřeno a jak hluboký je lom? Poradíme.",
+    "photo": "File:Janičův vrch prosinec 2020 pohled seshora naproti.jpg",
+    "photoAlt": "Lom Janičův vrch u Mikulova s tyrkysovým jezerem pod vápencovými stěnami",
+    "nameLoc": "v lomu Janičův vrch",
+    "web": "https://www.lommikulov.cz/"
   },
   "1136722": {
     "displayName": "Koupaliště Džbán",
