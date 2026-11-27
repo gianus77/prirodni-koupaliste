@@ -1,0 +1,170 @@
+{
+  "id": 334317,
+  "h1": "Biotop Brno-jih na Komárově: přírodní koupaliště v Brně",
+  "eyebrow": "Koupací biotop · Brno-Komárov, okres Brno-město",
+  "weatherWhere": "v Brně",
+  "faqName": "biotopu Brno-jih",
+  "nearbyH2": "Další přírodní koupání v Brně a okolí",
+  "lead": "Koupaliště biotop Brno-jih na Komárově je první brněnský veřejný koupací biotop. Vodu tu místo chloru čistí rostliny, plavci mají hloubku až 3 m a nejmenší děti vlastní brouzdaliště. Dospělý zaplatí za celý den 230 Kč, po 15. hodině 150 Kč. Tramvaj 12 vás doveze skoro až ke vchodu.",
+  "updated": "2026-11-27",
+  "keywords": {
+    "primary": "koupaliště biotop Brno-jih",
+    "secondary": ["biotop Brno", "biotop Brno-jih", "biotop Komárov", "biotop Brno ceník", "biotop Brno otevírací doba", "přírodní koupaliště Brno", "koupaliště Brno-jih"]
+  },
+  "kpis": [
+    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
+    { "kind": "status" },
+    { "icon": "ticket", "value": "230", "unit": "Kč", "label": "zaplatí dospělý za den, po 15 hodině 150 Kč", "href": "#cenik" },
+    { "icon": "depth", "value": "3", "pre": "až", "unit": "m", "label": "je hloubka v části pro plavce", "href": "#biotop" },
+    { "kind": "quality", "label": "rozborů za 5 let vyhovělo" }
+  ],
+  "status": {
+    "pool": [
+      { "from": "2026-06-01", "to": "2026-06-30", "days": { "1": ["12:00", "20:00"], "2": ["10:00", "20:00"], "3": ["10:00", "20:00"], "4": ["10:00", "20:00"], "5": ["10:00", "20:00"], "6": ["10:00", "20:00"], "0": ["10:00", "20:00"] } },
+      { "from": "2026-07-01", "to": "2026-08-31", "days": { "1": ["12:00", "20:00"], "2": ["09:00", "20:00"], "3": ["09:00", "20:00"], "4": ["09:00", "20:00"], "5": ["09:00", "20:00"], "6": ["09:00", "20:00"], "0": ["09:00", "20:00"] } },
+      { "from": "2026-09-01", "to": "2026-09-15", "days": { "1": ["12:00", "20:00"], "2": ["10:00", "20:00"], "3": ["10:00", "20:00"], "4": ["10:00", "20:00"], "5": ["10:00", "20:00"], "6": ["10:00", "20:00"], "0": ["10:00", "20:00"] } }
+    ],
+    "offText": "Biotop je otevřený od června do září. Termín otevření sezóny 2027 zveřejní provozovatel na svém webu."
+  },
+  "links": [
+    { "icon": "ticket", "label": "Ceník a otevírací doba", "sub": "Koupaliště Brno-jih", "url": "https://www.biotopbrno.cz/" },
+    { "icon": "flask", "label": "Rozbory vody", "sub": "KHS Jihomoravského kraje", "url": "https://www.khsbrno.cz/" },
+    { "icon": "map", "label": "Mapa a trasa", "sub": "Mapy.com", "url": "https://mapy.com/cs/?q=Biotop%20Brno-jih%20K%20L%C3%A1vce" }
+  ],
+  "sections": [
+    {
+      "type": "prices",
+      "id": "cenik",
+      "nav": "Ceník",
+      "icon": "ticket",
+      "h2": "Biotop Brno: ceník vstupného",
+      "html": "<p>Celodenní vstup pro dospělého stojí 230 Kč, odpoledne po 15. hodině jen 150 Kč. Děti od 6 do 15 let, senioři nad 65 let a držitelé průkazu ZTP zaplatí 120 Kč, děti do 5 let mají vstup zdarma. Rodina se dvěma dospělými a až třemi dětmi vyjde na 600 Kč. Vstupenka platí jen v den nákupu a po odchodu z areálu propadá.</p>",
+      "tabs": [
+        { "label": "Celý den", "cols": ["Kdo", "Cena"], "rows": [["Dospělý", "230 Kč"], ["Dítě 6 až 15 let, senior 65+, ZTP", "120 Kč"], ["Rodina (2 dospělí + až 3 děti)", "600 Kč"], ["Dítě do 5 let", "zdarma"]] },
+        { "label": "Po 15 hodině", "cols": ["Kdo", "Cena"], "rows": [["Dospělý", "150 Kč"], ["Dítě 6 až 15 let, senior 65+, ZTP", "90 Kč"]] },
+        { "label": "Permanentky a služby", "cols": ["Co", "Cena"], "rows": [["Hodinová permanentka 50×", "1 650 Kč"], ["Hodinová permanentka 100×", "2 950 Kč"], ["Doplatek ke kartě Multisport", "100 Kč, po 15 h 30 Kč"], ["Lehátko nebo slunečník", "90 Kč na den"], ["Plážový volejbal", "300 Kč za hodinu"]] }
+      ],
+      "source": "Ceník podle webu <a href=\"https://www.biotopbrno.cz/\" target=\"_blank\" rel=\"noopener\">biotopbrno.cz</a> (rok platnosti provozovatel neuvádí)."
+    },
+    {
+      "type": "hours",
+      "id": "oteviraci-doba",
+      "nav": "Otevírací doba",
+      "h2": "Biotop Brno: otevírací doba",
+      "html": "<p>Sezóna na Komárově trvá od června do září. V pondělí se otevírá až ve 12 hodin, ostatní dny už dopoledne. V hlavní sezóně, tedy v červenci a srpnu, můžete vyrazit od 9 hodin. Zavírá se vždy ve 20 hodin.</p>",
+      "rows": [
+        { "label": "Pondělí (červen až září)", "time": "12 až 20 hodin", "icon": "calendar" },
+        { "label": "Úterý až neděle, červen a září", "time": "10 až 20 hodin", "icon": "leaf" },
+        { "label": "Úterý až neděle, červenec a srpen", "time": "9 až 20 hodin", "icon": "sun" }
+      ],
+      "note": "Pokladna v sezóně: telefon 778 726 953, e-mail info@biotopbrno.cz."
+    },
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Kvalita vody v biotopu Brno-jih",
+      "html": "<p>Hygienici sledují biotop od roku {firstYear}. {seasonVerdict} Za posledních pět sezón dostala voda v 53 z 54 rozborů nejlepší stupeň 1, jedinou výjimkou byl stupeň 2 na konci srpna 2026. Celkem vyhovělo {reliability} % rozborů.</p>",
+      "temp": "<p><b>Teplotu vody</b> provozovatel průběžně nezveřejňuje. Stav vody ověříte v rozborech hygieniků.</p>"
+    },
+    {
+      "type": "howitworks",
+      "id": "biotop",
+      "nav": "Biotop",
+      "h2": "Jak funguje biotop na Komárově",
+      "html": "<p>Ovální bazén má plochu 2 750 m² a dělí se na tři části. Vodu bez chemie čistí filtrační a regenerační zóna s rostlinami o ploše asi 1 500 m². Plavecká část má 780 m² a hloubku 2 až 3 m, neplavecká 480 m² a hloubku 1 až 1,5 m.</p>",
+      "diagram": { "a": ["Koupací bazén", "2 750 m², až 3 m"], "b": ["Čisticí zóna", "rostliny, asi 1 500 m²"] },
+      "steps": [
+        ["drop", "Plavci", "780 m², 2 až 3 m"],
+        ["buoy", "Neplavci", "480 m², 1 až 1,5 m"],
+        ["leaf", "Rostlinná zóna", "čistí vodu bez chloru"]
+      ]
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi",
+      "h2": "Biotop Brno-jih s dětmi",
+      "html": "<p>S malými dětmi se vydejte do brouzdaliště o ploše 200 m² s hloubkou do 40 cm. Starší děti zvládnou neplaveckou část do 1,5 m. Děti do 5 let mají vstup zdarma a nad bezpečím u vody bdí plavčík. Jednorázové pleny do vody koupíte za 40 Kč.</p>",
+      "depth": [["0,4 m", "brouzdaliště", 13], ["1,5 m", "neplavci", 50], ["3 m", "plavci", 100]],
+      "points": ["brouzdaliště 200 m²", "plavčík a ošetřovna", "děti do 5 let zdarma", "rodinné vstupné 600 Kč"]
+    },
+    {
+      "type": "facilities",
+      "id": "areal",
+      "nav": "Areál",
+      "h2": "Co najdete v areálu biotopu Brno",
+      "html": "<p>Areál má přes 20 000 m² trávníků a stínu. Za den sem smí až 2 500 lidí, o horkých víkendech proto počítejte s plnou loukou. Platit můžete i kartou.</p>",
+      "items": [
+        ["cup", "Restaurace", "teplá jídla a točené pivo, vlastní zahrádka"],
+        ["shower", "Šatny a WC", "uzamykatelné skříňky, sprchy jen venkovní"],
+        ["buoy", "Plavčík", "stanoviště s ošetřovnou"],
+        ["sun", "Plážový volejbal", "300 Kč za hodinu"],
+        ["parking", "Parkoviště", "přímo před areálem"]
+      ]
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se dostat na biotop Komárov",
+      "html": "<p>Biotop leží na jihu Brna v ulici K Lávce, kousek od Svratky. Nejpohodlnější je MHD, tramvají 12 dojedete až na Komárov.</p>",
+      "address": "K Lávce 578/15, 619 00 Brno-Horní Heršpice",
+      "tabs": [
+        { "mode": "tram", "label": "Tramvají", "lines": ["12"], "text": "Tramvají 12 na konečnou Komárov, odtud je to k biotopu pár minut pěšky." },
+        { "mode": "bus", "label": "Autobusem", "lines": ["49", "50"], "text": "Autobusy 49 a 50 na zastávku Kšírova." },
+        { "mode": "car", "label": "Autem", "lines": [], "text": "Parkoviště je přímo před areálem. Když je plno, zkuste Dufkovo nábřeží vedle Jižanského dvorku." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "historie",
+      "nav": "Historie",
+      "icon": "calendar",
+      "h2": "Biotop Brno-jih: jak vznikl",
+      "html": "<p>Biotop na Komárově postavila městská část Brno-jih a provozuje ho její příspěvková organizace Koupaliště Brno-jih. Šlo o první veřejný přírodní koupací biotop v Brně.</p>",
+      "items": [
+        ["2014", "Biotop se slavnostně otevírá 8. října."],
+        ["2015", "První celá sezóna, hygienici začínají sledovat kvalitu vody."],
+        ["2026", "Všechny letní rozbory vyhověly, jen jeden měl stupeň 2."]
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Brno-jih, nebo Kovalovice",
+      "icon": "wave",
+      "h2": "Biotop Brno-jih, nebo biotop Kovalovice?",
+      "html": "<p>Komárov má výhodu městské tramvaje, větší areál a delší sezónu od června do září. Kovalovice za Brnem jsou menší a výrazně levnější, otevírají ale jen v červenci a srpnu a dojedete tam hlavně autem.</p>",
+      "other": "249250",
+      "rows": [
+        ["Vstup pro dospělého", "230 Kč", "100 Kč"],
+        ["Hloubka pro plavce", "až 3 m", "až 4,2 m"],
+        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
+        ["Sezóna", "červen až září", "červenec a srpen"],
+        ["Odkud", "Brno, tramvaj 12", "15 km východně od Brna"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kolik stojí vstup na biotop Brno-jih?", "Dospělý zaplatí za celý den 230 Kč, po 15. hodině 150 Kč. Děti od 6 do 15 let, senioři a ZTP zaplatí 120 Kč, odpoledne 90 Kč, děti do 5 let mají vstup zdarma. Rodinné vstupné stojí 600 Kč."],
+    ["Jaká je otevírací doba biotopu Brno?", "V pondělí od 12 do 20 hodin, v ostatní dny v červnu a září od 10 do 20 hodin, v červenci a srpnu od 9 do 20 hodin."],
+    ["Jak se dostanu na biotop Komárov MHD?", "Tramvají 12 na konečnou Komárov nebo autobusy 49 a 50 na zastávku Kšírova."],
+    ["Jak hluboký je biotop Brno-jih?", "Plavecká část má hloubku 2 až 3 m, neplavecká 1 až 1,5 m a brouzdaliště do 40 cm."],
+    ["Jaká je kvalita vody v biotopu Brno-jih?", "Výborná. Při posledním odběru měla voda stupeň {lastQ} a za pět let dostala v 53 z 54 rozborů nejlepší stupeň 1."],
+    ["Jak se čistí voda v biotopu Brno-jih?", "Bez chemie. Vodu čistí filtrační a regenerační zóna s rostlinami o ploše asi 1 500 m²."],
+    ["Dá se na biotopu Brno-jih najíst?", "Ano, v areálu je restaurace s teplými jídly a točenými nápoji a vlastní zahrádkou."]
+  ],
+  "schema": {
+    "address": { "streetAddress": "K Lávce 578/15", "postalCode": "619 00", "addressLocality": "Brno", "addressRegion": "Jihomoravský kraj" },
+    "telephone": "+420 778 726 953",
+    "email": "info@biotopbrno.cz",
+    "sameAs": ["https://www.biotopbrno.cz/"],
+    "priceRange": "90 až 600 Kč",
+    "operator": "Koupaliště Brno-jih, příspěvková organizace"
+  },
+  "sources": [
+    { "nazev": "Koupaliště Brno-jih: ceník a otevírací doba", "url": "https://www.biotopbrno.cz/" },
+    { "nazev": "GoToBrno: Přírodní koupací biotop Brno-jih", "url": "https://www.gotobrno.cz/misto/prirodni-koupaci-biotop-brno-jih/" }
+  ]
+}

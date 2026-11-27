@@ -29,12 +29,12 @@
         { "slug": "lom-janicuv-vrch", "title": "Lom Janičův vrch", "fee": "80 Kč za hodinu", "typeLabel": "zatopený lom", "text": "Tyrkysový zatopený vápencový lom u Mikulova a přírodní památka. Od 15. června do 15. září se platí vstup a u vody smí být najednou nejvýš 100 lidí." },
         { "slug": "prirodni-biotop-bantice", "title": "Přírodní koupací biotop Bantice", "fee": "60 Kč", "text": "Vesnický biotop bez chloru 12 km od Znojma s částí pro plavce i neplavce a brouzdalištěm. Patří k nejlevnějším na jižní Moravě." },
         { "slug": "biotop-bohuslavice", "title": "Biotop Bohuslavice", "fee": "50 Kč", "text": "Biotop u Kyjova s hloubkou pro plavce až 2,85 m, brouzdalištěm a dětským hřištěm. Po 19. hodině stojí vstup jen 30 Kč." },
-        { "slug": "prirodni-biotop-brno-jih", "title": "Biotop Brno-jih", "fee": "230 Kč", "text": "První brněnský veřejný koupací biotop z roku 2014 s plavčíkem, brouzdalištěm a částí pro plavce hlubokou až 3 m. Tramvají 12 dojedete až na Komárov." },
-        { "slug": "prirodni-biotop-kovalovice", "title": "Biotop Kovalovice", "fee": "100 Kč", "text": "Biotop kousek za Brnem s brouzdalištěm, plážovým volejbalem a parkovištěm pro 70 aut. Psi do areálu nesmějí." },
+        { "slug": "biotop-brno-jih", "title": "Biotop Brno-jih", "fee": "230 Kč", "text": "První brněnský veřejný koupací biotop z roku 2014 s plavčíkem, brouzdalištěm a částí pro plavce hlubokou až 3 m. Tramvají 12 dojedete až na Komárov." },
+        { "slug": "biotop-kovalovice", "title": "Biotop Kovalovice", "fee": "100 Kč", "text": "Biotop kousek za Brnem s brouzdalištěm, plážovým volejbalem a parkovištěm pro 70 aut. Psi do areálu nesmějí." },
         { "slug": "prirodni-biotop-oslavany", "title": "Biotop Oslavany", "fee": "80 Kč", "text": "Koupací jezero v zámecké zahradě s dětským vodním světem a brouzdalištěm. Denně sem smí nejvýš 500 návštěvníků." },
-        { "slug": "rosice-prirodni-biotop-zatoka", "title": "Biotop Zátoka Rosice", "fee": "na webu neuvedeno", "text": "Nový koupací biotop v Rosicích u Brna, který se po rekonstrukci otevřel v roce 2026. Všech 43 rozborů v první sezóně dostalo nejlepší stupeň 1." },
-        { "slug": "vranovska-prehrada-plaz-vranov", "title": "Vranovská přehrada", "fee": "na webu neuvedeno", "typeLabel": "přehrada", "text": "Pláž ve Vranově nad Dyjí s písčitým pozvolným vstupem, půjčovnou loděk a lodní dopravou po přehradě. Za pět let tu vyhověly všechny rozbory." },
-        { "slug": "vn-lucina", "title": "VN Lučina", "fee": "na webu neuvedeno", "typeLabel": "vodní nádrž", "text": "Nádrž u Tvarožné Lhoty v CHKO Bílé Karpaty s autokempem a travnatými plážemi. Za pět let tu vyhověly všechny rozbory vody." },
+        { "slug": "koupaliste-rosice", "title": "Koupaliště Zátoka Rosice", "fee": "na webu neuvedeno", "text": "Nový koupací biotop v Rosicích u Brna, který se po rekonstrukci otevřel v roce 2026. Všech 43 rozborů v první sezóně dostalo nejlepší stupeň 1." },
+        { "slug": "vranovska-prehrada", "title": "Vranovská přehrada", "fee": "na webu neuvedeno", "typeLabel": "přehrada", "text": "Pláž ve Vranově nad Dyjí s písčitým pozvolným vstupem, půjčovnou loděk a lodní dopravou po přehradě. Za pět let tu vyhověly všechny rozbory." },
+        { "slug": "prehrada-lucina", "title": "Přehrada Lučina", "fee": "zdarma", "typeLabel": "vodní nádrž", "text": "Nádrž u Tvarožné Lhoty v CHKO Bílé Karpaty s autokempem a travnatými plážemi. Za pět let tu vyhověly všechny rozbory vody." },
         { "slug": "brnenska-prehrada-rokle-a-osada", "title": "Brněnská přehrada: Rokle a Osada", "fee": "na webu neuvedeno", "typeLabel": "přehrada", "text": "Největší vodní plocha u Brna v Bystrci. Na jaře bývá voda výborná, v srpnu 2026 se ale kvůli sinicím zhoršila až na stupeň 4." },
         { "slug": "brno-kninicky-vn-brnenska-prehrada-sokolske-koupaliste-molo", "title": "Brněnská přehrada: Sokolské koupaliště", "fee": "na webu neuvedeno", "typeLabel": "přehrada", "text": "Koupaliště na kníničském břehu Brněnské přehrady. Za pět let vyhovělo 83 % rozborů, v srpnu se voda zhoršuje." },
         { "slug": "brno-bystrc-vn-brnenska-prehrada-kozi-horka-breh", "title": "Brněnská přehrada: Kozí horka", "fee": "na webu neuvedeno", "typeLabel": "přehrada", "text": "Oblíbený břeh u Kozí horky v Bystrci. V srpnu 2026 tu hygienici naměřili stupeň 4." },
@@ -60,9 +60,9 @@
         "items": [
           ["koupaliste-lulec", "Luleč"],
           ["lom-janicuv-vrch", "Janičův vrch"],
-          ["prirodni-biotop-brno-jih", "Brno-jih"],
+          ["biotop-brno-jih", "Brno-jih"],
           ["prirodni-biotop-bantice", "Bantice"],
-          ["vranovska-prehrada-plaz-vranov", "Vranov"],
+          ["vranovska-prehrada", "Vranov"],
           ["brno-kninicky-vn-brnenska-prehrada-sokolske-koupaliste-molo", "Brněnská přehrada"],
           ["suchy-rybnik", "Suchý rybník"],
           ["vn-letovice-vranova", "Letovice"],
@@ -103,7 +103,7 @@
         "icon": "child",
         "title": "Kam s malými dětmi",
         "items": [
-          ["prirodni-biotop-brno-jih", "brouzdaliště 200 m² a plavčík", "buoy"],
+          ["biotop-brno-jih", "brouzdaliště 200 m² a plavčík", "buoy"],
           ["prirodni-biotop-oslavany", "dětský vodní svět s fontánou", "drop"],
           ["prirodni-biotop-bantice", "brouzdaliště 40 cm a neplavci 90 cm", "leaf"],
           ["koupaliste-lulec", "brouzdaliště a kamenná skluzavka", "sun"]
@@ -115,8 +115,8 @@
       "type": "transit",
       "h2": "Jak se ke koupalištím dostat MHD",
       "items": [
-        { "slug": "prirodni-biotop-brno-jih", "title": "Biotop Brno-jih", "mode": "tram", "lines": ["12"], "text": "Tramvají 12 na konečnou Komárov, autobusy 49 a 50 na zastávku Kšírova." },
-        { "slug": "prirodni-biotop-kovalovice", "title": "Biotop Kovalovice", "mode": "bus", "lines": ["702"], "text": "Autobusem 702 na zastávku Kovalovice u obecního úřadu, odtud asi 700 m pěšky." },
+        { "slug": "biotop-brno-jih", "title": "Biotop Brno-jih", "mode": "tram", "lines": ["12"], "text": "Tramvají 12 na konečnou Komárov, autobusy 49 a 50 na zastávku Kšírova." },
+        { "slug": "biotop-kovalovice", "title": "Biotop Kovalovice", "mode": "bus", "lines": ["702"], "text": "Autobusem 702 na zastávku Kovalovice u obecního úřadu, odtud asi 700 m pěšky." },
         { "slug": "koupaliste-lulec", "title": "Koupaliště Luleč", "mode": "bus", "lines": [], "text": "Na zastávku Luleč, obecní úřad. Z Vyškova je to do Lulče asi 7 km." }
       ]
     },
@@ -126,10 +126,10 @@
       "from": { "lat": 49.1951, "lng": 16.6068 },
       "html": "<p>Z Brna to máte k vodě blízko. Do 30 kilometrů od centra najdete několik biotopů, Brněnskou přehradu i zatopený lom v Lulči.</p>",
       "items": [
-        ["prirodni-biotop-brno-jih", "Brno, Komárov"],
+        ["biotop-brno-jih", "Brno, Komárov"],
         ["brnenska-prehrada-rokle-a-osada", "Brno, Bystrc"],
-        ["prirodni-biotop-kovalovice", "Kovalovice"],
-        ["rosice-prirodni-biotop-zatoka", "Rosice"],
+        ["biotop-kovalovice", "Kovalovice"],
+        ["koupaliste-rosice", "Rosice"],
         ["prirodni-biotop-oslavany", "Oslavany"],
         ["koupaliste-lulec", "Luleč u Vyškova"],
         ["jezirko-atlantis-rozdrojovice", "Rozdrojovice"]

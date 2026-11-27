@@ -1,0 +1,135 @@
+{
+  "id": 84050,
+  "h1": "Vodní nádrž Lučina u Tvarožné Lhoty: koupání na Slovácku",
+  "eyebrow": "Vodní nádrž · Tvarožná Lhota, okres Hodonín",
+  "weatherWhere": "u Tvarožné Lhoty",
+  "faqName": "přehrady Lučina",
+  "nearbyH2": "Další koupání na Slovácku a v okolí Hodonína",
+  "lead": "Přehrada Lučina leží v lesích na úpatí Bílých Karpat, asi 2 km nad obcí Tvarožná Lhota. Malá nádrž o ploše kolem 2 ha má travnaté pláže, skokanský můstek u hráze a štěrkovou plážičku pro děti. Za koupání se neplatí, jen za parkování 50 Kč na den. Voda tu podle obce nebyla od roku 2006 ani jednou nevhodná ke koupání.",
+  "updated": "2026-11-27",
+  "keywords": {
+    "primary": "přehrada Lučina",
+    "secondary": ["vodní nádrž Lučina", "koupaliště Lučina", "autokemp Lučina", "Lučina Tvarožná Lhota", "koupání Lučina", "koupaliště Lučina vstupné", "koupaliště Lučina kvalita vody"]
+  },
+  "kpis": [
+    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
+    { "kind": "quality", "label": "rozborů za 5 let vyhovělo" },
+    { "icon": "parking", "value": "50", "unit": "Kč", "label": "stojí parkování na celý den", "href": "#parkovani" },
+    { "icon": "wave", "value": "2", "pre": "asi", "unit": "ha", "label": "má vodní plocha nádrže", "href": "#plaze" },
+    { "kind": "status" }
+  ],
+  "status": {
+    "pool": [],
+    "alwaysOpen": true,
+    "offTitle": "Volné koupání, přístupné celý rok",
+    "offText": "Koupání je na vlastní nebezpečí, bez plavčíka. Veřejné WC jsou přes zimu zavřené."
+  },
+  "links": [
+    { "icon": "list", "label": "Rekreační oblast Lučina", "sub": "Obec Tvarožná Lhota", "url": "https://lucina.tvaroznalhota.cz/prehrada-lucina" },
+    { "icon": "flask", "label": "Rozbory vody", "sub": "KHS Jihomoravského kraje", "url": "https://www.khsbrno.cz/" },
+    { "icon": "map", "label": "Mapa přehrady", "sub": "Mapy.com", "url": "https://mapy.com/cs/?q=Vodn%C3%AD%20n%C3%A1dr%C5%BE%20Lu%C4%8Dina%20Tvaro%C5%BEn%C3%A1%20Lhota" }
+  ],
+  "sections": [
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Kvalita vody v přehradě Lučina",
+      "html": "<p>Hygienici sledují Lučinu od roku {firstYear}. {seasonVerdict} Za posledních pět sezón dostala voda ve 22 z 25 rozborů nejlepší stupeň 1 a třikrát stupeň 2, takže vyhovělo {reliability} % rozborů. Od roku 2024 dostal jedničku každý rozbor.</p>",
+      "temp": "<p><b>Teplotu vody</b> nikdo pravidelně neměří. Nádrž je malá a mělčí, v létě se proto ohřeje rychleji než velké přehrady.</p>"
+    },
+    {
+      "type": "cards",
+      "id": "plaze",
+      "nav": "Pláže",
+      "icon": "wave",
+      "h2": "Koupaliště Lučina: břehy a pláže",
+      "html": "<p>Nádrž má trojúhelníkový tvar. Dva břehy jsou betonové se schody do vody, třetí je přírodní pod lesem s pozvolným vstupem. Pláže jsou travnaté a koupe se na vlastní nebezpečí.</p>",
+      "cards": [
+        { "icon": "pier", "title": "U hráze", "text": "Betonový břeh se schody a můstkem na skákání do vody.", "points": ["skokanský můstek", "schody do vody", "travnatá pláž"] },
+        { "icon": "leaf", "title": "Pod lesem", "text": "Přírodní břeh ve stínu stromů.", "points": ["pozvolný vstup", "stín v odpoledních hodinách"] },
+        { "icon": "child", "title": "Na přítoku", "text": "Malá štěrková plážička, kterou mají rádi nejmenší.", "points": ["mělká voda", "štěrkové dno"] }
+      ]
+    },
+    {
+      "type": "html",
+      "id": "parkovani",
+      "nav": "Parkování",
+      "icon": "parking",
+      "h2": "Lučina: parkování a vstupné",
+      "html": "<p>Koupání na Lučině je zdarma, platí se jen parkování. Placené parkoviště se závorou u infocentra stojí 50 Kč na den a lístek platí od vjezdu do půlnoci. Parkoviště je otevřené nonstop, ale nehlídané. Lístek si schovejte, za ztracený zaplatíte 200 Kč.</p>"
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi",
+      "h2": "Přehrada Lučina s dětmi",
+      "html": "<p>S menšími dětmi zamiřte na štěrkovou plážičku u přítoku nebo na přírodní břeh pod lesem s pozvolným vstupem. U betonových břehů je voda hned hlubší. Plavčík tu není, děti mějte pořád na očích. Mladší 15 let smějí na nafukovací člun jen s dospělým.</p>",
+      "points": ["štěrková plážička u přítoku", "pozvolný vstup pod lesem", "bez plavčíka", "pumptrack a skillcentrum v rekreační oblasti"]
+    },
+    {
+      "type": "cards",
+      "id": "pravidla",
+      "nav": "Pravidla",
+      "icon": "alert",
+      "h2": "Pravidla na Lučině: psi, rybaření a čluny",
+      "html": "<p>Lučinu spravuje obec Tvarožná Lhota a její provozní řád stanovuje několik přísných zákazů. Buďte ohleduplní, ať voda zůstane tak čistá jako dosud.</p>",
+      "cards": [
+        { "icon": "paw", "title": "Psi", "text": "Koupání psů a dalších zvířat je přísně zakázané.", "points": ["pes do vody nesmí"] },
+        { "icon": "cross", "title": "Rybaření", "text": "Na Lučině se nerybaří.", "points": ["na ryby vyrazte na nádrž Kejda"] },
+        { "icon": "boat", "title": "Čluny", "text": "Jen gumové nafukovací čluny, žádné motory.", "points": ["děti do 15 let jen s dospělým"] },
+        { "icon": "tent", "title": "Stanování", "text": "Stanovat se smí jen v autokempu.", "points": ["mimo kemp je táboření zakázané"] }
+      ]
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se dostat k přehradě Lučina",
+      "html": "<p>Lučina leží asi 2 km nad obcí Tvarožná Lhota u Strážnice, v Chráněné krajinné oblasti Bílé Karpaty. Nejjednodušší je přijet autem.</p>",
+      "address": "Rekreační oblast Lučina, Tvarožná Lhota, 696 62",
+      "tabs": [
+        { "mode": "car", "label": "Autem", "lines": [], "text": "Z Tvarožné Lhoty po silnici do rekreační oblasti, parkoviště se závorou je u infocentra. Parkovné 50 Kč na den." },
+        { "mode": "walk", "label": "Pěšky", "lines": [], "text": "Z Tvarožné Lhoty je to k přehradě asi 2 km do kopce. Kousek odtud je rozhledna Travičná a salaš." }
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Lučina, nebo Žermanice",
+      "icon": "wave",
+      "h2": "Lučina u Tvarožné Lhoty, nebo Lučina na Žermanicích?",
+      "html": "<p>Pozor na stejné jméno. Lučina u Tvarožné Lhoty je malá lesní nádrž na Slovácku. Lučina na Žermanické přehradě je pláž na velké přehradě v Moravskoslezském kraji mezi Havířovem a Frýdkem-Místkem.</p>",
+      "other": "30065",
+      "rows": [
+        ["Kraj", "Jihomoravský", "Moravskoslezský"],
+        ["Velikost", "malá nádrž, asi 2 ha", "velká přehrada"],
+        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
+        ["Okolí", "Bílé Karpaty, Strážnice", "Beskydy, Havířov"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kolik stojí vstup na Lučinu?", "Koupání je zdarma. Platí se jen parkování 50 Kč na den, lístek platí od vjezdu do půlnoci."],
+    ["Jaká je kvalita vody v přehradě Lučina?", "Výborná. Při posledním odběru měla voda stupeň {lastQ} a za pět let vyhovělo {reliability} % rozborů. Podle obce tu nebyla nevhodná voda od roku 2006 ani jednou."],
+    ["Mohou psi na Lučině do vody?", "Ne. Koupání psů a jiných zvířat je v nádrži přísně zakázané."],
+    ["Dá se na Lučině rybařit?", "Ne, na Lučině je rybaření zakázané. Obec nabízí rybaření na nedaleké nádrži Kejda."],
+    ["Je přehrada Lučina vhodná pro děti?", "Ano, na přítoku je malá štěrková plážička a pod lesem přírodní břeh s pozvolným vstupem. Plavčík tu ale není."],
+    ["Kde se dá u Lučiny stanovat?", "Jen v autokempu. Mimo kemp je táboření v rekreační oblasti zakázané."],
+    ["Kde přesně leží přehrada Lučina?", "Asi 2 km nad obcí Tvarožná Lhota u Strážnice v okrese Hodonín, na úpatí Bílých Karpat."]
+  ],
+  "schema": {
+    "type": ["Reservoir", "TouristAttraction"],
+    "address": { "postalCode": "696 62", "addressLocality": "Tvarožná Lhota", "addressRegion": "Jihomoravský kraj" },
+    "telephone": "+420 518 337 726",
+    "sameAs": ["https://lucina.tvaroznalhota.cz/prehrada-lucina"],
+    "pets": false,
+    "priceRange": "parkování 50 Kč",
+    "operator": "Obec Tvarožná Lhota"
+  },
+  "sources": [
+    { "nazev": "Obec Tvarožná Lhota: přehrada Lučina", "url": "https://lucina.tvaroznalhota.cz/prehrada-lucina" },
+    { "nazev": "Obec Tvarožná Lhota: provozní řád rekreační oblasti Lučina", "url": "https://lucina.tvaroznalhota.cz/provozni-rad-ro-lucina" },
+    { "nazev": "Obec Tvarožná Lhota: parkování na Lučině", "url": "https://lucina.tvaroznalhota.cz/parkovani-na-lucine" }
+  ]
+}

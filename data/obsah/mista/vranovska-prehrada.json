@@ -1,0 +1,145 @@
+{
+  "id": 30154,
+  "h1": "Koupání na Vranovské přehradě: Vranovská pláž a okolí hráze",
+  "eyebrow": "Přehrada · Vranov nad Dyjí, okres Znojmo",
+  "weatherWhere": "ve Vranově nad Dyjí",
+  "faqName": "Vranovské přehrady",
+  "nearbyH2": "Další koupání na Znojemsku a v Podyjí",
+  "lead": "Vranovská přehrada, přezdívaná Moravský Jadran, se táhne 30 km údolím Dyje pod Vranovským zámkem. Hlavní koupaliště je Vranovská pláž s písčitými plážemi a pozvolným vstupem do vody. Hygienici tu měří vodu od roku 2006 a za posledních pět let dostala vždy nejlepší známku. Koupe se od začátku června do poloviny září.",
+  "updated": "2026-11-27",
+  "keywords": {
+    "primary": "Vranovská přehrada",
+    "secondary": ["Vranovská pláž", "camping Vranovská pláž", "hráz Vranovské přehrady", "lodní doprava Vranov", "Vranovská přehrada koupání", "Vranovská přehrada ubytování", "Lančovská zátoka"]
+  },
+  "kpis": [
+    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
+    { "kind": "quality", "label": "rozborů za 5 let vyhovělo" },
+    { "icon": "wave", "value": "30", "unit": "km", "label": "je přehrada dlouhá", "href": "#vodni-dilo" },
+    { "icon": "depth", "value": "60", "unit": "m", "label": "měří hráz na výšku", "href": "#vodni-dilo" },
+    { "kind": "status" }
+  ],
+  "status": {
+    "pool": [],
+    "alwaysOpen": true,
+    "offTitle": "Přehrada přístupná celý rok",
+    "offText": "Koupací sezóna trvá od začátku června do poloviny září."
+  },
+  "links": [
+    { "icon": "tent", "label": "Kemp Vranovská pláž", "sub": "ubytování a aktivity", "url": "https://www.vranovska-plaz.cz/" },
+    { "icon": "boat", "label": "Lodní doprava Vranov", "sub": "jízdní řád a ceník", "url": "https://www.lodnidopravavranov.cz/" },
+    { "icon": "flask", "label": "Rozbory vody", "sub": "KHS Jihomoravského kraje", "url": "https://www.khsbrno.cz/index.php?stav_menu=koupaliste_vranov" }
+  ],
+  "sections": [
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Vranovská přehrada: kvalita vody ke koupání",
+      "html": "<p>Hygienici odebírají vzorky na Vranovské pláži od roku {firstYear}. {seasonVerdict} Za posledních pět sezón dostala voda ve všech 34 rozborech nejlepší stupeň 1, tedy {reliability} % vyhovujících výsledků. Sinice tu v posledních letech koupání nekazily.</p>",
+      "temp": "<p><b>Teplotu vody</b> nikdo pravidelně nezveřejňuje. Přehrada je hluboká, v červnu proto bývá voda chladnější než v rybnících.</p>"
+    },
+    {
+      "type": "cards",
+      "id": "plaze",
+      "nav": "Pláže",
+      "icon": "wave",
+      "h2": "Vranovská pláž a další místa ke koupání",
+      "html": "<p>Kolem Vranova nad Dyjí jsou čtyři rekreační střediska: Hráz, Vranovská pláž, Lančovská zátoka a Švýcarská zátoka. Hygienici sledují vodu na Vranovské pláži, kde je i nejvíc zázemí.</p>",
+      "cards": [
+        { "icon": "sun", "title": "Vranovská pláž", "text": "Hlavní pláž přehrady s rodinným kempem.", "points": ["písčité pláže s pozvolným vstupem", "lanový park a půjčovna", "dětské hřiště a letní kino"] },
+        { "icon": "pier", "title": "U hráze", "text": "Středisko přímo pod hrází s přístavištěm lodí.", "points": ["nástupiště lodní dopravy", "procházka po koruně hráze"] },
+        { "icon": "leaf", "title": "Lančovská zátoka", "text": "Klidnější zátoka proti proudu, zastávka lodí.", "points": ["loď z Vranova za 60 Kč"] },
+        { "icon": "wave", "title": "Švýcarská zátoka", "text": "Zátoka v místě, kde se lámal kámen na stavbu hráze.", "points": ["chatová oblast"] }
+      ]
+    },
+    {
+      "type": "prices",
+      "id": "lodni-doprava",
+      "nav": "Lodní doprava",
+      "icon": "boat",
+      "h2": "Lodní doprava Vranov: ceník plaveb",
+      "html": "<p>Z nástupišť u hráze vyplouvají lodě Valentýna, Viktorie a Poseidon. Linkové lodě vás dovezou do Lančova nebo na Bítov, vyhlídkové okruhy se vracejí zpátky k hrázi. Platí se jen v hotovosti a dítě do 3 let jede zdarma.</p>",
+      "tabs": [
+        { "label": "Linkové plavby", "cols": ["Z Vranova, hráze", "Tam", "Tam a zpět"], "rows": [["Lančov", "60 / 40 Kč", "120 / 80 Kč"], ["Bítov, kemp Horka", "200 / 120 Kč", "330 / 180 Kč"], ["Bítov, hrad", "250 / 130 Kč", "380 / 220 Kč"]] },
+        { "label": "Vyhlídkové okruhy", "cols": ["Okruh", "Dospělý", "Dítě do 15 let"], "rows": [["Malý, k Chvalaticím (60 min)", "250 Kč", "130 Kč"], ["Velký, k hradu Bítov (120 min)", "380 Kč", "220 Kč"], ["Rodinná jízdenka 2 + 2", "malý okruh 630 Kč", "velký okruh 980 Kč"]] },
+        { "label": "Příplatky", "cols": ["Co", "Cena"], "rows": [["Pes nebo kočárek", "60 Kč"], ["Kolo", "100 Kč"], ["Dítě do 3 let", "zdarma"]] }
+      ],
+      "source": "Ceník 2026 podle <a href=\"https://www.lodnidopravavranov.cz/cenik\" target=\"_blank\" rel=\"noopener\">Lodní dopravy Vranov</a>. U linkových plaveb je první cena pro dospělé, druhá pro děti do 15 let."
+    },
+    {
+      "type": "html",
+      "id": "ubytovani",
+      "nav": "Ubytování",
+      "icon": "tent",
+      "h2": "Camping Vranovská pláž a ubytování u přehrady",
+      "html": "<p>Kemp Vranovská pláž leží přímo na hlavní pláži přehrady. Vybírat můžete z mobilheimů, chatek, penzionu Gaudeo nebo místa pro stan a karavan. Kolem pláže jsou i chatové osady U Tobogánu, Sobotín a U Lesa. Ceny a volné termíny najdete v online rezervaci kempu.</p><p>V kempu je dětská herna, lanový park, půjčovna, letní kino a animační programy pro děti.</p>"
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi",
+      "h2": "Vranovská přehrada s dětmi",
+      "html": "<p>S dětmi je nejlepší Vranovská pláž. Písčité dno s pozvolným vstupem děti ocení a kemp má hřiště, dětskou hernu, loutkové divadlo i výtvarnou dílničku. Plavba lodí k hradu Bítov je zážitek pro celou rodinu a dítě do 3 let jede zdarma.</p>",
+      "points": ["písčitá pláž s pozvolným vstupem", "dětské hřiště a herna", "lanový park", "výlet lodí na hrad Bítov"]
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se dostat na Vranovskou přehradu",
+      "html": "<p>Vranov nad Dyjí leží na Znojemsku, asi 20 km od Znojma. K hrázi i k pláži se dá dojet autem, mezi středisky pak můžete přejíždět lodí.</p>",
+      "address": "Vranovská pláž, 671 03 Vranov nad Dyjí",
+      "tabs": [
+        { "mode": "car", "label": "Autem", "lines": [], "text": "Ze Znojma do Vranova nad Dyjí, pak k hrázi nebo na Vranovskou pláž." },
+        { "mode": "bus", "label": "Autobusem", "lines": [], "text": "Ze Znojma jezdí autobusy do Vranova nad Dyjí. Aktuální spoje najdete v IDOS." },
+        { "mode": "boat", "label": "Lodí", "lines": [], "text": "Mezi hrází, Lančovem a Bítovem jezdí v sezóně linkové lodě, nástupiště č. 1 a 2 jsou u hráze." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "vodni-dilo",
+      "nav": "Vodní dílo",
+      "icon": "calendar",
+      "h2": "Hráz Vranovské přehrady: historie a fakta",
+      "html": "<p>Hráz Vranovské přehrady je vysoká 60 m a v koruně měří 292 m. Nádrž zaplavuje 762,5 ha a táhne se 30 km proti proudu Dyje. Elektřinu tu vyrábějí tři Francisovy turbíny, každá o výkonu 5,4 MW.</p>",
+      "items": [
+        ["1930", "Začíná stavba přehrady, kámen se láme v dnešní Švýcarské zátoce."],
+        ["1933", "Hráz je dostavěná."],
+        ["1934", "Přehrada se uvádí do provozu."],
+        ["2006", "Hygienici začínají sledovat vodu na Vranovské pláži."]
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Vranov, nebo Dalešice",
+      "icon": "wave",
+      "h2": "Vranovská, nebo Dalešická přehrada?",
+      "html": "<p>Obě přehrady leží v hlubokých údolích a obě mají lodní dopravu. Vranov nabízí písčitou pláž s velkým rodinným kempem a zámek nad hrází. Dalešice na Vysočině jsou divočejší a klidnější.</p>",
+      "other": "307276",
+      "rows": [
+        ["Kraj", "Jihomoravský", "Vysočina"],
+        ["Pláž", "písčitá, pozvolný vstup", "Koněšínská pláž"],
+        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Je voda ve Vranovské přehradě vhodná ke koupání?", "Ano. Při posledním odběru měla voda stupeň {lastQ} a za pět let dostala ve všech 34 rozborech nejlepší stupeň 1."],
+    ["Kolik stojí lodní doprava na Vranovské přehradě?", "Z hráze do Lančova stojí jízdenka 60 Kč, k hradu Bítov 250 Kč. Velký vyhlídkový okruh vyjde dospělého na 380 Kč, malý na 250 Kč. Platí se jen v hotovosti."],
+    ["Kde je na Vranovské přehradě pláž?", "Hlavní je Vranovská pláž s písčitými plážemi a pozvolným vstupem. Další střediska jsou u hráze, v Lančovské a Švýcarské zátoce."],
+    ["Mohou psi na loď po Vranovské přehradě?", "Ano, s náhubkem nebo v přepravním boxu. Za psa se platí 60 Kč."],
+    ["Jak velká je Vranovská přehrada?", "Nádrž má 762,5 ha a je dlouhá 30 km. Hráz je vysoká 60 m a v koruně měří 292 m."],
+    ["Kdy byla postavena Vranovská přehrada?", "Stavba trvala od roku 1930 do roku 1933, do provozu se přehrada uvedla v roce 1934."],
+    ["Kdy je koupací sezóna na Vranovské přehradě?", "Od začátku června do poloviny září."]
+  ],
+  "schema": {
+    "type": ["Reservoir", "TouristAttraction"],
+    "address": { "postalCode": "671 03", "addressLocality": "Vranov nad Dyjí", "addressRegion": "Jihomoravský kraj" },
+    "sameAs": ["https://www.vranovska-plaz.cz/", "https://cs.wikipedia.org/wiki/Vranovsk%C3%A1_p%C5%99ehradn%C3%AD_n%C3%A1dr%C5%BE"]
+  },
+  "sources": [
+    { "nazev": "Lodní doprava Vranov: ceník a informace o přehradě", "url": "https://www.lodnidopravavranov.cz/" },
+    { "nazev": "Vranovská pláž: kemp, ubytování a aktivity", "url": "https://www.vranovska-plaz.cz/" }
+  ]
+}

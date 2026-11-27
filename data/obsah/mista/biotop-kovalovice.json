@@ -1,0 +1,167 @@
+{
+  "id": 249250,
+  "h1": "Přírodní koupací biotop Kovalovice: čistá voda kousek za Brnem",
+  "eyebrow": "Koupací biotop · Kovalovice, okres Brno-venkov",
+  "weatherWhere": "v Kovalovicích",
+  "faqName": "biotopu Kovalovice",
+  "nearbyH2": "Další přírodní koupání u Brna",
+  "lead": "Biotop Kovalovice leží asi 15 km východně od Brna a patří k nejstarším koupacím biotopům u nás. Otevřel se už v roce 2007. Vodu čistí čtyři laguny s rostlinami, plavci mají hloubku až 4,2 m a děti oblázkový mělčí kraj i brouzdaliště. Dospělý zaplatí 100 Kč, po 16. hodině jen 70 Kč.",
+  "updated": "2026-11-27",
+  "keywords": {
+    "primary": "biotop Kovalovice",
+    "secondary": ["přírodní koupací biotop Kovalovice", "kovalovice biotop", "koupaliště Kovalovice", "přírodní biotop Kovalovice", "kovalovice biotop ceník", "kovalovice biotop vstupné", "kovalovice biotop kvalita vody"]
+  },
+  "kpis": [
+    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
+    { "kind": "status" },
+    { "icon": "ticket", "value": "100", "unit": "Kč", "label": "zaplatí dospělý, po 16 hodině 70 Kč", "href": "#cenik" },
+    { "icon": "depth", "value": "4,2", "pre": "až", "unit": "m", "label": "je hloubka v části pro plavce", "href": "#biotop" },
+    { "kind": "quality", "label": "rozborů za 5 let vyhovělo" }
+  ],
+  "status": {
+    "pool": [
+      { "from": "2026-07-01", "to": "2026-08-31", "open": "10:00", "close": "20:00" }
+    ],
+    "poolSeasonEnd": "2026-08-31",
+    "offText": "Biotop je otevřený v červenci a srpnu denně od 10 do 20 hodin."
+  },
+  "links": [
+    { "icon": "ticket", "label": "Ceník a otevírací doba", "sub": "Obec Kovalovice", "url": "https://www.kovalovice.cz/obec-1/prirodni-koupaci-biotop/" },
+    { "icon": "flask", "label": "Rozbory vody", "sub": "KHS Jihomoravského kraje", "url": "https://www.khsbrno.cz/" },
+    { "icon": "map", "label": "Mapa a trasa", "sub": "Mapy.com", "url": "https://mapy.com/cs/?q=P%C5%99%C3%ADrodn%C3%AD%20koupac%C3%AD%20biotop%20Kovalovice" }
+  ],
+  "sections": [
+    {
+      "type": "prices",
+      "id": "cenik",
+      "nav": "Ceník",
+      "icon": "ticket",
+      "h2": "Biotop Kovalovice: ceník vstupného",
+      "html": "<p>Koupání v Kovalovicích vyjde příjemně levně. Dospělý zaplatí 100 Kč, děti od 4 let, studenti, senioři a držitelé ZTP 80 Kč. Po 16. hodině je vstup o 20 až 30 Kč levnější a děti do 3 let mají vstup zdarma. Kdo sem jezdí často, ušetří s permanentkou.</p>",
+      "tabs": [
+        { "label": "Vstup", "cols": ["Kdo", "Celý den", "Po 16 h"], "rows": [["Dospělý", "100 Kč", "70 Kč"], ["Dítě od 4 let, student, senior, ZTP", "80 Kč", "60 Kč"], ["Dítě do 3 let", "zdarma", "zdarma"]] },
+        { "label": "Permanentka", "cols": ["Kdo", "Na sezónu"], "rows": [["Dospělý", "1 300 Kč"], ["Dítě", "1 000 Kč"]] },
+        { "label": "Volejbal", "cols": ["Co", "Cena"], "rows": [["Rezervace hřiště na plážový volejbal", "100 Kč za hodinu"]] }
+      ],
+      "source": "Ceník podle webu <a href=\"https://www.kovalovice.cz/obec-1/prirodni-koupaci-biotop/\" target=\"_blank\" rel=\"noopener\">obce Kovalovice</a> (rok platnosti obec neuvádí)."
+    },
+    {
+      "type": "hours",
+      "id": "oteviraci-doba",
+      "nav": "Otevírací doba",
+      "h2": "Biotop Kovalovice: otevírací doba",
+      "html": "<p>Biotop otvírá jen v hlavní letní sezóně, v červenci a srpnu, a to každý den od 10 do 20 hodin. Při velké oblačnosti, chladnu nebo dešti může obec areál na čas zavřít, proto si před cestou zavolejte na pokladnu.</p>",
+      "rows": [
+        { "label": "Červenec a srpen", "time": "denně 10 až 20 hodin", "icon": "sun" },
+        { "label": "Za špatného počasí", "time": "může být zavřeno", "icon": "alert" }
+      ],
+      "note": "Pokladna: telefon 725 359 624."
+    },
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Kvalita vody v biotopu Kovalovice",
+      "html": "<p>Hygienici sledují biotop od roku {firstYear}. {seasonVerdict} Za posledních pět sezón dostala voda ve všech 25 rozborech nejlepší stupeň 1, tedy {reliability} % vyhovujících výsledků. Lepší vysvědčení si těžko přát.</p>",
+      "temp": "<p><b>Teplotu vody</b> obec nezveřejňuje. Stav vody ověříte v rozborech hygieniků.</p>"
+    },
+    {
+      "type": "howitworks",
+      "id": "biotop",
+      "nav": "Biotop",
+      "h2": "Jak se čistí voda v biotopu Kovalovice",
+      "html": "<p>Koupací nádrž má tvar nepravidelné elipsy o rozměrech 55 × 36 m a plochu asi 1 000 m². Potokem je propojená se čtyřmi čisticími lagunami o rozloze kolem 500 m², kde vodu bez chemie čistí rostliny. Mělká část s oblázky má do 1 m, plavci mají 3 až 4,2 m.</p>",
+      "diagram": { "a": ["Koupací nádrž", "1 000 m², až 4,2 m"], "b": ["Čtyři laguny", "rostliny, asi 500 m²"] },
+      "steps": [
+        ["drop", "Koupací nádrž", "55 × 36 m"],
+        ["wave", "Potok", "propojuje nádrž s lagunami"],
+        ["leaf", "Čtyři laguny", "rostliny čistí vodu bez chloru"]
+      ]
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi",
+      "h2": "Biotop Kovalovice s dětmi",
+      "html": "<p>Rodiny s dětmi tu mají mělký oblázkový kraj do 1 m a v severozápadní části dětské brouzdaliště. Na suchu čeká herní prvek a děti do 3 let mají vstup zdarma. Plavecká část je ale hluboká až 4,2 m, takže malé plavce mějte pořád na očích.</p>",
+      "depth": [["1 m", "mělčina s oblázky", 24], ["4,2 m", "plavci", 100]],
+      "points": ["dětské brouzdaliště", "mělký oblázkový kraj", "herní prvek na suchu", "děti do 3 let zdarma"]
+    },
+    {
+      "type": "facilities",
+      "id": "areal",
+      "nav": "Areál",
+      "h2": "Co v areálu biotopu Kovalovice najdete",
+      "html": "<p>Biotop leží pod rybářskou nádrží mezi Kovalovicemi a Viničnými Šumicemi. Psi do areálu nesmějí, výjimkou je jen venkovní posezení u kiosku. Kouření je v areálu zakázané.</p>",
+      "items": [
+        ["cup", "Kiosk", "občerstvení s venkovním posezením"],
+        ["sun", "Plážový volejbal", "hřiště od roku 2008"],
+        ["pier", "Dřevěná mola", "pohodlný vstup do vody"],
+        ["parking", "Parkoviště", "pro 70 aut na louce za plotem"]
+      ]
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se dostat k biotopu Kovalovice",
+      "html": "<p>Kovalovice leží asi 15 km východně od Brna. Většina lidí sem jezdí autem, parkoviště je hned u areálu.</p>",
+      "address": "Přírodní koupací biotop Kovalovice, 664 06 Kovalovice",
+      "tabs": [
+        { "mode": "car", "label": "Autem", "lines": [], "text": "Parkoviště pro 70 aut je na louce hned za plotem areálu." },
+        { "mode": "bus", "label": "Autobusem", "lines": ["702"], "text": "Autobusem 702 na zastávku Kovalovice u obecního úřadu, odtud asi 700 m pěšky." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "historie",
+      "nav": "Historie",
+      "icon": "calendar",
+      "h2": "Biotop Kovalovice: jak vznikl",
+      "html": "<p>Podle firmy Bioaqua, která biotop navrhla, šlo pravděpodobně o první přírodní koupací biotop pro veřejnost v Česku. Stavba stála obec Kovalovice asi 5,5 milionu korun.</p>",
+      "items": [
+        ["2007", "V červnu se biotop otevírá veřejnosti."],
+        ["2008", "Obec v srpnu zprovozňuje hřiště na plážový volejbal."],
+        ["2010", "Přibývá dětské brouzdaliště."],
+        ["2012", "Nový herní prvek pro děti, hygienici začínají sledovat vodu."]
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Kovalovice, nebo Brno-jih",
+      "icon": "wave",
+      "h2": "Biotop Kovalovice, nebo biotop Brno-jih?",
+      "html": "<p>Kovalovice jsou menší, klidnější a o víc než polovinu levnější. Biotop Brno-jih na Komárově zase nabídne tramvaj až k areálu, restauraci a sezónu od června do září.</p>",
+      "other": "334317",
+      "rows": [
+        ["Vstup pro dospělého", "100 Kč", "230 Kč"],
+        ["Hloubka pro plavce", "až 4,2 m", "až 3 m"],
+        ["Čistá voda za 5 let", "{reliability} %", "{otherReliability} %"],
+        ["Sezóna", "červenec a srpen", "červen až září"],
+        ["Doprava", "hlavně autem", "tramvaj 12"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kolik stojí vstup do biotopu Kovalovice?", "Dospělý zaplatí 100 Kč, po 16. hodině 70 Kč. Děti od 4 let, studenti, senioři a ZTP zaplatí 80 Kč, po 16. hodině 60 Kč. Děti do 3 let mají vstup zdarma."],
+    ["Jaká je otevírací doba biotopu Kovalovice?", "V červenci a srpnu denně od 10 do 20 hodin. Při špatném počasí může obec areál dočasně zavřít."],
+    ["Mohou psi do biotopu Kovalovice?", "Ne. Psi do areálu nesmějí, výjimkou je jen venkovní posezení u kiosku."],
+    ["Jak se čistí voda v biotopu Kovalovice?", "Bez chemie. Voda proudí potokem do čtyř lagun, kde ji čistí rostliny."],
+    ["Jaká je kvalita vody v biotopu Kovalovice?", "Výborná. Při posledním odběru měla voda stupeň {lastQ} a za pět let dostala ve všech 25 rozborech nejlepší stupeň 1."],
+    ["Jak hluboký je biotop Kovalovice?", "Mělká část s oblázky má do 1 m, část pro plavce 3 až 4,2 m."],
+    ["Kde se v Kovalovicích parkuje?", "Na louce za plotem areálu je parkoviště pro 70 aut."]
+  ],
+  "schema": {
+    "address": { "postalCode": "664 06", "addressLocality": "Kovalovice", "addressRegion": "Jihomoravský kraj" },
+    "telephone": "+420 725 359 624",
+    "sameAs": ["https://www.kovalovice.cz/obec-1/prirodni-koupaci-biotop/"],
+    "priceRange": "60 až 100 Kč",
+    "pets": false,
+    "operator": "Obec Kovalovice"
+  },
+  "sources": [
+    { "nazev": "Obec Kovalovice: přírodní koupací biotop", "url": "https://www.kovalovice.cz/obec-1/prirodni-koupaci-biotop/" },
+    { "nazev": "Bioaqua: veřejný přírodní koupací biotop Kovalovice", "url": "https://www.bioaqua.cz/reference/verejny-prirodni-koupaci-biotop-kovalovice/" }
+  ]
+}

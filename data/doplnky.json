@@ -269,27 +269,19 @@
     "parking": "Parkoviště u areálu"
   },
   "30154": {
-    "overeno": false,
-    "description": "„Moravský Jadran“ s upravenou písčitou pláží pod Vranovským zámkem. Lodní doprava, půjčovny a výborné zázemí pro rodiny.",
-    "fee": "60 Kč",
-    "dog": false,
-    "amenities": [
-      "wc",
-      "sprchy",
-      "obcerstveni",
-      "parkovani",
-      "pujcovna",
-      "detske",
-      "plavcik",
-      "molo"
+    "overeno": true,
+    "overenoDatum": "2026-11-27",
+    "slug": "vranovska-prehrada",
+    "oldSlugs": [
+      "vranovska-prehrada-plaz-vranov"
     ],
-    "bottom": "písek",
-    "entry": "pozvolný",
-    "depth": "až 10 m",
-    "season": "červen–srpen",
-    "mhd": "Autobus ze Znojma",
-    "parking": "Placené parkoviště u pláže",
-    "displayName": "Vranovská přehrada, pláž Vranov"
+    "displayName": "Vranovská přehrada",
+    "seoTitle": "Vranovská přehrada: pláž, lodě a koupání v Moravském Jadranu",
+    "seoDescription": "Vranovská pláž láká písčitými plážemi s pozvolným vstupem a čistou vodou. Poradíme s lodní dopravou, kempem i koupáním u hráze. Mrkněte sem.",
+    "description": "Moravský Jadran pod Vranovským zámkem. Vranovská pláž s písčitým pozvolným vstupem, rodinný kemp, lodní doprava na Bítov a voda s nejlepší známkou hygieniků.",
+    "photoAlt": "Koruna hráze Vranovské přehrady s lávkou a přehradním jezerem v pozadí",
+    "nameLoc": "na Vranovské přehradě",
+    "web": "https://www.vranovska-plaz.cz/"
   },
   "30171": {
     "overeno": false,
@@ -484,6 +476,23 @@
     "depth": "až 14 m",
     "web": "https://www.ulibuse.info/"
   },
+  "84050": {
+    "overeno": true,
+    "overenoDatum": "2026-11-27",
+    "slug": "prehrada-lucina",
+    "oldSlugs": [
+      "vn-lucina"
+    ],
+    "displayName": "Přehrada Lučina",
+    "seoTitle": "Přehrada Lučina: koupání v Bílých Karpatech u Tvarožné Lhoty",
+    "seoDescription": "Vodní nádrž Lučina u Tvarožné Lhoty má čistou vodu, travnaté pláže a skokanský můstek. Koupání zdarma, parkování 50 Kč. Mrkněte, co vás tu čeká.",
+    "description": "Malá lesní nádrž u Tvarožné Lhoty na úpatí Bílých Karpat s travnatými plážemi, můstkem a štěrkovou plážičkou pro děti. Koupání zdarma, parkování 50 Kč na den.",
+    "photoAlt": "Přehrada Lučina u Tvarožné Lhoty se skluzavkou, travnatou pláží a lesem na břehu",
+    "nameLoc": "na přehradě Lučina",
+    "fee": null,
+    "dog": false,
+    "web": "https://lucina.tvaroznalhota.cz/prehrada-lucina"
+  },
   "84084": {
     "displayName": "Koupaliště Motol",
     "slug": "koupaliste-motol",
@@ -588,6 +597,22 @@
     "parking": "Parkoviště Rokle (v sezóně placené)",
     "name": "Brněnská přehrada – Rokle a Osada"
   },
+  "249250": {
+    "overeno": true,
+    "overenoDatum": "2026-11-27",
+    "slug": "biotop-kovalovice",
+    "oldSlugs": [
+      "prirodni-biotop-kovalovice"
+    ],
+    "displayName": "Biotop Kovalovice",
+    "seoTitle": "Biotop Kovalovice: přírodní koupání kousek za Brnem",
+    "seoDescription": "Přírodní koupací biotop Kovalovice láká čistou vodou bez chloru, hloubkou až 4,2 m a vstupem za 100 Kč. Mrkněte na ceník, otevírací dobu a parkování.",
+    "description": "Jeden z nejstarších koupacích biotopů v Česku, 15 km východně od Brna. Voda bez chloru, hloubka až 4,2 m a brouzdaliště. Dospělý zaplatí 100 Kč, po 16. hodině 70 Kč.",
+    "nameLoc": "v biotopu Kovalovice",
+    "fee": "100 Kč",
+    "dog": false,
+    "web": "https://www.kovalovice.cz/obec-1/prirodni-koupaci-biotop/"
+  },
   "249251": {
     "overeno": true,
     "overenoDatum": "2026-11-27",
@@ -660,25 +685,21 @@
     "dog": false
   },
   "334317": {
-    "overeno": false,
-    "description": "Městský přírodní biotop s vodou čištěnou rostlinnou zónou. Bez chloru, s pozvolným vstupem a samostatným dětským brouzdalištěm.",
-    "fee": "100 Kč",
-    "dog": false,
-    "amenities": [
-      "wc",
-      "sprchy",
-      "obcerstveni",
-      "detske",
-      "plavcik",
-      "bezbarier"
+    "overeno": true,
+    "overenoDatum": "2026-11-27",
+    "slug": "biotop-brno-jih",
+    "oldSlugs": [
+      "prirodni-biotop-brno-jih"
     ],
-    "bottom": "štěrk",
-    "entry": "pozvolný",
-    "depth": "až 2 m",
-    "season": "červen–srpen",
-    "mhd": "Tramvaj 12 – Komárovské nábřeží",
-    "parking": "Parkoviště u areálu",
-    "displayName": "Biotop Brno-jih"
+    "displayName": "Biotop Brno-jih",
+    "seoTitle": "Koupaliště biotop Brno-jih: koupání bez chloru na Komárově",
+    "seoDescription": "Biotop Brno na Komárově láká vodou bez chloru, brouzdalištěm i hloubkou až 3 m. Mrkněte na ceník, otevírací dobu a cestu tramvají 12. Poradíme.",
+    "description": "První brněnský veřejný koupací biotop na Komárově s vodou bez chloru, brouzdalištěm a částí pro plavce hlubokou až 3 m. Dospělý zaplatí 230 Kč, po 15. hodině 150 Kč.",
+    "photo": "File:Biotop,Brno-Komárov, 2022, Aleš a Lukáš Veselý.jpg",
+    "photoAlt": "Malba Podvečer na biotopu na budově koupaliště biotop Brno-jih na Komárově",
+    "nameLoc": "v biotopu Brno-jih",
+    "fee": "230 Kč",
+    "web": "https://www.biotopbrno.cz/"
   },
   "1001444": {
     "overeno": true,
@@ -997,6 +1018,21 @@
     "nameLoc": "na Branické pláži",
     "photo": "File:Most Inteligence 2022 05.jpg",
     "photoAlt": "Vltava u Braníku z Mostu Inteligence v létě, zelené břehy a zalesněné stráně nad řekou"
+  },
+  "1173021": {
+    "overeno": true,
+    "overenoDatum": "2026-11-27",
+    "slug": "koupaliste-rosice",
+    "oldSlugs": [
+      "rosice-prirodni-biotop-zatoka"
+    ],
+    "displayName": "Koupaliště Zátoka Rosice",
+    "seoTitle": "Koupaliště Rosice: nová Zátoka s vodou bez chloru u Brna",
+    "seoDescription": "Koupaliště Zátoka v Rosicích u Brna se otevřelo v roce 2026. Voda bez chemie, plavecká trasa dlouhá 125 m a brouzdaliště. Mrkněte, co vás tu čeká.",
+    "description": "Nové přírodní koupaliště v Rosicích u Brna otevřené v květnu 2026. Voda čištěná bez chloru, plavecká trasa 125 m, brouzdaliště a parkování zdarma.",
+    "nameLoc": "na koupališti Rosice",
+    "dog": false,
+    "web": "https://www.koupalisterosice.cz/"
   },
   "_navod": "Redakční doplňky k oficiálním datům. Klíč = oficiální ID odběrového bodu MZ ČR. Pole: name (přepíše název), type (rybnik|lom|prehrada|biotop|piskovna|jezero|reka|koupaliste), description, fee (text, null = zdarma), dog (true/false), amenities [wc, sprchy, obcerstveni, parkovani, pujcovna, plavcik, detske, nudi, bezbarier, kemp, molo], bottom, entry, depth, season, mhd, parking, overeno (true až po ověření).",
   "X-US-CHABAROVICE": {

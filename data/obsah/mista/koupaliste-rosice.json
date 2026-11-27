@@ -1,0 +1,158 @@
+{
+  "id": 1173021,
+  "h1": "Zátoka Rosice: nové přírodní koupaliště u Brna",
+  "eyebrow": "Koupací biotop · Rosice, okres Brno-venkov",
+  "weatherWhere": "v Rosicích",
+  "faqName": "koupaliště Rosice",
+  "nearbyH2": "Další přírodní koupání u Brna",
+  "lead": "Koupaliště Rosice, kterému místní říkají Zátoka, se po čtrnácti letech znovu otevřelo 23. května 2026. Je to přírodní koupaliště s vodou čištěnou bez chloru, plaveckou trasou dlouhou 125 m a brouzdalištěm pro nejmenší. V první sezóně sem přišlo asi 42 000 lidí a všechny rozbory vody dopadly na jedničku.",
+  "updated": "2026-11-27",
+  "keywords": {
+    "primary": "koupaliště Rosice",
+    "secondary": ["Zátoka Rosice", "biotop Rosice", "koupaliště Rosice u Brna", "koupaliště Zátoka Rosice", "Rosice biotop Zátoka", "koupaliště Rosice otužování"]
+  },
+  "kpis": [
+    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
+    { "kind": "status" },
+    { "icon": "wave", "value": "1 980", "unit": "m²", "label": "má hladina hlavního bazénu", "href": "#biotop" },
+    { "icon": "depth", "value": "1,7", "pre": "až", "unit": "m", "label": "je hloubka v plavecké části", "href": "#biotop" },
+    { "kind": "quality", "label": "rozborů v první sezóně vyhovělo" }
+  ],
+  "status": {
+    "pool": [],
+    "poolSeasonEnd": "2026-09-04",
+    "offText": "Letní sezóna 2026 skončila 4. září. Přes zimu se tu otužuje v pondělí a ve čtvrtek od 17 do 18 hodin."
+  },
+  "links": [
+    { "icon": "ticket", "label": "Web koupaliště", "sub": "Zátoka Rosice", "url": "https://www.koupalisterosice.cz/" },
+    { "icon": "flask", "label": "Rozbory vody", "sub": "KHS Jihomoravského kraje", "url": "https://www.khsbrno.cz/" },
+    { "icon": "map", "label": "Cesta k nám", "sub": "parkování a autobusy", "url": "https://www.koupalisterosice.cz/cesta-k-nam/" }
+  ],
+  "sections": [
+    {
+      "type": "html",
+      "id": "cenik",
+      "nav": "Vstupné",
+      "icon": "ticket",
+      "h2": "Koupaliště Rosice: vstupné a otevírací doba",
+      "html": "<p>Ceník ani otevírací dobu letní sezóny provozovatel na webu nezveřejňuje. Podle návštěvního řádu je najdete u vstupu do areálu. První sezóna trvala od 23. května do 4. září 2026, koupaliště bylo otevřené 104 dní a 18 dní zůstalo zavřené kvůli počasí nebo údržbě.</p><p>Ceny pro sezónu 2027 doplníme, jakmile je správce zveřejní.</p>"
+    },
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Kvalita vody na koupališti Rosice",
+      "html": "<p>Hygienici odebírají vzorky na čtyřech místech: u věže plavčíka, u lávky přes biobazén, u zastíněné terasy a v brouzdališti. {seasonVerdict} Všech 43 rozborů z roku {firstYear} dostalo nejlepší stupeň 1, takže {reliability} % vyhovělo.</p>",
+      "temp": "<p><b>Teplotu vody</b> provozovatel průběžně nezveřejňuje. Stav vody ověříte v rozborech hygieniků.</p>"
+    },
+    {
+      "type": "howitworks",
+      "id": "biotop",
+      "nav": "Biotop",
+      "h2": "Zátoka v číslech: jak koupaliště funguje",
+      "html": "<p>Voda v Zátoce se čistí přírodní cestou, bez běžně používané chemie. Hlavní bazén má hladinu 1 980 m² a hloubku 170 a 120 cm v plavecké a neplavecké části. Plavci mají k dispozici trasu dlouhou 125 m, nad vodou vede 70m lávka přes Říčanský potok.</p>",
+      "diagram": { "a": ["Hlavní bazén", "1 980 m², 1,2 až 1,7 m"], "b": ["Přírodní čištění", "bez chloru"] },
+      "steps": [
+        ["drop", "Plavecká trasa", "125 m"],
+        ["child", "Brouzdaliště", "76 m²"],
+        ["leaf", "Čištění", "přírodní cestou bez chemie"]
+      ]
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi",
+      "h2": "Koupaliště Rosice s dětmi",
+      "html": "<p>Nejmenší si užijí Vodní svět, brouzdaliště o ploše 76 m² s jednoduchými herními prvky v klidné části areálu. Děti do 12 let sem smějí jen s dospělým. Batolata do jednoho roku do biobazénu ani brouzdaliště nesmějí, provozní řád to stanovuje kvůli přírodní vodě.</p>",
+      "depth": [["1,2 m", "neplavci", 70], ["1,7 m", "plavci", 100]],
+      "points": ["Vodní svět s herními prvky", "děti do 12 let jen s dospělým", "děti do 1 roku do vody nesmějí", "stín na chill terase"]
+    },
+    {
+      "type": "facilities",
+      "id": "areal",
+      "nav": "Areál",
+      "h2": "Co najdete v areálu Zátoka",
+      "html": "<p>Oplocený areál má 13 100 m² a kolem vody vede stezka dlouhá 420 m. Psi do areálu nesmějí, výjimkou jsou jen asistenční psi.</p>",
+      "items": [
+        ["cup", "Bistro Heralt", "objednávky i online přes QR kód"],
+        ["sun", "Chill terasa", "ve stínu u vody"],
+        ["buoy", "Volejbal a pétanque", "hřiště zdarma, vybavení půjčí"],
+        ["check", "Bezpečnostní schránky", "zdarma"],
+        ["parking", "Parkoviště", "90 míst zdarma"]
+      ]
+    },
+    {
+      "type": "html",
+      "id": "otuzovani",
+      "nav": "Otužování",
+      "icon": "temp",
+      "h2": "Zimní otužování v Zátoce Rosice",
+      "html": "<p>Zátoka nekončí s létem. Každé pondělí a čtvrtek od 17 do 18 hodin se tu schází otužilci a voda se ochlazuje postupně, takže si na ni tělo zvyká pomalu. Vstup stojí 40 Kč, k mání je i permanentka na 10 vstupů. Děti do 15 let mohou jen s rodičem a před prvním vstupem se podepisuje bezpečnostní formulář.</p>"
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se dostat na koupaliště Rosice",
+      "html": "<p>Koupaliště stojí v Tyršově ulici v Rosicích, asi 16 km západně od Brna. Parkování je zdarma a k vchodu se dá dojet i autobusem.</p>",
+      "address": "Koupaliště Zátoka, Tyršova, 665 01 Rosice",
+      "tabs": [
+        { "mode": "bus", "label": "Autobusem", "lines": ["153", "405", "423"], "text": "Autobusy 153, 405 a 423 na zastávku Rosice, Trávníky." },
+        { "mode": "car", "label": "Autem", "lines": [], "text": "Třicet míst je přímo před koupalištěm, dalších šedesát za zimním stadionem, odkud je to asi 400 m pěšky. Parkování je zdarma." },
+        { "mode": "bike", "label": "Na kole", "lines": [], "text": "Stojany na kola stojí u pokladny." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "historie",
+      "nav": "Historie",
+      "icon": "calendar",
+      "h2": "Koupaliště Rosice: od Žabárny k Zátoce",
+      "html": "<p>Na místě dnešní Zátoky byl rybník, kterému místní říkali Žabárna. Původní koupaliště sloužilo Rosicím přes osmdesát let, pak dlouho chátralo. Nový přírodní areál postavilo město Rosice a provozuje ho Správa budov Rosice.</p>",
+      "items": [
+        ["1930", "Hostinský Rudolf Veselý otevírá Sluneční lázně."],
+        ["2011", "Poslední koupací sezóna na starém koupališti."],
+        ["2012", "Areál se kvůli špatnému stavu zavírá."],
+        ["2024", "V létě začíná demolice a stavba nového koupaliště."],
+        ["2026", "Zátoka se otevírá 23. května, za sezónu přijde asi 42 000 lidí."]
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Rosice, nebo Brno-jih",
+      "icon": "wave",
+      "h2": "Koupaliště Rosice, nebo biotop Brno-jih?",
+      "html": "<p>Obě koupaliště čistí vodu bez chloru a obě mají výbornou vodu. Zátoka v Rosicích je nová, s dlouhou plaveckou trasou a parkováním zdarma. Biotop Brno-jih na Komárově je hlubší a z centra Brna k němu dojedete tramvají.</p>",
+      "other": "334317",
+      "rows": [
+        ["Otevřeno od", "2026", "2014"],
+        ["Hloubka pro plavce", "1,7 m", "až 3 m"],
+        ["Čistá voda", "{reliability} %", "{otherReliability} %"],
+        ["Parkování", "90 míst zdarma", "před areálem"],
+        ["Odkud", "16 km západně od Brna", "Brno, tramvaj 12"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kdy je otevřené koupaliště Rosice?", "Letní sezóna 2026 trvala od 23. května do 4. září. Přes zimu je otužování v pondělí a ve čtvrtek od 17 do 18 hodin."],
+    ["Kolik stojí vstup na koupaliště Rosice?", "Ceník letní sezóny provozovatel na webu nezveřejňuje, najdete ho u vstupu. Zimní otužování stojí 40 Kč."],
+    ["Jaká je kvalita vody na koupališti Rosice?", "Výborná. Při posledním odběru měla voda stupeň {lastQ} a všech 43 rozborů v první sezóně dostalo nejlepší stupeň 1."],
+    ["Je koupaliště Rosice vhodné pro malé děti?", "Ano, je tu brouzdaliště s herními prvky. Děti do 12 let musí mít doprovod dospělého a děti do jednoho roku do vody nesmějí."],
+    ["Kde se parkuje u koupaliště Rosice?", "Zdarma na 30 místech před koupalištěm a na 60 místech za zimním stadionem, asi 400 m od vchodu."],
+    ["Jak se dostanu na koupaliště Rosice autobusem?", "Autobusy 153, 405 a 423 na zastávku Rosice, Trávníky."],
+    ["Mohou psi na koupaliště Rosice?", "Ne. Zvířata do areálu nesmějí, výjimkou jsou asistenční psi."]
+  ],
+  "schema": {
+    "address": { "streetAddress": "Tyršova", "postalCode": "665 01", "addressLocality": "Rosice", "addressRegion": "Jihomoravský kraj" },
+    "telephone": "+420 725 555 890",
+    "email": "info@koupalisterosice.cz",
+    "sameAs": ["https://www.koupalisterosice.cz/"],
+    "pets": false,
+    "operator": "Správa budov Rosice s.r.o."
+  },
+  "sources": [
+    { "nazev": "Koupaliště Zátoka Rosice: areál, historie a návštěvní řád", "url": "https://www.koupalisterosice.cz/" },
+    { "nazev": "Zátoka Rosice: ohlédnutí za první letní sezónou", "url": "https://www.koupalisterosice.cz/ohlednuti-za-prvni-letni-sezonou-zatoky/" }
+  ]
+}
