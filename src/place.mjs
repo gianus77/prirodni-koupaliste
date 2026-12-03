@@ -51,7 +51,7 @@ const S = {
       <h3 class="h-sub">Odběry v sezóně ${h.season}</h3>${h.seasonChart(s)}
       <h3 class="h-sub">Posledních 5 sezón</h3>${h.yearsChart(s)}
       ${sec.temp ? `<div class="pl-temp">${icon('temp')}<div>${typo(sec.temp)}</div></div>` : ''}
-      <p class="muted small">Zdroj: Hygienická stanice hl. m. Prahy prostřednictvím MZ ČR, data aktualizována ${h.updated}. Hodnocení podle vyhlášky č. 238/2011 Sb. <a href="/kvalita-vody/">Jak číst kvalitu vody</a></p>`;
+      <p class="muted small">Zdroj: ${s.kraj === 'praha' ? 'Hygienická stanice hl. m. Prahy' : 'krajská hygienická stanice'} prostřednictvím MZ ČR, data aktualizována ${h.updated}. Hodnocení podle vyhlášky č. 238/2011 Sb. <a href="/kvalita-vody/">Jak číst kvalitu vody</a></p>`;
   },
 
   howitworks(sec) {
