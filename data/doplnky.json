@@ -1,4 +1,33 @@
 {
+   "1046974": {
+  "overeno": true,
+  "overenoDatum": "2026-12-03",
+  "slug": "biotop-oslavany",
+  "oldSlugs": ["prirodni-biotop-oslavany"],
+  "displayName": "Biotop Oslavany",
+  "seoTitle": "Biotop Oslavany: koupání v zámecké zahradě za 80 Kč",
+  "seoDescription": "Biotop Oslavany čistí vodu bez chloru. Vstup 80 Kč, odpoledne 60 Kč, děti vodní svět s fontánou. Zjistěte otevírací dobu, kapacitu i dopravu z Brna.",
+  "description": "Biotop Oslavany je přírodní koupaliště v zámecké zahradě s vodou čištěnou bez chloru. Plavci mají hloubku 2,5 m, děti vodní svět s brouzdalištěm. Celodenní vstup stojí 80 Kč, od 16 hodin 60 Kč.",
+  "photo": "File:Oslavany, zámecká zahrada, koupací jezero (1).jpg",
+  "photoAlt": "Koupací jezero biotopu v zámecké zahradě v Oslavanech",
+  "nameLoc": "v biotopu Oslavany",
+  "fee": "80 Kč",
+  "feeDetail": "Od 16 hodin 60 Kč. Děti, studenti, senioři 60+ a ZTP 60 Kč, odpoledne 30 Kč. Hotově i kartou, vstupenky nelze rezervovat.",
+  "hours": "O prázdninách út až ne 10.00 až 20.00, pondělí sanitární den. Sezóna červenec až srpen, za příznivého počasí do září.",
+  "dog": false,
+  "depth": "až 2,5 m, neplavecká část 0,5 až 0,9 m",
+  "bottom": "koupací jezero 1 200 m², čisticí zóna 515 m²",
+  "season": "červenec až září",
+  "mhd": "Autobus 406 z Brna, Nemocnice Bohunice (asi 31 minut), vlak S41 přes Ivančice",
+  "parking": "Parkoviště u areálu zámecké zahrady",
+  "amenities": ["wc", "sprchy", "obcerstveni", "detske", "parkovani"],
+  "note": "Denní kapacita 500 vstupenek, po vyprodání se zavírá. Uzavření hlásí Facebook biotopu.",
+  "web": "https://www.biotoposlavany.cz/",
+  "sources": [
+   { "nazev": "Biotop Oslavany: ceník vstupného", "url": "https://www.biotoposlavany.cz/cenik-vstupneho" },
+   { "nazev": "Biotop Oslavany: informace pro návštěvníky", "url": "https://www.biotoposlavany.cz/informace-pro-navstevniky-biotopu" }
+  ]
+ },
   "30015": {
     "overeno": false,
     "description": "Největší česká vodní nádrž s dlouhými plážemi, kempy a půjčovnami lodí i paddleboardů. Pozor na vítr, který tu láká hlavně windsurfaře.",
