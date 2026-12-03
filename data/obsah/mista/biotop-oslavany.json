@@ -1,0 +1,211 @@
+{
+  "id": 1046974,
+  "h1": "Biotop Oslavany",
+  "eyebrow": "Koupací biotop · Oslavany, okres Brno-venkov",
+  "weatherWhere": "v Oslavanech",
+  "faqName": "biotopu Oslavany",
+  "nearbyH2": "Další koupání u Brna a na Ivančicku",
+  "lead": "Biotop Oslavany je přírodní koupaliště v zámecké zahradě, kde vodu čistí filtry a rostliny místo chloru. Celodenní vstup stojí 80 Kč, od 16 hodin zaplatíte jen 60 Kč. Plavci mají hloubku 2,5 m, malé děti vodní svět s brouzdalištěm a fontánou. Denně se prodá nejvýš 500 vstupenek, pak se pokladna zavírá.",
+  "updated": "2026-12-03",
+  "keywords": {
+    "primary": "biotop Oslavany",
+    "secondary": ["biotop oslavany vstupné", "biotop oslavany otevírací doba", "biotop oslavany kapacita", "biotop oslavany kvalita vody", "koupaliště Oslavany", "biotop oslavany fotky", "biotop oslavany recenze", "přírodní koupaliště Oslavany"]
+  },
+  "kpis": [
+    { "kind": "lastq", "label": "kvality vody naměřili hygienici {date}" },
+    { "kind": "quality", "label": "rozborů za 5 let vyhovělo" },
+    { "icon": "depth", "value": "2,5", "unit": "m", "label": "hloubka v části pro plavce", "href": "#deti" },
+    { "icon": "ticket", "value": "500", "unit": "vstupenek", "label": "je denní kapacita, pak se zavírá", "href": "#obsazenost" },
+    { "kind": "status" }
+  ],
+  "status": {
+    "pool": [
+      { "days": { "0": ["10:00", "20:00"], "2": ["10:00", "20:00"], "3": ["10:00", "20:00"], "4": ["10:00", "20:00"], "5": ["10:00", "20:00"], "6": ["10:00", "20:00"] }, "from": "2026-07-01", "to": "2026-08-31" }
+    ],
+    "offTitle": "Mimo sezónu zavřeno",
+    "offText": "Koupací sezóna trvá od července do konce srpna, za příznivého počasí a dobré vody se prodlužuje do září. Pondělí je sanitární den."
+  },
+  "links": [
+    { "icon": "leaf", "label": "Biotop Oslavany", "sub": "web provozovatele", "url": "https://www.biotoposlavany.cz/" },
+    { "icon": "sun", "label": "Fotogalerie areálu", "sub": "fotky biotopu i zahrady", "url": "https://www.biotoposlavany.cz/fotogalerie-arealu" },
+    { "icon": "share", "label": "Facebook biotopu", "sub": "kapacita a uzavření areálu", "url": "https://www.facebook.com/699809697120592" },
+    { "icon": "flask", "label": "Rozbory vody", "sub": "KHS Jihomoravského kraje", "url": "https://www.khsbrno.cz/index.php?stav_menu=koupaliste" }
+  ],
+  "sections": [
+    {
+      "type": "prices",
+      "id": "vstupne",
+      "nav": "Vstupné",
+      "icon": "ticket",
+      "h2": "Vstupné do biotopu Oslavany",
+      "html": "<p>Celodenní vstup stojí 80 Kč, odpolední od 16 hodin 60 Kč. Děti, studenti, senioři nad 60 let a držitelé ZTP platí 60 Kč, odpoledne jen 30 Kč. Zaplatíte hotově i kartou, vstupenky nejdou rezervovat předem.</p>",
+      "tabs": [
+        { "label": "Ceník", "cols": ["Vstup", "Celodenní", "Od 16 hodin"], "rows": [["Dospělí", "80 Kč", "60 Kč"], ["Děti, studenti, senioři 60+, ZTP", "60 Kč", "30 Kč"]] }
+      ],
+      "tip": "Prodej vstupenek končí 30 minut před koncem otevírací doby. Po prodání 500. vstupenky se biotop pro další návštěvníky zavírá.",
+      "source": "Ceník na biotoposlavany.cz, ověřeno 3. 12. 2026."
+    },
+    {
+      "type": "hours",
+      "id": "oteviraci-doba",
+      "nav": "Otevírací doba",
+      "h2": "Otevírací doba: v pondělí sanitární den",
+      "html": "<p>O letních prázdninách je otevřeno denně kromě pondělí od 10 do 20 hodin. Pondělí patří údržbě jezera a filtrů. Sezóna startuje 1. července a končí posledního srpna, při teplém počasí a dobré vodě se prodlužuje do září.</p>",
+      "rows": [
+        { "icon": "calendar", "label": "Pondělí", "time": "zavřeno, sanitární den" },
+        { "icon": "sun", "label": "Úterý až neděle", "time": "10.00 až 20.00" },
+        { "icon": "calendar", "label": "Červenec až srpen", "time": "koupací sezóna, za příznivého počasí do září" }
+      ],
+      "note": "Uzavření kvůli počasí nebo naplnění kapacity hlásí provozovatel na Facebooku. Mimo sezónu je koupací část parku uzavřená."
+    },
+    {
+      "type": "cards",
+      "id": "obsazenost",
+      "nav": "Kapacita",
+      "icon": "ticket",
+      "h2": "Kapacita 500 návštěvníků: kdy bývá plno",
+      "html": "<p>Biotop prodá za den nejvýš 500 vstupenek. Počítá se celkový počet za den, ne aktuální stav: i když lidé odcházejí, pětistá vstupenka znamená zavřenou pokladnu. V horkých víkendech se kapacita vyprodá, informaci o uzavření najdete na Facebooku biotopu nebo u pokladny.</p>",
+      "cards": [
+        { "icon": "sun", "title": "Přijeďte k desáté", "text": "Otevírá se v 10 hodin, ráno máte vstupenku jistou.", "points": ["v horkých víkendech se 500 vstupenek prodá rychle"] },
+        { "icon": "calendar", "title": "Všední dny", "text": "Od úterý do pátku bývá klidněji než o víkendu.", "points": ["pondělí je zavřeno, sanitární den"] },
+        { "icon": "share", "title": "Zkontrolujte Facebook", "text": "Provozovatel tam hlásí uzavření i počasí.", "points": ["po vyprodání kapacity se další vstupenky neprodávají"] }
+      ]
+    },
+    {
+      "type": "quality",
+      "id": "kvalita-vody",
+      "nav": "Kvalita vody",
+      "h2": "Kvalita vody v biotopu Oslavany",
+      "html": "<p>Vodu odebírají hygienici zhruba každé dva týdny od roku {firstYear}. {seasonVerdict} Za posledních pět sezón vyhovělo {reliability} % rozborů, celkem jich evidujeme {totalEvals}. Živý systém čištění je citlivý na vlny veder a zátěž návštěvníků, proto se před cestou podívejte na datum a výsledek posledního odběru.</p>",
+      "temp": "<p>Teplotu vody provozovatel ani hygienici pravidelně nezveřejňují. Většina jezera je mělká (0,5 až 0,9 m), takže se po teplých dnech rychle prohřeje. Plavecká část u vrtů bývá svěžejší.</p>"
+    },
+    {
+      "type": "howitworks",
+      "id": "jak-funguje",
+      "nav": "Jak funguje",
+      "icon": "leaf",
+      "h2": "Jak se voda čistí bez chloru",
+      "html": "<p>Koupací jezero o ploše 1 200 m² doplňují dva vrty hluboké 7 metrů. Voda z něj putuje přes vliesové filtry, provzdušňovací nádrž a usazovací nádrž do biologické části o ploše 515 m², kde ji dočišťují mikroorganismy a vodní rostliny. Celý objem jezera se takto přečistí za jediný den. Čím míň živin se do vody dostane, tím hůř se v ní množí bakterie a sinice. Voda bez chloru nepálí v očích a nedráždí pokožku, ocení ji i lidé s citlivou kůží.</p>",
+      "steps": [
+        ["drop", "Vliesové filtry", "Odstraní z vody nerozpuštěné organické látky."],
+        ["wave", "Aerační nádrž", "Voda se provzdušňuje, mikroorganismy začínají pracovat."],
+        ["leaf", "Biologická část", "Rostliny a plankton vodu dočišťují, pak se vrací do jezera."]
+      ],
+      "diagram": { "a": ["koupací jezero", "1 200 m²"], "b": ["čisticí zóna", "515 m²"] },
+      "compare": {
+        "h3": "Co můžete pro čistou vodu udělat vy",
+        "a": { "title": "Před vstupem do vody", "points": ["osprchujte se, pot obsahuje fosfor, který živí bakterie", "opalovací krém naneste až po koupání", "malé děti s koupací plenou pouštějte do brouzdaliště"] },
+        "b": { "title": "V oplocené zóně", "points": ["žádné jídlo ani pití, ani na trávníku", "žádné skoky do biologické čisticí zóny", "toalety jsou v budově zámku, ne v jezeře"] }
+      }
+    },
+    {
+      "type": "kids",
+      "id": "deti",
+      "nav": "S dětmi",
+      "h2": "Biotop Oslavany s dětmi a pro neplavce",
+      "html": "<p>Malé děti mají vlastní vodní svět s brouzdalištěm, vodními střiky a herní fontánou. Neplavecká část jezera měří 0,5 až 0,9 m, plavci si zaplavou v části hluboké 2,3 až 2,5 m. Voda z brouzdaliště se nevrací do jezera, ale odchází do kanalizace, proto je pro batolata vhodnější než velká voda. Děti u vody nenechávejte bez dozoru.</p>",
+      "points": ["dětský vodní svět se střiky a fontánou", "brouzdaliště hluboké 25 až 30 cm", "neplavecká část 0,5 až 0,9 m", "dětské hřiště a geopark v zámecké zahradě", "dětské vstupné 60 Kč, odpoledne 30 Kč"],
+      "depth": [["0,3 m", "batolata", 12], ["0,9 m", "neplavci", 36], ["2,5 m", "plavci", 100]]
+    },
+    {
+      "type": "facilities",
+      "id": "areal",
+      "nav": "Areál",
+      "h2": "Co najdete v zámecké zahradě",
+      "html": "<p>Biotop leží v bývalé zámecké zahradě, která prošla obnovou v letech 2018 až 2019. Kolem jezera je trávník na ležení, šatny a sprchy, občerstvení i geopark: labyrint z kamenných surovin Oslavan. Součástí areálu jsou venkovní fitness hřiště, tenisové kurty, dětské hřiště a zámecký park. Návštěvníci hodnotí biotop na Googlu 4,5 z 5 (prosinec 2026).</p>",
+      "items": [
+        ["sun", "Trávník a geopark", "Ležení u vody a kamenný labyrint pro děti."],
+        ["list", "Šatny a sprchy", "Převlékárny a vstupní sprcha u jezera, toalety v budově zámku."],
+        ["ticket", "Občerstvení", "Bistro v areálu mimo oplocenou koupací zónu."],
+        ["child", "Fitness a kurty", "Venkovní fitness hřiště a tenisové kurty vedle biotopu."],
+        ["cross", "Psi nesmí", "Vstup se psy je přísně zakázaný.", true],
+        ["cross", "Kouření zakázáno", "V celém areálu včetně bistra, jen na vyhrazených místech u zámku.", true]
+      ]
+    },
+    {
+      "type": "html",
+      "id": "vylety",
+      "nav": "Výlety",
+      "icon": "nav",
+      "h2": "Výlety v Oslavanech: zámek a Permonium",
+      "html": "<p>Hned vedle biotopu stojí zámek Oslavany se zámeckou restaurací a městským pivovarem. Na okraji města funguje v areálu bývalého dolu Kukla zábavní park <a href=\"https://www.permonium.cz/\">Permonium</a>: těžní věž s proskleným výtahem do výšky 37 m, lanové aktivity a hornické expozice. Otevřeno má od května do října o víkendech, hodí se jako program na druhý den u vody.</p>"
+    },
+    {
+      "type": "transport",
+      "id": "doprava",
+      "nav": "Doprava",
+      "h2": "Jak se dostat do Oslavan z Brna",
+      "html": "<p>Oslavany leží 20 km jihozápadně od Brna. Nejpohodlnější je autobus 406 z Nemocnice Bohunice, cesta trvá zhruba půl hodiny. Jezdí sem i vlak a autem se sem dostanete přes Rosice.</p>",
+      "address": "Biotop Oslavany, Zámecká 1/16, 664 12 Oslavany",
+      "tabs": [
+        { "mode": "bus", "label": "Autobusem", "lines": ["406"], "text": "Linka 406 IDS JMK jede z Brna, Nemocnice Bohunice přes Rosice na zastávku Oslavany, aut. st. Cesta trvá asi 31 minut, aktuální spoje najdete v IDOS. Od autobusového stanoviště je to k zámecké zahradě kousek pěšky." },
+        { "mode": "train", "label": "Vlakem", "lines": ["S41"], "text": "Vlak S41 jede z Brna přes Střelice, Moravské Bránice a Ivančice do Oslavan. Od železniční stanice dojdete k biotopu za pár minut. Aktuální spoje najdete v IDOS." },
+        { "mode": "car", "label": "Autem", "lines": [], "text": "Z Brna po dálnici D1, sjezd 182 Kývalka, dál přes Rosice do Oslavan. Parkoviště je u areálu zámecké zahrady, aktuální cenu parkovného ověřte na místě." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "pribeh",
+      "nav": "Historie",
+      "icon": "calendar",
+      "h2": "Zámecká zahrada: od ovocného sadu ke koupání",
+      "html": "<p>Zahrada u zámku bývala zásobárnou ovoce a zeleniny: roku 1825 v ní rostlo přes 6 000 ovocných stromů. Za Gomperzů koncem 19. století přibyly lipové aleje a skleníky, za války areál zabral Wehrmacht. Město získalo zdevastovanou zahradu v roce 1992 a v roce 2018 začala její přeměna na sportovně rekreační park s biotopem.</p>",
+      "items": [
+        ["1782", "Panství kupuje Jan Nepomuk Scharff, zakládá oranžerie a okrasný libosad."],
+        ["1825", "V zahradě roste přes 6 000 ovocných stromů."],
+        ["1885", "Zámek kupují Gomperzové, sázejí lipové a jírovcové aleje."],
+        ["1992", "Zdevastovaný areál získává město Oslavany."],
+        ["2018", "Začíná přeměna zahrady na park s koupacím biotopem."],
+        ["2019", "1. července se otevírá biotop, hygienici začínají sledovat vodu."]
+      ]
+    },
+    {
+      "type": "versus",
+      "id": "srovnani",
+      "nav": "Oslavany, nebo Rosice",
+      "icon": "wave",
+      "h2": "Biotop Oslavany, nebo Zátoka Rosice?",
+      "html": "<p>Obě koupaliště čistí vodu bez chemie a dělí je jen 6 km. Oslavany jsou levnější a hlubší, s dětským vodním světem a zámeckou zahradou. Rosická Zátoka je novější a větší, s plaveckou trasou 125 m a zimním otužováním. Z dalších biotopů bez chloru u Brna máte blízko do <a href=\"/koupaliste/biotop-kovalovice/\">Kovalovic</a> a na <a href=\"/koupaliste/biotop-brno-jih/\">Komárov</a>.</p>",
+      "other": "1173021",
+      "rows": [
+        ["Otevřeno", "2019", "2026"],
+        ["Celodenní vstupné", "80 Kč", "180 Kč"],
+        ["Odpolední vstupné", "60 Kč od 16 h", "120 Kč od 17 h"],
+        ["Hloubka", "až 2,5 m", "1,7 m"],
+        ["Vodní plocha", "1 200 m²", "1 980 m²"],
+        ["Pro děti", "vodní svět, brouzdaliště, geopark", "brouzdaliště se skluzavkami"],
+        ["V zimě", "zavřeno", "skupinové otužování"]
+      ]
+    }
+  ],
+  "faq": [
+    ["Kolik stojí vstup do biotopu Oslavany?", "Celodenní vstupné je 80 Kč, od 16 hodin 60 Kč. Děti, studenti, senioři 60+ a ZTP platí 60 Kč, odpoledne 30 Kč. Platí se hotově i kartou, vstupenky nelze rezervovat."],
+    ["Jaká je kvalita vody v biotopu Oslavany?", "Při posledním odběru měla voda stupeň {lastQ}. {seasonVerdict} Za posledních pět sezón vyhovělo {reliability} % rozborů."],
+    ["Proč je v pondělí zavřeno?", "Pondělí je sanitární den: provozovatel udržuje jezero, filtry a čistící zónu. Ostatní dny je o prázdninách otevřeno od 10 do 20 hodin."],
+    ["Kolik lidí se vejde do biotopu Oslavany?", "Denně se prodá nejvýš 500 vstupenek. Počítá se celkový počet za den, takže po vyprodání se pokladna zavírá i když návštěvníci odcházejí. Uzavření hlásí Facebook biotopu."],
+    ["Jak je biotop Oslavany hluboký?", "Plavecká část má 2,3 až 2,5 m, neplavecká 0,5 až 0,9 m a dětské brouzdaliště 25 až 30 cm. Koupací jezero měří 1 200 m²."],
+    ["Můžu do biotopu vzít psa?", "Ne. Vstup se psy je přísně zakázaný, a to i na travnaté plochy oplocené koupací části."],
+    ["Je biotop Oslavany vhodný pro malé děti?", "Ano. Mají tu vlastní vodní svět s brouzdalištěm, vodními střiky a fontánou, vedle je dětské hřiště a geopark. Batolata pouštějte do brouzdaliště s koupací plenou."],
+    ["Jak se voda v biotopu čistí, když není chlorovaná?", "Kombinace filtrů a přírody: vliesové filtry, provzdušňovací a usazovací nádrž a biologická část s rostlinami o ploše 515 m². Celý objem jezera se přečistí za jeden den."],
+    ["Jak se dostanu do Oslavan z Brna?", "Autobusem 406 z Nemocnice Bohunice na zastávku Oslavany, aut. st., cesta trvá asi 31 minut. Jezdí sem i vlak S41 přes Ivančice, autem sjezd 182 Kývalka z D1 a přes Rosice."],
+    ["Kdy je koupací sezóna v Oslavanech?", "Od 1. července do konce srpna, za příznivého počasí a dobré vody se prodlužuje do září. Mimo sezónu je koupací část zámecké zahrady uzavřená."],
+    ["Kde zaparkovat u biotopu Oslavany?", "Parkoviště je u areálu zámecké zahrady, aktuální cenu parkovného ověřte na místě. Bez auta sem dojedete autobusem 406 z Brna, zastávka Oslavany, aut. st. leží kousek od vstupu."]
+  ],
+  "schema": {
+    "type": ["PublicSwimmingPool", "TouristAttraction"],
+    "address": { "postalCode": "664 12", "addressLocality": "Oslavany", "addressRegion": "Jihomoravský kraj" },
+    "telephone": "+420731262193",
+    "priceRange": "30 až 80 Kč",
+    "payment": "Hotovost, platební karta",
+    "operator": "Město Oslavany",
+    "pets": false,
+    "sameAs": ["https://www.biotoposlavany.cz/", "https://www.facebook.com/699809697120592"]
+  },
+  "sources": [
+    { "nazev": "Biotop Oslavany: ceník vstupného", "url": "https://www.biotoposlavany.cz/cenik-vstupneho" },
+    { "nazev": "Biotop Oslavany: otevírací doba", "url": "https://www.biotoposlavany.cz/oteviraci-doba" },
+    { "nazev": "Biotop Oslavany: informace pro návštěvníky a čištění vody", "url": "https://www.biotoposlavany.cz/informace-pro-navstevniky-biotopu" },
+    { "nazev": "Bioaqua: technické parametry biotopu (hloubky)", "url": "https://www.bioaqua.cz/reference/biotop-oslavany/" },
+    { "nazev": "KHS Jihomoravského kraje: rozbory vody", "url": "https://www.khsbrno.cz/index.php?stav_menu=koupaliste" }
+  ]
+}
