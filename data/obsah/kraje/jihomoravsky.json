@@ -31,7 +31,7 @@
         { "slug": "biotop-bohuslavice", "title": "Biotop Bohuslavice", "fee": "50 Kč", "text": "Biotop u Kyjova s hloubkou pro plavce až 2,85 m, brouzdalištěm a dětským hřištěm. Po 19. hodině stojí vstup jen 30 Kč." },
         { "slug": "biotop-brno-jih", "title": "Biotop Brno-jih", "fee": "230 Kč", "text": "První brněnský veřejný koupací biotop z roku 2014 s plavčíkem, brouzdalištěm a částí pro plavce hlubokou až 3 m. Tramvají 12 dojedete až na Komárov." },
         { "slug": "biotop-kovalovice", "title": "Biotop Kovalovice", "fee": "100 Kč", "text": "Biotop kousek za Brnem s brouzdalištěm, plážovým volejbalem a parkovištěm pro 70 aut. Psi do areálu nesmějí." },
-        { "slug": "prirodni-biotop-oslavany", "title": "Biotop Oslavany", "fee": "80 Kč", "text": "Koupací jezero v zámecké zahradě s dětským vodním světem a brouzdalištěm. Denně sem smí nejvýš 500 návštěvníků." },
+        { "slug": "biotop-oslavany", "title": "Biotop Oslavany", "fee": "80 Kč", "text": "Koupací jezero v zámecké zahradě s dětským vodním světem a brouzdalištěm. Denně sem smí nejvýš 500 návštěvníků." },
         { "slug": "koupaliste-rosice", "title": "Koupaliště Zátoka Rosice", "fee": "na webu neuvedeno", "text": "Nový koupací biotop v Rosicích u Brna, který se po rekonstrukci otevřel v roce 2026. Všech 43 rozborů v první sezóně dostalo nejlepší stupeň 1." },
         { "slug": "vranovska-prehrada", "title": "Vranovská přehrada", "fee": "na webu neuvedeno", "typeLabel": "přehrada", "text": "Pláž ve Vranově nad Dyjí s písčitým pozvolným vstupem, půjčovnou loděk a lodní dopravou po přehradě. Za pět let tu vyhověly všechny rozbory." },
         { "slug": "prehrada-lucina", "title": "Přehrada Lučina", "fee": "zdarma", "typeLabel": "vodní nádrž", "text": "Nádrž u Tvarožné Lhoty v CHKO Bílé Karpaty s autokempem a travnatými plážemi. Za pět let tu vyhověly všechny rozbory vody." },
@@ -88,7 +88,7 @@
         "items": [
           ["biotop-bohuslavice", "50 Kč, po 19 hodině 30 Kč"],
           ["prirodni-biotop-bantice", "60 Kč, po 17 hodině 50 Kč"],
-          ["prirodni-biotop-oslavany", "80 Kč, od 16 hodin 60 Kč"],
+          ["biotop-oslavany", "80 Kč, od 16 hodin 60 Kč"],
           ["koupaliste-lulec", "100 Kč, od 16 hodin 60 Kč"]
         ]
       },
@@ -104,7 +104,7 @@
         "title": "Kam s malými dětmi",
         "items": [
           ["biotop-brno-jih", "brouzdaliště 200 m² a plavčík", "buoy"],
-          ["prirodni-biotop-oslavany", "dětský vodní svět s fontánou", "drop"],
+          ["biotop-oslavany", "dětský vodní svět s fontánou", "drop"],
           ["prirodni-biotop-bantice", "brouzdaliště 40 cm a neplavci 90 cm", "leaf"],
           ["koupaliste-lulec", "brouzdaliště a kamenná skluzavka", "sun"]
         ]
@@ -130,7 +130,7 @@
         ["brnenska-prehrada-rokle-a-osada", "Brno, Bystrc"],
         ["biotop-kovalovice", "Kovalovice"],
         ["koupaliste-rosice", "Rosice"],
-        ["prirodni-biotop-oslavany", "Oslavany"],
+        ["biotop-oslavany", "Oslavany"],
         ["koupaliste-lulec", "Luleč u Vyškova"],
         ["jezirko-atlantis-rozdrojovice", "Rozdrojovice"]
       ],
